@@ -1,0 +1,19 @@
+DOANH THU BÁN HÀNG
+==================
+
+File dữ liệu: giaodich.csv
+Số dòng dữ liệu xấp xỉ: 5000
+Schema: MaGD, NgayGD, MaKH, MaSP, DanhMuc, SoLuong, DonGia, ThanhTien, TrangThai, KhuVuc
+
+YÊU CẦU
+1. Đếm giao dịch theo danh mục.
+2. Tính doanh thu theo khu vực, chỉ HoanThanh.
+3. Tính doanh thu theo tháng.
+4. Top 10 sản phẩm theo doanh thu.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

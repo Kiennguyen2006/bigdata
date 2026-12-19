@@ -1,0 +1,20 @@
+MULTIPLEINPUTS VÀ JOIN
+======================
+
+File dữ liệu: chi_tiet_ban_hang.csv
+Số dòng dữ liệu xấp xỉ: 10000
+Schema: Hai file: danh_muc_san_pham.csv (MaSP,DanhMuc,NhaCungCap,GiaNiemYet,TrangThai); chi_tiet_ban_hang.csv (MaGD,Ngay,MaSP,SoLuong,DonGia,ThanhTien,TrangThai)
+
+YÊU CẦU
+1. Tổng số lượng bán theo MaSP.
+2. Doanh thu theo sản phẩm, chỉ HoanThanh.
+3. Join hai file theo MaSP lấy DanhMuc/NhaCungCap.
+4. Doanh thu theo nhà cung cấp và tìm mã sản phẩm không khớp.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.
+- Nâng cao: dùng MultipleInputs hoặc nhiều Job để join theo MaSP.

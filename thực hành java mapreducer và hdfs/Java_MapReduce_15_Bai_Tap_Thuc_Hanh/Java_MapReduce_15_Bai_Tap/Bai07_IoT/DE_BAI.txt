@@ -1,0 +1,19 @@
+PHÂN TÍCH CẢM BIẾN IOT
+======================
+
+File dữ liệu: cam_bien.csv
+Số dòng dữ liệu xấp xỉ: 7000
+Schema: ThoiGian, MaCamBien, KhuVuc, NhietDo, DoAm, ApSuat, TrangThai
+
+YÊU CẦU
+1. Nhiệt độ trung bình theo cảm biến.
+2. Nhiệt độ cao nhất/thấp nhất theo khu vực.
+3. Đếm WARNING/ERROR theo khu vực.
+4. Nhiệt độ trung bình theo giờ và khu vực; lọc >38 độ.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

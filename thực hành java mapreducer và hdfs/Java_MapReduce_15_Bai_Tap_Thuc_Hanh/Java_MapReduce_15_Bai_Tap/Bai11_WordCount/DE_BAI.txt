@@ -1,0 +1,19 @@
+WORDCOUNT NÂNG CAO
+==================
+
+File dữ liệu: van_ban.txt
+Số dòng dữ liệu xấp xỉ: 2500
+Schema: Văn bản thuần, mỗi dòng là một chuỗi từ
+
+YÊU CẦU
+1. Đếm từ không phân biệt hoa/thường.
+2. Loại dấu câu và dòng trống.
+3. Top 20 từ xuất hiện nhiều nhất.
+4. Đếm số từ khác nhau trên từng dòng.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

@@ -1,0 +1,3001 @@
+MaSP,TenSP,Hang,DonGia,SoLuongTon,DanhMuc
+SP00001,iPhone 15,Apple,17500000,6,Phu kien
+SP00002,Galaxy S24,Samsung,16000000,62,Dien thoai
+SP00003,Redmi Note 13,Xiaomi,5500000,188,Dien thoai
+SP00004,iPhone 16,Apple,22500000,22,Phu kien
+SP00005,OPPO Reno 12,OPPO,9250000,8,Dien thoai
+SP00006,Vivo V30,Vivo,8000000,55,Dien thoai
+SP00007,Realme 12,Realme,6700000,154,Dien thoai
+SP00008,Galaxy A55,Samsung,10300000,50,Phu kien
+SP00009,iPad Air,Apple,15000000,107,Dien thoai
+SP00010,Xiaomi Pad 6,Xiaomi,8150000,150,May tinh bang
+SP00011,iPhone 15,Apple,17500000,194,Dien thoai
+SP00012,Galaxy S24,Samsung,16250000,87,May tinh bang
+SP00013,Redmi Note 13,Xiaomi,5500000,55,May tinh bang
+SP00014,iPhone 16,Apple,21500000,23,May tinh bang
+SP00015,OPPO Reno 12,OPPO,8500000,91,May tinh bang
+SP00016,Vivo V30,Vivo,9000000,67,Dien thoai
+SP00017,Realme 12,Realme,6450000,137,Dien thoai
+SP00018,Galaxy A55,Samsung,10050000,20,Phu kien
+SP00019,iPad Air,Apple,14500000,212,Phu kien
+SP00020,Xiaomi Pad 6,Xiaomi,8400000,226,May tinh bang
+SP00021,iPhone 15,Apple,18500000,49,Phu kien
+SP00022,Galaxy S24,Samsung,15500000,11,Phu kien
+SP00023,Redmi Note 13,Xiaomi,5500000,197,May tinh bang
+SP00024,iPhone 16,Apple,21500000,218,Dien thoai
+SP00025,OPPO Reno 12,OPPO,8500000,97,May tinh bang
+SP00026,Vivo V30,Vivo,8750000,162,May tinh bang
+SP00027,Realme 12,Realme,6200000,94,May tinh bang
+SP00028,Galaxy A55,Samsung,9800000,171,May tinh bang
+SP00029,iPad Air,Apple,14000000,155,Phu kien
+SP00030,Xiaomi Pad 6,Xiaomi,7900000,136,Phu kien
+SP00031,iPhone 15,Apple,18000000,41,May tinh bang
+SP00032,Galaxy S24,Samsung,16250000,69,Phu kien
+SP00033,Redmi Note 13,Xiaomi,6000000,56,Phu kien
+SP00034,iPhone 16,Apple,22000000,215,Dien thoai
+SP00035,OPPO Reno 12,OPPO,9000000,210,Dien thoai
+SP00036,Vivo V30,Vivo,8500000,102,May tinh bang
+SP00037,Realme 12,Realme,5700000,54,Phu kien
+SP00038,Galaxy A55,Samsung,9800000,54,Phu kien
+SP00039,iPad Air,Apple,14750000,101,Phu kien
+SP00040,Xiaomi Pad 6,Xiaomi,8150000,36,May tinh bang
+SP00041,iPhone 15,Apple,18000000,63,Phu kien
+SP00042,Galaxy S24,Samsung,16500000,137,May tinh bang
+SP00043,Redmi Note 13,Xiaomi,6000000,109,Phu kien
+SP00044,iPhone 16,Apple,22250000,92,Dien thoai
+SP00045,OPPO Reno 12,OPPO,9000000,130,May tinh bang
+SP00046,Vivo V30,Vivo,8000000,193,Dien thoai
+SP00047,Realme 12,Realme,5700000,39,Phu kien
+SP00048,Galaxy A55,Samsung,9800000,202,Phu kien
+SP00049,iPad Air,Apple,14750000,152,Dien thoai
+SP00050,Xiaomi Pad 6,Xiaomi,8150000,97,Phu kien
+SP00051,iPhone 15,Apple,18250000,135,May tinh bang
+SP00052,Galaxy S24,Samsung,16500000,220,Dien thoai
+SP00053,Redmi Note 13,Xiaomi,5000000,174,Phu kien
+SP00054,iPhone 16,Apple,22000000,196,Phu kien
+SP00055,OPPO Reno 12,OPPO,9000000,28,May tinh bang
+SP00056,Vivo V30,Vivo,8750000,40,May tinh bang
+SP00057,Realme 12,Realme,5700000,244,Phu kien
+SP00058,Galaxy A55,Samsung,9800000,248,Phu kien
+SP00059,iPad Air,Apple,14500000,129,Dien thoai
+SP00060,Xiaomi Pad 6,Xiaomi,7900000,215,Phu kien
+SP00061,iPhone 15,Apple,18500000,155,Dien thoai
+SP00062,Galaxy S24,Samsung,16000000,95,Dien thoai
+SP00063,Redmi Note 13,Xiaomi,6000000,244,Phu kien
+SP00064,iPhone 16,Apple,21500000,153,May tinh bang
+SP00065,OPPO Reno 12,OPPO,9250000,4,Dien thoai
+SP00066,Vivo V30,Vivo,8500000,224,May tinh bang
+SP00067,Realme 12,Realme,6200000,14,Dien thoai
+SP00068,Galaxy A55,Samsung,10300000,242,Dien thoai
+SP00069,iPad Air,Apple,14000000,187,May tinh bang
+SP00070,Xiaomi Pad 6,Xiaomi,7400000,250,Phu kien
+SP00071,iPhone 15,Apple,18000000,32,Phu kien
+SP00072,Galaxy S24,Samsung,16250000,242,Phu kien
+SP00073,Redmi Note 13,Xiaomi,5500000,67,Phu kien
+SP00074,iPhone 16,Apple,22500000,108,Dien thoai
+SP00075,OPPO Reno 12,OPPO,9500000,193,Phu kien
+SP00076,Vivo V30,Vivo,8500000,182,May tinh bang
+SP00077,Realme 12,Realme,6450000,171,Phu kien
+SP00078,Galaxy A55,Samsung,9800000,112,Phu kien
+SP00079,iPad Air,Apple,14750000,30,Dien thoai
+SP00080,Xiaomi Pad 6,Xiaomi,7900000,16,May tinh bang
+SP00081,iPhone 15,Apple,17500000,150,Phu kien
+SP00082,Galaxy S24,Samsung,16000000,150,Dien thoai
+SP00083,Redmi Note 13,Xiaomi,5000000,18,Phu kien
+SP00084,iPhone 16,Apple,21500000,58,Dien thoai
+SP00085,OPPO Reno 12,OPPO,8500000,220,May tinh bang
+SP00086,Vivo V30,Vivo,8000000,131,Dien thoai
+SP00087,Realme 12,Realme,6200000,171,May tinh bang
+SP00088,Galaxy A55,Samsung,9800000,138,Dien thoai
+SP00089,iPad Air,Apple,15000000,147,May tinh bang
+SP00090,Xiaomi Pad 6,Xiaomi,7900000,200,May tinh bang
+SP00091,iPhone 15,Apple,18250000,48,Dien thoai
+SP00092,Galaxy S24,Samsung,15500000,168,May tinh bang
+SP00093,Redmi Note 13,Xiaomi,5500000,108,May tinh bang
+SP00094,iPhone 16,Apple,22250000,221,Phu kien
+SP00095,OPPO Reno 12,OPPO,8500000,172,Phu kien
+SP00096,Vivo V30,Vivo,8000000,15,May tinh bang
+SP00097,Realme 12,Realme,6200000,204,Dien thoai
+SP00098,Galaxy A55,Samsung,9800000,49,Dien thoai
+SP00099,iPad Air,Apple,15000000,114,Dien thoai
+SP00100,Xiaomi Pad 6,Xiaomi,8150000,46,May tinh bang
+SP00101,iPhone 15,Apple,18250000,63,Dien thoai
+SP00102,Galaxy S24,Samsung,16250000,206,Phu kien
+SP00103,Redmi Note 13,Xiaomi,5000000,12,Phu kien
+SP00104,iPhone 16,Apple,22500000,214,Dien thoai
+SP00105,OPPO Reno 12,OPPO,8500000,237,Dien thoai
+SP00106,Vivo V30,Vivo,8500000,104,May tinh bang
+SP00107,Realme 12,Realme,6450000,54,May tinh bang
+SP00108,Galaxy A55,Samsung,9300000,42,May tinh bang
+SP00109,iPad Air,Apple,14000000,99,May tinh bang
+SP00110,Xiaomi Pad 6,Xiaomi,8150000,73,May tinh bang
+SP00111,iPhone 15,Apple,18500000,169,Phu kien
+SP00112,Galaxy S24,Samsung,16250000,39,Dien thoai
+SP00113,Redmi Note 13,Xiaomi,5500000,55,Dien thoai
+SP00114,iPhone 16,Apple,22500000,188,Phu kien
+SP00115,OPPO Reno 12,OPPO,8500000,191,May tinh bang
+SP00116,Vivo V30,Vivo,8000000,12,Phu kien
+SP00117,Realme 12,Realme,6450000,128,Phu kien
+SP00118,Galaxy A55,Samsung,9800000,14,Phu kien
+SP00119,iPad Air,Apple,14000000,217,Dien thoai
+SP00120,Xiaomi Pad 6,Xiaomi,7400000,152,Dien thoai
+SP00121,iPhone 15,Apple,18000000,103,Dien thoai
+SP00122,Galaxy S24,Samsung,16500000,63,Phu kien
+SP00123,Redmi Note 13,Xiaomi,6000000,10,Phu kien
+SP00124,iPhone 16,Apple,21500000,107,Phu kien
+SP00125,OPPO Reno 12,OPPO,9500000,144,Phu kien
+SP00126,Vivo V30,Vivo,8500000,239,May tinh bang
+SP00127,Realme 12,Realme,6200000,171,Phu kien
+SP00128,Galaxy A55,Samsung,9800000,61,May tinh bang
+SP00129,iPad Air,Apple,14750000,33,Phu kien
+SP00130,Xiaomi Pad 6,Xiaomi,7900000,117,May tinh bang
+SP00131,iPhone 15,Apple,17500000,2,May tinh bang
+SP00132,Galaxy S24,Samsung,16500000,144,Dien thoai
+SP00133,Redmi Note 13,Xiaomi,5000000,137,Dien thoai
+SP00134,iPhone 16,Apple,22500000,67,Dien thoai
+SP00135,OPPO Reno 12,OPPO,9000000,225,Dien thoai
+SP00136,Vivo V30,Vivo,8500000,94,May tinh bang
+SP00137,Realme 12,Realme,6200000,112,Phu kien
+SP00138,Galaxy A55,Samsung,9800000,156,Phu kien
+SP00139,iPad Air,Apple,15000000,2,Phu kien
+SP00140,Xiaomi Pad 6,Xiaomi,8400000,76,Phu kien
+SP00141,iPhone 15,Apple,17500000,240,Dien thoai
+SP00142,Galaxy S24,Samsung,16000000,29,Dien thoai
+SP00143,Redmi Note 13,Xiaomi,6000000,39,May tinh bang
+SP00144,iPhone 16,Apple,22000000,154,Dien thoai
+SP00145,OPPO Reno 12,OPPO,9000000,52,Phu kien
+SP00146,Vivo V30,Vivo,8500000,129,May tinh bang
+SP00147,Realme 12,Realme,6200000,231,Dien thoai
+SP00148,Galaxy A55,Samsung,9300000,162,May tinh bang
+SP00149,iPad Air,Apple,14500000,11,Dien thoai
+SP00150,Xiaomi Pad 6,Xiaomi,7900000,197,Dien thoai
+SP00151,iPhone 15,Apple,18000000,41,Phu kien
+SP00152,Galaxy S24,Samsung,16250000,141,Phu kien
+SP00153,Redmi Note 13,Xiaomi,5750000,143,Dien thoai
+SP00154,iPhone 16,Apple,21500000,19,Phu kien
+SP00155,OPPO Reno 12,OPPO,9000000,139,Dien thoai
+SP00156,Vivo V30,Vivo,8500000,149,Phu kien
+SP00157,Realme 12,Realme,6200000,110,Dien thoai
+SP00158,Galaxy A55,Samsung,9300000,78,May tinh bang
+SP00159,iPad Air,Apple,14000000,230,May tinh bang
+SP00160,Xiaomi Pad 6,Xiaomi,7900000,174,Dien thoai
+SP00161,iPhone 15,Apple,17500000,90,Phu kien
+SP00162,Galaxy S24,Samsung,16250000,249,Phu kien
+SP00163,Redmi Note 13,Xiaomi,5500000,236,Dien thoai
+SP00164,iPhone 16,Apple,22000000,249,Dien thoai
+SP00165,OPPO Reno 12,OPPO,9250000,6,Dien thoai
+SP00166,Vivo V30,Vivo,8500000,200,May tinh bang
+SP00167,Realme 12,Realme,6200000,68,Dien thoai
+SP00168,Galaxy A55,Samsung,9300000,97,Dien thoai
+SP00169,iPad Air,Apple,14750000,56,Dien thoai
+SP00170,Xiaomi Pad 6,Xiaomi,8150000,89,May tinh bang
+SP00171,iPhone 15,Apple,18000000,57,Dien thoai
+SP00172,Galaxy S24,Samsung,16000000,102,May tinh bang
+SP00173,Redmi Note 13,Xiaomi,5500000,221,Dien thoai
+SP00174,iPhone 16,Apple,22000000,89,Phu kien
+SP00175,OPPO Reno 12,OPPO,9500000,102,Phu kien
+SP00176,Vivo V30,Vivo,9000000,84,Dien thoai
+SP00177,Realme 12,Realme,5700000,224,May tinh bang
+SP00178,Galaxy A55,Samsung,9800000,148,May tinh bang
+SP00179,iPad Air,Apple,14000000,27,Phu kien
+SP00180,Xiaomi Pad 6,Xiaomi,8150000,88,Phu kien
+SP00181,iPhone 15,Apple,18000000,111,Phu kien
+SP00182,Galaxy S24,Samsung,16500000,29,May tinh bang
+SP00183,Redmi Note 13,Xiaomi,6000000,48,May tinh bang
+SP00184,iPhone 16,Apple,21500000,181,May tinh bang
+SP00185,OPPO Reno 12,OPPO,8500000,133,Phu kien
+SP00186,Vivo V30,Vivo,8500000,93,May tinh bang
+SP00187,Realme 12,Realme,5700000,242,Phu kien
+SP00188,Galaxy A55,Samsung,9800000,159,May tinh bang
+SP00189,iPad Air,Apple,14000000,184,May tinh bang
+SP00190,Xiaomi Pad 6,Xiaomi,8400000,79,Phu kien
+SP00191,iPhone 15,Apple,18250000,83,May tinh bang
+SP00192,Galaxy S24,Samsung,16000000,141,Dien thoai
+SP00193,Redmi Note 13,Xiaomi,5500000,107,Phu kien
+SP00194,iPhone 16,Apple,22250000,173,Phu kien
+SP00195,OPPO Reno 12,OPPO,9000000,157,Phu kien
+SP00196,Vivo V30,Vivo,8500000,103,Phu kien
+SP00197,Realme 12,Realme,5700000,77,May tinh bang
+SP00198,Galaxy A55,Samsung,9800000,110,Phu kien
+SP00199,iPad Air,Apple,15000000,167,May tinh bang
+SP00200,Xiaomi Pad 6,Xiaomi,8150000,113,May tinh bang
+SP00201,iPhone 15,Apple,18000000,130,May tinh bang
+SP00202,Galaxy S24,Samsung,16000000,168,Dien thoai
+SP00203,Redmi Note 13,Xiaomi,5500000,131,Phu kien
+SP00204,iPhone 16,Apple,22500000,85,Dien thoai
+SP00205,OPPO Reno 12,OPPO,9000000,172,May tinh bang
+SP00206,Vivo V30,Vivo,8500000,206,Dien thoai
+SP00207,Realme 12,Realme,6200000,6,Dien thoai
+SP00208,Galaxy A55,Samsung,9800000,121,Phu kien
+SP00209,iPad Air,Apple,14000000,116,May tinh bang
+SP00210,Xiaomi Pad 6,Xiaomi,8400000,49,Phu kien
+SP00211,iPhone 15,Apple,18250000,126,May tinh bang
+SP00212,Galaxy S24,Samsung,16000000,37,Phu kien
+SP00213,Redmi Note 13,Xiaomi,5000000,228,Dien thoai
+SP00214,iPhone 16,Apple,22250000,56,Dien thoai
+SP00215,OPPO Reno 12,OPPO,9500000,118,Dien thoai
+SP00216,Vivo V30,Vivo,9000000,63,Dien thoai
+SP00217,Realme 12,Realme,6450000,34,May tinh bang
+SP00218,Galaxy A55,Samsung,10300000,143,Phu kien
+SP00219,iPad Air,Apple,14500000,243,May tinh bang
+SP00220,Xiaomi Pad 6,Xiaomi,8400000,208,Phu kien
+SP00221,iPhone 15,Apple,18500000,109,Phu kien
+SP00222,Galaxy S24,Samsung,16250000,229,Dien thoai
+SP00223,Redmi Note 13,Xiaomi,5750000,115,May tinh bang
+SP00224,iPhone 16,Apple,22000000,215,Phu kien
+SP00225,OPPO Reno 12,OPPO,9000000,196,Phu kien
+SP00226,Vivo V30,Vivo,8750000,160,Dien thoai
+SP00227,Realme 12,Realme,6200000,112,Dien thoai
+SP00228,Galaxy A55,Samsung,9800000,60,May tinh bang
+SP00229,iPad Air,Apple,14500000,81,Phu kien
+SP00230,Xiaomi Pad 6,Xiaomi,7400000,35,Dien thoai
+SP00231,iPhone 15,Apple,18000000,98,Phu kien
+SP00232,Galaxy S24,Samsung,16000000,180,Dien thoai
+SP00233,Redmi Note 13,Xiaomi,5000000,106,May tinh bang
+SP00234,iPhone 16,Apple,22000000,138,May tinh bang
+SP00235,OPPO Reno 12,OPPO,9250000,15,Dien thoai
+SP00236,Vivo V30,Vivo,8750000,99,Phu kien
+SP00237,Realme 12,Realme,5700000,219,Phu kien
+SP00238,Galaxy A55,Samsung,10050000,122,Dien thoai
+SP00239,iPad Air,Apple,14500000,76,May tinh bang
+SP00240,Xiaomi Pad 6,Xiaomi,8150000,137,Phu kien
+SP00241,iPhone 15,Apple,18500000,204,Phu kien
+SP00242,Galaxy S24,Samsung,16000000,124,Dien thoai
+SP00243,Redmi Note 13,Xiaomi,5500000,111,May tinh bang
+SP00244,iPhone 16,Apple,21500000,99,May tinh bang
+SP00245,OPPO Reno 12,OPPO,9250000,185,Dien thoai
+SP00246,Vivo V30,Vivo,8750000,235,Dien thoai
+SP00247,Realme 12,Realme,6700000,136,Dien thoai
+SP00248,Galaxy A55,Samsung,10050000,151,Phu kien
+SP00249,iPad Air,Apple,14000000,21,Phu kien
+SP00250,Xiaomi Pad 6,Xiaomi,8150000,34,May tinh bang
+SP00251,iPhone 15,Apple,18000000,12,May tinh bang
+SP00252,Galaxy S24,Samsung,16250000,83,Dien thoai
+SP00253,Redmi Note 13,Xiaomi,5750000,83,May tinh bang
+SP00254,iPhone 16,Apple,22250000,71,May tinh bang
+SP00255,OPPO Reno 12,OPPO,9000000,213,Dien thoai
+SP00256,Vivo V30,Vivo,8750000,4,Phu kien
+SP00257,Realme 12,Realme,6700000,13,May tinh bang
+SP00258,Galaxy A55,Samsung,9800000,166,Dien thoai
+SP00259,iPad Air,Apple,14000000,193,Dien thoai
+SP00260,Xiaomi Pad 6,Xiaomi,7900000,51,Dien thoai
+SP00261,iPhone 15,Apple,18500000,39,Dien thoai
+SP00262,Galaxy S24,Samsung,16000000,121,Phu kien
+SP00263,Redmi Note 13,Xiaomi,5000000,144,Dien thoai
+SP00264,iPhone 16,Apple,22250000,179,May tinh bang
+SP00265,OPPO Reno 12,OPPO,9000000,42,Phu kien
+SP00266,Vivo V30,Vivo,9000000,246,Phu kien
+SP00267,Realme 12,Realme,5700000,199,Dien thoai
+SP00268,Galaxy A55,Samsung,9800000,27,Phu kien
+SP00269,iPad Air,Apple,14000000,237,May tinh bang
+SP00270,Xiaomi Pad 6,Xiaomi,8400000,173,May tinh bang
+SP00271,iPhone 15,Apple,18250000,241,Phu kien
+SP00272,Galaxy S24,Samsung,16000000,19,Phu kien
+SP00273,Redmi Note 13,Xiaomi,5500000,26,Phu kien
+SP00274,iPhone 16,Apple,22000000,217,Phu kien
+SP00275,OPPO Reno 12,OPPO,9500000,206,Dien thoai
+SP00276,Vivo V30,Vivo,9000000,200,Dien thoai
+SP00277,Realme 12,Realme,6200000,136,May tinh bang
+SP00278,Galaxy A55,Samsung,9800000,17,Phu kien
+SP00279,iPad Air,Apple,14500000,3,May tinh bang
+SP00280,Xiaomi Pad 6,Xiaomi,8150000,27,May tinh bang
+SP00281,iPhone 15,Apple,18000000,162,May tinh bang
+SP00282,Galaxy S24,Samsung,16000000,111,Dien thoai
+SP00283,Redmi Note 13,Xiaomi,6000000,247,Phu kien
+SP00284,iPhone 16,Apple,22000000,157,Phu kien
+SP00285,OPPO Reno 12,OPPO,9250000,119,May tinh bang
+SP00286,Vivo V30,Vivo,9000000,68,May tinh bang
+SP00287,Realme 12,Realme,6200000,212,Dien thoai
+SP00288,Galaxy A55,Samsung,9800000,225,May tinh bang
+SP00289,iPad Air,Apple,14500000,192,May tinh bang
+SP00290,Xiaomi Pad 6,Xiaomi,8400000,156,Phu kien
+SP00291,iPhone 15,Apple,18250000,86,Dien thoai
+SP00292,Galaxy S24,Samsung,16250000,217,May tinh bang
+SP00293,Redmi Note 13,Xiaomi,5500000,124,Dien thoai
+SP00294,iPhone 16,Apple,22000000,204,May tinh bang
+SP00295,OPPO Reno 12,OPPO,9000000,71,Phu kien
+SP00296,Vivo V30,Vivo,8500000,142,Dien thoai
+SP00297,Realme 12,Realme,6700000,242,Dien thoai
+SP00298,Galaxy A55,Samsung,9300000,61,Phu kien
+SP00299,iPad Air,Apple,14750000,125,Phu kien
+SP00300,Xiaomi Pad 6,Xiaomi,7900000,176,May tinh bang
+SP00301,iPhone 15,Apple,18250000,114,Dien thoai
+SP00302,Galaxy S24,Samsung,15500000,75,Dien thoai
+SP00303,Redmi Note 13,Xiaomi,5750000,177,Dien thoai
+SP00304,iPhone 16,Apple,22000000,169,Phu kien
+SP00305,OPPO Reno 12,OPPO,9000000,121,Phu kien
+SP00306,Vivo V30,Vivo,9000000,88,May tinh bang
+SP00307,Realme 12,Realme,6700000,84,May tinh bang
+SP00308,Galaxy A55,Samsung,10050000,69,May tinh bang
+SP00309,iPad Air,Apple,14500000,59,Dien thoai
+SP00310,Xiaomi Pad 6,Xiaomi,7900000,80,Dien thoai
+SP00311,iPhone 15,Apple,18500000,243,Phu kien
+SP00312,Galaxy S24,Samsung,16000000,49,Dien thoai
+SP00313,Redmi Note 13,Xiaomi,5750000,70,Phu kien
+SP00314,iPhone 16,Apple,22500000,250,Phu kien
+SP00315,OPPO Reno 12,OPPO,9500000,72,Dien thoai
+SP00316,Vivo V30,Vivo,8500000,75,Dien thoai
+SP00317,Realme 12,Realme,6200000,45,May tinh bang
+SP00318,Galaxy A55,Samsung,9300000,181,Phu kien
+SP00319,iPad Air,Apple,14500000,70,Dien thoai
+SP00320,Xiaomi Pad 6,Xiaomi,7400000,141,May tinh bang
+SP00321,iPhone 15,Apple,18000000,163,May tinh bang
+SP00322,Galaxy S24,Samsung,15500000,223,Dien thoai
+SP00323,Redmi Note 13,Xiaomi,6000000,72,May tinh bang
+SP00324,iPhone 16,Apple,22250000,112,May tinh bang
+SP00325,OPPO Reno 12,OPPO,9000000,247,Dien thoai
+SP00326,Vivo V30,Vivo,8500000,240,May tinh bang
+SP00327,Realme 12,Realme,5700000,210,Dien thoai
+SP00328,Galaxy A55,Samsung,10050000,125,Dien thoai
+SP00329,iPad Air,Apple,15000000,161,Phu kien
+SP00330,Xiaomi Pad 6,Xiaomi,7400000,38,Dien thoai
+SP00331,iPhone 15,Apple,18500000,242,May tinh bang
+SP00332,Galaxy S24,Samsung,15500000,63,Dien thoai
+SP00333,Redmi Note 13,Xiaomi,6000000,195,May tinh bang
+SP00334,iPhone 16,Apple,22500000,152,Phu kien
+SP00335,OPPO Reno 12,OPPO,9000000,198,Phu kien
+SP00336,Vivo V30,Vivo,8750000,115,May tinh bang
+SP00337,Realme 12,Realme,6200000,220,Phu kien
+SP00338,Galaxy A55,Samsung,10050000,78,Phu kien
+SP00339,iPad Air,Apple,15000000,15,Phu kien
+SP00340,Xiaomi Pad 6,Xiaomi,7400000,242,Dien thoai
+SP00341,iPhone 15,Apple,18000000,67,Phu kien
+SP00342,Galaxy S24,Samsung,15500000,40,Dien thoai
+SP00343,Redmi Note 13,Xiaomi,5500000,141,Dien thoai
+SP00344,iPhone 16,Apple,22000000,0,May tinh bang
+SP00345,OPPO Reno 12,OPPO,9250000,176,Phu kien
+SP00346,Vivo V30,Vivo,8750000,74,Dien thoai
+SP00347,Realme 12,Realme,6200000,73,Phu kien
+SP00348,Galaxy A55,Samsung,9800000,179,May tinh bang
+SP00349,iPad Air,Apple,14000000,175,Dien thoai
+SP00350,Xiaomi Pad 6,Xiaomi,7900000,201,Phu kien
+SP00351,iPhone 15,Apple,18500000,169,Dien thoai
+SP00352,Galaxy S24,Samsung,16250000,29,Phu kien
+SP00353,Redmi Note 13,Xiaomi,5500000,165,Dien thoai
+SP00354,iPhone 16,Apple,22000000,211,Dien thoai
+SP00355,OPPO Reno 12,OPPO,8500000,15,Dien thoai
+SP00356,Vivo V30,Vivo,8500000,152,Phu kien
+SP00357,Realme 12,Realme,6700000,235,May tinh bang
+SP00358,Galaxy A55,Samsung,10050000,31,May tinh bang
+SP00359,iPad Air,Apple,14500000,179,May tinh bang
+SP00360,Xiaomi Pad 6,Xiaomi,7900000,128,Phu kien
+SP00361,iPhone 15,Apple,18250000,112,Dien thoai
+SP00362,Galaxy S24,Samsung,16500000,10,May tinh bang
+SP00363,Redmi Note 13,Xiaomi,5500000,154,May tinh bang
+SP00364,iPhone 16,Apple,21500000,23,Dien thoai
+SP00365,OPPO Reno 12,OPPO,9500000,150,Dien thoai
+SP00366,Vivo V30,Vivo,8500000,147,Dien thoai
+SP00367,Realme 12,Realme,6200000,120,Phu kien
+SP00368,Galaxy A55,Samsung,10050000,234,May tinh bang
+SP00369,iPad Air,Apple,14500000,149,May tinh bang
+SP00370,Xiaomi Pad 6,Xiaomi,8150000,248,Dien thoai
+SP00371,iPhone 15,Apple,18250000,89,May tinh bang
+SP00372,Galaxy S24,Samsung,16000000,82,Phu kien
+SP00373,Redmi Note 13,Xiaomi,5000000,219,Dien thoai
+SP00374,iPhone 16,Apple,22000000,105,Phu kien
+SP00375,OPPO Reno 12,OPPO,9250000,73,Phu kien
+SP00376,Vivo V30,Vivo,8750000,208,Phu kien
+SP00377,Realme 12,Realme,5700000,116,Dien thoai
+SP00378,Galaxy A55,Samsung,9800000,64,May tinh bang
+SP00379,iPad Air,Apple,14000000,248,May tinh bang
+SP00380,Xiaomi Pad 6,Xiaomi,8400000,211,Dien thoai
+SP00381,iPhone 15,Apple,18500000,118,May tinh bang
+SP00382,Galaxy S24,Samsung,15500000,48,Phu kien
+SP00383,Redmi Note 13,Xiaomi,5500000,159,May tinh bang
+SP00384,iPhone 16,Apple,22250000,194,Dien thoai
+SP00385,OPPO Reno 12,OPPO,9000000,68,Phu kien
+SP00386,Vivo V30,Vivo,8500000,237,May tinh bang
+SP00387,Realme 12,Realme,6450000,225,Phu kien
+SP00388,Galaxy A55,Samsung,10050000,31,Dien thoai
+SP00389,iPad Air,Apple,15000000,204,Dien thoai
+SP00390,Xiaomi Pad 6,Xiaomi,7900000,79,Phu kien
+SP00391,iPhone 15,Apple,17500000,141,May tinh bang
+SP00392,Galaxy S24,Samsung,15500000,57,Dien thoai
+SP00393,Redmi Note 13,Xiaomi,5750000,242,Dien thoai
+SP00394,iPhone 16,Apple,22000000,127,Phu kien
+SP00395,OPPO Reno 12,OPPO,9000000,130,Phu kien
+SP00396,Vivo V30,Vivo,8500000,106,May tinh bang
+SP00397,Realme 12,Realme,6450000,62,May tinh bang
+SP00398,Galaxy A55,Samsung,10300000,37,May tinh bang
+SP00399,iPad Air,Apple,14500000,235,Phu kien
+SP00400,Xiaomi Pad 6,Xiaomi,8400000,191,Dien thoai
+SP00401,iPhone 15,Apple,17500000,70,May tinh bang
+SP00402,Galaxy S24,Samsung,16000000,239,Phu kien
+SP00403,Redmi Note 13,Xiaomi,5500000,210,Dien thoai
+SP00404,iPhone 16,Apple,22000000,185,May tinh bang
+SP00405,OPPO Reno 12,OPPO,9500000,148,Phu kien
+SP00406,Vivo V30,Vivo,8750000,221,Dien thoai
+SP00407,Realme 12,Realme,6450000,137,May tinh bang
+SP00408,Galaxy A55,Samsung,9800000,85,Phu kien
+SP00409,iPad Air,Apple,15000000,96,May tinh bang
+SP00410,Xiaomi Pad 6,Xiaomi,7900000,222,Dien thoai
+SP00411,iPhone 15,Apple,18000000,146,May tinh bang
+SP00412,Galaxy S24,Samsung,16000000,219,May tinh bang
+SP00413,Redmi Note 13,Xiaomi,5000000,81,Phu kien
+SP00414,iPhone 16,Apple,22250000,180,May tinh bang
+SP00415,OPPO Reno 12,OPPO,9250000,169,Phu kien
+SP00416,Vivo V30,Vivo,8500000,126,Dien thoai
+SP00417,Realme 12,Realme,6200000,128,Phu kien
+SP00418,Galaxy A55,Samsung,9800000,222,Dien thoai
+SP00419,iPad Air,Apple,14750000,25,Phu kien
+SP00420,Xiaomi Pad 6,Xiaomi,8150000,3,Phu kien
+SP00421,iPhone 15,Apple,18000000,104,Phu kien
+SP00422,Galaxy S24,Samsung,16000000,19,May tinh bang
+SP00423,Redmi Note 13,Xiaomi,5500000,86,Phu kien
+SP00424,iPhone 16,Apple,22250000,166,Dien thoai
+SP00425,OPPO Reno 12,OPPO,9000000,218,Phu kien
+SP00426,Vivo V30,Vivo,9000000,97,May tinh bang
+SP00427,Realme 12,Realme,6450000,223,Phu kien
+SP00428,Galaxy A55,Samsung,9300000,158,Dien thoai
+SP00429,iPad Air,Apple,14500000,161,Phu kien
+SP00430,Xiaomi Pad 6,Xiaomi,7900000,58,Phu kien
+SP00431,iPhone 15,Apple,17500000,111,Dien thoai
+SP00432,Galaxy S24,Samsung,15500000,113,Dien thoai
+SP00433,Redmi Note 13,Xiaomi,5500000,231,Dien thoai
+SP00434,iPhone 16,Apple,21500000,83,Dien thoai
+SP00435,OPPO Reno 12,OPPO,9000000,91,May tinh bang
+SP00436,Vivo V30,Vivo,8750000,37,Dien thoai
+SP00437,Realme 12,Realme,6700000,105,Phu kien
+SP00438,Galaxy A55,Samsung,9800000,43,Dien thoai
+SP00439,iPad Air,Apple,14000000,156,May tinh bang
+SP00440,Xiaomi Pad 6,Xiaomi,8400000,174,Dien thoai
+SP00441,iPhone 15,Apple,18250000,233,Phu kien
+SP00442,Galaxy S24,Samsung,16000000,59,May tinh bang
+SP00443,Redmi Note 13,Xiaomi,5500000,117,May tinh bang
+SP00444,iPhone 16,Apple,21500000,230,May tinh bang
+SP00445,OPPO Reno 12,OPPO,9000000,173,Phu kien
+SP00446,Vivo V30,Vivo,8500000,18,May tinh bang
+SP00447,Realme 12,Realme,6200000,150,May tinh bang
+SP00448,Galaxy A55,Samsung,10050000,176,May tinh bang
+SP00449,iPad Air,Apple,14750000,216,May tinh bang
+SP00450,Xiaomi Pad 6,Xiaomi,7900000,98,May tinh bang
+SP00451,iPhone 15,Apple,17500000,60,May tinh bang
+SP00452,Galaxy S24,Samsung,16500000,91,Phu kien
+SP00453,Redmi Note 13,Xiaomi,5500000,179,May tinh bang
+SP00454,iPhone 16,Apple,21500000,250,Phu kien
+SP00455,OPPO Reno 12,OPPO,9250000,70,Dien thoai
+SP00456,Vivo V30,Vivo,9000000,221,Phu kien
+SP00457,Realme 12,Realme,5700000,233,Phu kien
+SP00458,Galaxy A55,Samsung,10050000,213,May tinh bang
+SP00459,iPad Air,Apple,14500000,155,May tinh bang
+SP00460,Xiaomi Pad 6,Xiaomi,7900000,162,Dien thoai
+SP00461,iPhone 15,Apple,18500000,64,Phu kien
+SP00462,Galaxy S24,Samsung,16000000,160,Dien thoai
+SP00463,Redmi Note 13,Xiaomi,5000000,79,May tinh bang
+SP00464,iPhone 16,Apple,21500000,148,May tinh bang
+SP00465,OPPO Reno 12,OPPO,9000000,23,May tinh bang
+SP00466,Vivo V30,Vivo,8500000,191,May tinh bang
+SP00467,Realme 12,Realme,6200000,51,Dien thoai
+SP00468,Galaxy A55,Samsung,10300000,224,May tinh bang
+SP00469,iPad Air,Apple,15000000,128,May tinh bang
+SP00470,Xiaomi Pad 6,Xiaomi,7900000,65,May tinh bang
+SP00471,iPhone 15,Apple,18000000,191,May tinh bang
+SP00472,Galaxy S24,Samsung,15500000,119,Dien thoai
+SP00473,Redmi Note 13,Xiaomi,5500000,193,Dien thoai
+SP00474,iPhone 16,Apple,22250000,247,Phu kien
+SP00475,OPPO Reno 12,OPPO,9000000,23,May tinh bang
+SP00476,Vivo V30,Vivo,8000000,67,Phu kien
+SP00477,Realme 12,Realme,5700000,116,May tinh bang
+SP00478,Galaxy A55,Samsung,9800000,149,May tinh bang
+SP00479,iPad Air,Apple,14500000,27,Phu kien
+SP00480,Xiaomi Pad 6,Xiaomi,7900000,120,Dien thoai
+SP00481,iPhone 15,Apple,18500000,226,Phu kien
+SP00482,Galaxy S24,Samsung,16000000,234,Phu kien
+SP00483,Redmi Note 13,Xiaomi,5500000,165,Dien thoai
+SP00484,iPhone 16,Apple,22250000,232,Phu kien
+SP00485,OPPO Reno 12,OPPO,9000000,166,May tinh bang
+SP00486,Vivo V30,Vivo,8000000,35,Dien thoai
+SP00487,Realme 12,Realme,5700000,77,May tinh bang
+SP00488,Galaxy A55,Samsung,9300000,24,Dien thoai
+SP00489,iPad Air,Apple,15000000,34,May tinh bang
+SP00490,Xiaomi Pad 6,Xiaomi,8150000,94,Phu kien
+SP00491,iPhone 15,Apple,18500000,107,Phu kien
+SP00492,Galaxy S24,Samsung,16000000,226,May tinh bang
+SP00493,Redmi Note 13,Xiaomi,5000000,213,May tinh bang
+SP00494,iPhone 16,Apple,22500000,104,May tinh bang
+SP00495,OPPO Reno 12,OPPO,8500000,176,May tinh bang
+SP00496,Vivo V30,Vivo,8500000,113,May tinh bang
+SP00497,Realme 12,Realme,6200000,218,May tinh bang
+SP00498,Galaxy A55,Samsung,9300000,175,May tinh bang
+SP00499,iPad Air,Apple,15000000,230,Phu kien
+SP00500,Xiaomi Pad 6,Xiaomi,7900000,15,May tinh bang
+SP00501,iPhone 15,Apple,18000000,48,Dien thoai
+SP00502,Galaxy S24,Samsung,16250000,23,Phu kien
+SP00503,Redmi Note 13,Xiaomi,5500000,164,Phu kien
+SP00504,iPhone 16,Apple,22500000,248,Dien thoai
+SP00505,OPPO Reno 12,OPPO,8500000,201,May tinh bang
+SP00506,Vivo V30,Vivo,8500000,32,Phu kien
+SP00507,Realme 12,Realme,6200000,17,Phu kien
+SP00508,Galaxy A55,Samsung,9800000,150,Dien thoai
+SP00509,iPad Air,Apple,14500000,84,Dien thoai
+SP00510,Xiaomi Pad 6,Xiaomi,8400000,0,May tinh bang
+SP00511,iPhone 15,Apple,18000000,33,Phu kien
+SP00512,Galaxy S24,Samsung,16000000,204,Dien thoai
+SP00513,Redmi Note 13,Xiaomi,5000000,169,Dien thoai
+SP00514,iPhone 16,Apple,22000000,3,May tinh bang
+SP00515,OPPO Reno 12,OPPO,9000000,150,May tinh bang
+SP00516,Vivo V30,Vivo,8000000,44,May tinh bang
+SP00517,Realme 12,Realme,5700000,32,Phu kien
+SP00518,Galaxy A55,Samsung,10050000,134,Dien thoai
+SP00519,iPad Air,Apple,14000000,121,May tinh bang
+SP00520,Xiaomi Pad 6,Xiaomi,7900000,131,Phu kien
+SP00521,iPhone 15,Apple,17500000,115,Phu kien
+SP00522,Galaxy S24,Samsung,16000000,242,Phu kien
+SP00523,Redmi Note 13,Xiaomi,5000000,186,Phu kien
+SP00524,iPhone 16,Apple,22500000,77,May tinh bang
+SP00525,OPPO Reno 12,OPPO,8500000,15,May tinh bang
+SP00526,Vivo V30,Vivo,8750000,109,Phu kien
+SP00527,Realme 12,Realme,5700000,125,Phu kien
+SP00528,Galaxy A55,Samsung,10050000,18,Dien thoai
+SP00529,iPad Air,Apple,14500000,155,Dien thoai
+SP00530,Xiaomi Pad 6,Xiaomi,7400000,32,May tinh bang
+SP00531,iPhone 15,Apple,18500000,162,Phu kien
+SP00532,Galaxy S24,Samsung,16500000,182,May tinh bang
+SP00533,Redmi Note 13,Xiaomi,5750000,152,Phu kien
+SP00534,iPhone 16,Apple,22000000,116,Phu kien
+SP00535,OPPO Reno 12,OPPO,9500000,110,Dien thoai
+SP00536,Vivo V30,Vivo,8000000,218,Phu kien
+SP00537,Realme 12,Realme,6700000,184,Dien thoai
+SP00538,Galaxy A55,Samsung,10050000,115,Dien thoai
+SP00539,iPad Air,Apple,14750000,86,May tinh bang
+SP00540,Xiaomi Pad 6,Xiaomi,8150000,106,Phu kien
+SP00541,iPhone 15,Apple,17500000,80,May tinh bang
+SP00542,Galaxy S24,Samsung,16000000,170,May tinh bang
+SP00543,Redmi Note 13,Xiaomi,5500000,244,Dien thoai
+SP00544,iPhone 16,Apple,22250000,17,Dien thoai
+SP00545,OPPO Reno 12,OPPO,8500000,23,May tinh bang
+SP00546,Vivo V30,Vivo,8000000,190,Phu kien
+SP00547,Realme 12,Realme,6200000,207,Dien thoai
+SP00548,Galaxy A55,Samsung,10300000,15,Phu kien
+SP00549,iPad Air,Apple,15000000,143,May tinh bang
+SP00550,Xiaomi Pad 6,Xiaomi,7400000,105,May tinh bang
+SP00551,iPhone 15,Apple,18250000,222,Phu kien
+SP00552,Galaxy S24,Samsung,15500000,247,May tinh bang
+SP00553,Redmi Note 13,Xiaomi,6000000,79,May tinh bang
+SP00554,iPhone 16,Apple,21500000,147,Phu kien
+SP00555,OPPO Reno 12,OPPO,9000000,39,Phu kien
+SP00556,Vivo V30,Vivo,8750000,57,Dien thoai
+SP00557,Realme 12,Realme,6200000,216,Phu kien
+SP00558,Galaxy A55,Samsung,9800000,29,May tinh bang
+SP00559,iPad Air,Apple,15000000,57,May tinh bang
+SP00560,Xiaomi Pad 6,Xiaomi,8400000,249,Phu kien
+SP00561,iPhone 15,Apple,18500000,172,Phu kien
+SP00562,Galaxy S24,Samsung,16500000,6,Phu kien
+SP00563,Redmi Note 13,Xiaomi,5500000,7,Dien thoai
+SP00564,iPhone 16,Apple,22000000,179,May tinh bang
+SP00565,OPPO Reno 12,OPPO,9000000,89,Dien thoai
+SP00566,Vivo V30,Vivo,8500000,222,Dien thoai
+SP00567,Realme 12,Realme,6700000,168,May tinh bang
+SP00568,Galaxy A55,Samsung,9300000,36,Phu kien
+SP00569,iPad Air,Apple,14000000,23,Phu kien
+SP00570,Xiaomi Pad 6,Xiaomi,8400000,55,May tinh bang
+SP00571,iPhone 15,Apple,18250000,116,May tinh bang
+SP00572,Galaxy S24,Samsung,16000000,94,May tinh bang
+SP00573,Redmi Note 13,Xiaomi,5500000,198,Phu kien
+SP00574,iPhone 16,Apple,22500000,21,Dien thoai
+SP00575,OPPO Reno 12,OPPO,9000000,40,Phu kien
+SP00576,Vivo V30,Vivo,8000000,172,Dien thoai
+SP00577,Realme 12,Realme,6200000,113,Phu kien
+SP00578,Galaxy A55,Samsung,10050000,124,Phu kien
+SP00579,iPad Air,Apple,14750000,106,May tinh bang
+SP00580,Xiaomi Pad 6,Xiaomi,7900000,193,Phu kien
+SP00581,iPhone 15,Apple,17500000,88,May tinh bang
+SP00582,Galaxy S24,Samsung,15500000,72,Phu kien
+SP00583,Redmi Note 13,Xiaomi,6000000,124,Phu kien
+SP00584,iPhone 16,Apple,22000000,11,Dien thoai
+SP00585,OPPO Reno 12,OPPO,9250000,153,Dien thoai
+SP00586,Vivo V30,Vivo,8000000,52,May tinh bang
+SP00587,Realme 12,Realme,6200000,196,Dien thoai
+SP00588,Galaxy A55,Samsung,9800000,74,May tinh bang
+SP00589,iPad Air,Apple,14000000,1,May tinh bang
+SP00590,Xiaomi Pad 6,Xiaomi,8150000,44,Dien thoai
+SP00591,iPhone 15,Apple,18250000,136,Phu kien
+SP00592,Galaxy S24,Samsung,16000000,128,Phu kien
+SP00593,Redmi Note 13,Xiaomi,5500000,18,May tinh bang
+SP00594,iPhone 16,Apple,21500000,111,Dien thoai
+SP00595,OPPO Reno 12,OPPO,9250000,235,Dien thoai
+SP00596,Vivo V30,Vivo,8500000,147,May tinh bang
+SP00597,Realme 12,Realme,6700000,103,Phu kien
+SP00598,Galaxy A55,Samsung,10050000,74,Dien thoai
+SP00599,iPad Air,Apple,14750000,5,May tinh bang
+SP00600,Xiaomi Pad 6,Xiaomi,7900000,205,Phu kien
+SP00601,iPhone 15,Apple,18250000,212,Phu kien
+SP00602,Galaxy S24,Samsung,16000000,22,May tinh bang
+SP00603,Redmi Note 13,Xiaomi,5000000,62,May tinh bang
+SP00604,iPhone 16,Apple,22500000,102,Phu kien
+SP00605,OPPO Reno 12,OPPO,8500000,101,May tinh bang
+SP00606,Vivo V30,Vivo,8500000,56,May tinh bang
+SP00607,Realme 12,Realme,6200000,19,Phu kien
+SP00608,Galaxy A55,Samsung,9300000,135,Phu kien
+SP00609,iPad Air,Apple,14500000,231,May tinh bang
+SP00610,Xiaomi Pad 6,Xiaomi,7900000,186,Phu kien
+SP00611,iPhone 15,Apple,18000000,60,Dien thoai
+SP00612,Galaxy S24,Samsung,16000000,65,Dien thoai
+SP00613,Redmi Note 13,Xiaomi,5500000,154,Dien thoai
+SP00614,iPhone 16,Apple,21500000,45,Phu kien
+SP00615,OPPO Reno 12,OPPO,9250000,118,Phu kien
+SP00616,Vivo V30,Vivo,9000000,114,Phu kien
+SP00617,Realme 12,Realme,6700000,164,Phu kien
+SP00618,Galaxy A55,Samsung,10300000,82,Phu kien
+SP00619,iPad Air,Apple,14500000,38,May tinh bang
+SP00620,Xiaomi Pad 6,Xiaomi,7400000,120,May tinh bang
+SP00621,iPhone 15,Apple,18000000,203,May tinh bang
+SP00622,Galaxy S24,Samsung,16500000,14,May tinh bang
+SP00623,Redmi Note 13,Xiaomi,6000000,18,May tinh bang
+SP00624,iPhone 16,Apple,22250000,115,Dien thoai
+SP00625,OPPO Reno 12,OPPO,8500000,94,May tinh bang
+SP00626,Vivo V30,Vivo,8000000,165,Dien thoai
+SP00627,Realme 12,Realme,6700000,152,Phu kien
+SP00628,Galaxy A55,Samsung,10050000,118,Phu kien
+SP00629,iPad Air,Apple,15000000,244,Phu kien
+SP00630,Xiaomi Pad 6,Xiaomi,7400000,115,Phu kien
+SP00631,iPhone 15,Apple,18000000,82,Phu kien
+SP00632,Galaxy S24,Samsung,16250000,128,Dien thoai
+SP00633,Redmi Note 13,Xiaomi,5000000,115,Dien thoai
+SP00634,iPhone 16,Apple,22000000,182,Dien thoai
+SP00635,OPPO Reno 12,OPPO,9500000,165,Dien thoai
+SP00636,Vivo V30,Vivo,8000000,63,Phu kien
+SP00637,Realme 12,Realme,6450000,112,Phu kien
+SP00638,Galaxy A55,Samsung,10300000,156,Dien thoai
+SP00639,iPad Air,Apple,14500000,95,May tinh bang
+SP00640,Xiaomi Pad 6,Xiaomi,8150000,104,May tinh bang
+SP00641,iPhone 15,Apple,18500000,13,Phu kien
+SP00642,Galaxy S24,Samsung,16000000,16,May tinh bang
+SP00643,Redmi Note 13,Xiaomi,5000000,142,Phu kien
+SP00644,iPhone 16,Apple,22250000,72,May tinh bang
+SP00645,OPPO Reno 12,OPPO,9500000,223,Dien thoai
+SP00646,Vivo V30,Vivo,8500000,20,Phu kien
+SP00647,Realme 12,Realme,6200000,234,May tinh bang
+SP00648,Galaxy A55,Samsung,9800000,247,Phu kien
+SP00649,iPad Air,Apple,14750000,33,Phu kien
+SP00650,Xiaomi Pad 6,Xiaomi,7400000,79,Phu kien
+SP00651,iPhone 15,Apple,18250000,164,May tinh bang
+SP00652,Galaxy S24,Samsung,16000000,171,Phu kien
+SP00653,Redmi Note 13,Xiaomi,6000000,23,Phu kien
+SP00654,iPhone 16,Apple,22250000,130,May tinh bang
+SP00655,OPPO Reno 12,OPPO,8500000,92,May tinh bang
+SP00656,Vivo V30,Vivo,8500000,243,Dien thoai
+SP00657,Realme 12,Realme,6200000,242,May tinh bang
+SP00658,Galaxy A55,Samsung,9800000,57,Dien thoai
+SP00659,iPad Air,Apple,14500000,19,May tinh bang
+SP00660,Xiaomi Pad 6,Xiaomi,7400000,129,Phu kien
+SP00661,iPhone 15,Apple,18500000,9,Phu kien
+SP00662,Galaxy S24,Samsung,16000000,224,Phu kien
+SP00663,Redmi Note 13,Xiaomi,5500000,152,May tinh bang
+SP00664,iPhone 16,Apple,22000000,41,Dien thoai
+SP00665,OPPO Reno 12,OPPO,9500000,207,Dien thoai
+SP00666,Vivo V30,Vivo,8750000,11,May tinh bang
+SP00667,Realme 12,Realme,6200000,173,Phu kien
+SP00668,Galaxy A55,Samsung,9800000,248,May tinh bang
+SP00669,iPad Air,Apple,15000000,72,Phu kien
+SP00670,Xiaomi Pad 6,Xiaomi,8150000,59,Phu kien
+SP00671,iPhone 15,Apple,18000000,79,May tinh bang
+SP00672,Galaxy S24,Samsung,16000000,94,Phu kien
+SP00673,Redmi Note 13,Xiaomi,6000000,112,May tinh bang
+SP00674,iPhone 16,Apple,22000000,199,May tinh bang
+SP00675,OPPO Reno 12,OPPO,9500000,135,May tinh bang
+SP00676,Vivo V30,Vivo,8500000,209,Dien thoai
+SP00677,Realme 12,Realme,6700000,35,May tinh bang
+SP00678,Galaxy A55,Samsung,9300000,164,May tinh bang
+SP00679,iPad Air,Apple,14500000,141,Dien thoai
+SP00680,Xiaomi Pad 6,Xiaomi,8400000,217,Dien thoai
+SP00681,iPhone 15,Apple,18000000,21,Dien thoai
+SP00682,Galaxy S24,Samsung,16000000,115,Phu kien
+SP00683,Redmi Note 13,Xiaomi,5500000,212,May tinh bang
+SP00684,iPhone 16,Apple,21500000,242,Dien thoai
+SP00685,OPPO Reno 12,OPPO,9250000,226,May tinh bang
+SP00686,Vivo V30,Vivo,8000000,106,Dien thoai
+SP00687,Realme 12,Realme,6450000,128,May tinh bang
+SP00688,Galaxy A55,Samsung,9800000,98,Dien thoai
+SP00689,iPad Air,Apple,14500000,57,Dien thoai
+SP00690,Xiaomi Pad 6,Xiaomi,7900000,238,Dien thoai
+SP00691,iPhone 15,Apple,18000000,202,Dien thoai
+SP00692,Galaxy S24,Samsung,16000000,9,May tinh bang
+SP00693,Redmi Note 13,Xiaomi,5750000,178,Dien thoai
+SP00694,iPhone 16,Apple,22250000,114,Phu kien
+SP00695,OPPO Reno 12,OPPO,8500000,231,Dien thoai
+SP00696,Vivo V30,Vivo,8000000,65,Dien thoai
+SP00697,Realme 12,Realme,6200000,140,Phu kien
+SP00698,Galaxy A55,Samsung,10300000,135,May tinh bang
+SP00699,iPad Air,Apple,14000000,198,May tinh bang
+SP00700,Xiaomi Pad 6,Xiaomi,7900000,77,Dien thoai
+SP00701,iPhone 15,Apple,17500000,61,May tinh bang
+SP00702,Galaxy S24,Samsung,16500000,117,Dien thoai
+SP00703,Redmi Note 13,Xiaomi,5000000,214,May tinh bang
+SP00704,iPhone 16,Apple,22500000,137,Dien thoai
+SP00705,OPPO Reno 12,OPPO,9500000,147,Dien thoai
+SP00706,Vivo V30,Vivo,8500000,74,May tinh bang
+SP00707,Realme 12,Realme,5700000,157,May tinh bang
+SP00708,Galaxy A55,Samsung,9800000,146,May tinh bang
+SP00709,iPad Air,Apple,14500000,170,Phu kien
+SP00710,Xiaomi Pad 6,Xiaomi,7400000,134,May tinh bang
+SP00711,iPhone 15,Apple,17500000,244,Phu kien
+SP00712,Galaxy S24,Samsung,16500000,129,Phu kien
+SP00713,Redmi Note 13,Xiaomi,6000000,5,May tinh bang
+SP00714,iPhone 16,Apple,22250000,11,Phu kien
+SP00715,OPPO Reno 12,OPPO,9250000,95,May tinh bang
+SP00716,Vivo V30,Vivo,8000000,91,Dien thoai
+SP00717,Realme 12,Realme,6200000,61,Phu kien
+SP00718,Galaxy A55,Samsung,9300000,197,Phu kien
+SP00719,iPad Air,Apple,14500000,34,Dien thoai
+SP00720,Xiaomi Pad 6,Xiaomi,7900000,139,May tinh bang
+SP00721,iPhone 15,Apple,18000000,212,Phu kien
+SP00722,Galaxy S24,Samsung,16250000,178,May tinh bang
+SP00723,Redmi Note 13,Xiaomi,5500000,207,Dien thoai
+SP00724,iPhone 16,Apple,21500000,183,May tinh bang
+SP00725,OPPO Reno 12,OPPO,8500000,75,Dien thoai
+SP00726,Vivo V30,Vivo,8000000,202,Dien thoai
+SP00727,Realme 12,Realme,5700000,80,May tinh bang
+SP00728,Galaxy A55,Samsung,10300000,101,Phu kien
+SP00729,iPad Air,Apple,14750000,64,Dien thoai
+SP00730,Xiaomi Pad 6,Xiaomi,7900000,73,May tinh bang
+SP00731,iPhone 15,Apple,17500000,221,Phu kien
+SP00732,Galaxy S24,Samsung,16000000,69,Dien thoai
+SP00733,Redmi Note 13,Xiaomi,5500000,111,May tinh bang
+SP00734,iPhone 16,Apple,22250000,229,May tinh bang
+SP00735,OPPO Reno 12,OPPO,9000000,249,Dien thoai
+SP00736,Vivo V30,Vivo,8750000,177,May tinh bang
+SP00737,Realme 12,Realme,6200000,236,Phu kien
+SP00738,Galaxy A55,Samsung,9800000,205,Dien thoai
+SP00739,iPad Air,Apple,14750000,20,May tinh bang
+SP00740,Xiaomi Pad 6,Xiaomi,8400000,210,Dien thoai
+SP00741,iPhone 15,Apple,18500000,75,May tinh bang
+SP00742,Galaxy S24,Samsung,15500000,20,May tinh bang
+SP00743,Redmi Note 13,Xiaomi,5500000,78,May tinh bang
+SP00744,iPhone 16,Apple,22500000,183,May tinh bang
+SP00745,OPPO Reno 12,OPPO,9000000,176,May tinh bang
+SP00746,Vivo V30,Vivo,8500000,114,Dien thoai
+SP00747,Realme 12,Realme,6200000,157,May tinh bang
+SP00748,Galaxy A55,Samsung,9800000,163,Dien thoai
+SP00749,iPad Air,Apple,14000000,171,Phu kien
+SP00750,Xiaomi Pad 6,Xiaomi,8150000,93,Phu kien
+SP00751,iPhone 15,Apple,18000000,243,Dien thoai
+SP00752,Galaxy S24,Samsung,16000000,217,Phu kien
+SP00753,Redmi Note 13,Xiaomi,5750000,8,Dien thoai
+SP00754,iPhone 16,Apple,21500000,60,Phu kien
+SP00755,OPPO Reno 12,OPPO,9000000,92,May tinh bang
+SP00756,Vivo V30,Vivo,9000000,8,Phu kien
+SP00757,Realme 12,Realme,6200000,173,May tinh bang
+SP00758,Galaxy A55,Samsung,9800000,95,May tinh bang
+SP00759,iPad Air,Apple,14000000,146,Dien thoai
+SP00760,Xiaomi Pad 6,Xiaomi,8400000,93,May tinh bang
+SP00761,iPhone 15,Apple,18000000,166,May tinh bang
+SP00762,Galaxy S24,Samsung,16000000,245,Dien thoai
+SP00763,Redmi Note 13,Xiaomi,5000000,188,Dien thoai
+SP00764,iPhone 16,Apple,22250000,132,May tinh bang
+SP00765,OPPO Reno 12,OPPO,9500000,30,May tinh bang
+SP00766,Vivo V30,Vivo,8500000,180,May tinh bang
+SP00767,Realme 12,Realme,6200000,156,May tinh bang
+SP00768,Galaxy A55,Samsung,10050000,51,Dien thoai
+SP00769,iPad Air,Apple,14500000,218,Dien thoai
+SP00770,Xiaomi Pad 6,Xiaomi,8150000,44,Phu kien
+SP00771,iPhone 15,Apple,18250000,22,Phu kien
+SP00772,Galaxy S24,Samsung,16000000,170,May tinh bang
+SP00773,Redmi Note 13,Xiaomi,5000000,140,Phu kien
+SP00774,iPhone 16,Apple,22000000,228,May tinh bang
+SP00775,OPPO Reno 12,OPPO,9000000,182,Phu kien
+SP00776,Vivo V30,Vivo,8500000,203,May tinh bang
+SP00777,Realme 12,Realme,6700000,57,Dien thoai
+SP00778,Galaxy A55,Samsung,9800000,202,Dien thoai
+SP00779,iPad Air,Apple,14500000,202,May tinh bang
+SP00780,Xiaomi Pad 6,Xiaomi,7400000,92,Phu kien
+SP00781,iPhone 15,Apple,18500000,94,May tinh bang
+SP00782,Galaxy S24,Samsung,16500000,33,Phu kien
+SP00783,Redmi Note 13,Xiaomi,5000000,16,May tinh bang
+SP00784,iPhone 16,Apple,22250000,183,Phu kien
+SP00785,OPPO Reno 12,OPPO,9250000,134,May tinh bang
+SP00786,Vivo V30,Vivo,8750000,210,Phu kien
+SP00787,Realme 12,Realme,5700000,32,May tinh bang
+SP00788,Galaxy A55,Samsung,9300000,115,May tinh bang
+SP00789,iPad Air,Apple,15000000,88,Dien thoai
+SP00790,Xiaomi Pad 6,Xiaomi,8400000,163,Phu kien
+SP00791,iPhone 15,Apple,18000000,196,Dien thoai
+SP00792,Galaxy S24,Samsung,16250000,128,Dien thoai
+SP00793,Redmi Note 13,Xiaomi,5000000,132,Dien thoai
+SP00794,iPhone 16,Apple,22000000,42,Dien thoai
+SP00795,OPPO Reno 12,OPPO,9000000,239,Phu kien
+SP00796,Vivo V30,Vivo,8500000,88,Phu kien
+SP00797,Realme 12,Realme,6200000,216,Dien thoai
+SP00798,Galaxy A55,Samsung,9800000,50,Phu kien
+SP00799,iPad Air,Apple,15000000,70,Dien thoai
+SP00800,Xiaomi Pad 6,Xiaomi,7900000,157,Phu kien
+SP00801,iPhone 15,Apple,17500000,128,Phu kien
+SP00802,Galaxy S24,Samsung,16000000,151,Phu kien
+SP00803,Redmi Note 13,Xiaomi,5500000,43,Phu kien
+SP00804,iPhone 16,Apple,22500000,184,Phu kien
+SP00805,OPPO Reno 12,OPPO,9000000,215,Phu kien
+SP00806,Vivo V30,Vivo,8000000,211,Dien thoai
+SP00807,Realme 12,Realme,5700000,11,Phu kien
+SP00808,Galaxy A55,Samsung,10300000,67,Phu kien
+SP00809,iPad Air,Apple,14500000,196,Phu kien
+SP00810,Xiaomi Pad 6,Xiaomi,8150000,158,Phu kien
+SP00811,iPhone 15,Apple,17500000,127,Phu kien
+SP00812,Galaxy S24,Samsung,16500000,74,Phu kien
+SP00813,Redmi Note 13,Xiaomi,5500000,123,Dien thoai
+SP00814,iPhone 16,Apple,22250000,76,May tinh bang
+SP00815,OPPO Reno 12,OPPO,8500000,176,Dien thoai
+SP00816,Vivo V30,Vivo,8500000,112,May tinh bang
+SP00817,Realme 12,Realme,6450000,118,Dien thoai
+SP00818,Galaxy A55,Samsung,9800000,155,Dien thoai
+SP00819,iPad Air,Apple,14500000,220,Phu kien
+SP00820,Xiaomi Pad 6,Xiaomi,7900000,187,May tinh bang
+SP00821,iPhone 15,Apple,18250000,33,May tinh bang
+SP00822,Galaxy S24,Samsung,16500000,143,Dien thoai
+SP00823,Redmi Note 13,Xiaomi,5500000,61,May tinh bang
+SP00824,iPhone 16,Apple,21500000,68,May tinh bang
+SP00825,OPPO Reno 12,OPPO,9000000,36,Dien thoai
+SP00826,Vivo V30,Vivo,8000000,74,May tinh bang
+SP00827,Realme 12,Realme,6700000,107,Dien thoai
+SP00828,Galaxy A55,Samsung,9800000,208,May tinh bang
+SP00829,iPad Air,Apple,15000000,184,May tinh bang
+SP00830,Xiaomi Pad 6,Xiaomi,7900000,195,Dien thoai
+SP00831,iPhone 15,Apple,18250000,131,May tinh bang
+SP00832,Galaxy S24,Samsung,16250000,225,May tinh bang
+SP00833,Redmi Note 13,Xiaomi,5750000,5,Dien thoai
+SP00834,iPhone 16,Apple,22250000,129,May tinh bang
+SP00835,OPPO Reno 12,OPPO,9000000,55,Phu kien
+SP00836,Vivo V30,Vivo,8500000,12,Dien thoai
+SP00837,Realme 12,Realme,6200000,126,Phu kien
+SP00838,Galaxy A55,Samsung,10050000,73,Phu kien
+SP00839,iPad Air,Apple,14000000,216,Dien thoai
+SP00840,Xiaomi Pad 6,Xiaomi,8150000,34,May tinh bang
+SP00841,iPhone 15,Apple,18000000,195,May tinh bang
+SP00842,Galaxy S24,Samsung,16000000,11,May tinh bang
+SP00843,Redmi Note 13,Xiaomi,5000000,145,Phu kien
+SP00844,iPhone 16,Apple,22000000,92,Phu kien
+SP00845,OPPO Reno 12,OPPO,9000000,18,May tinh bang
+SP00846,Vivo V30,Vivo,9000000,115,Phu kien
+SP00847,Realme 12,Realme,6200000,211,Phu kien
+SP00848,Galaxy A55,Samsung,10300000,30,Dien thoai
+SP00849,iPad Air,Apple,14000000,100,May tinh bang
+SP00850,Xiaomi Pad 6,Xiaomi,7900000,142,May tinh bang
+SP00851,iPhone 15,Apple,18000000,50,Phu kien
+SP00852,Galaxy S24,Samsung,16500000,102,Phu kien
+SP00853,Redmi Note 13,Xiaomi,5000000,11,Dien thoai
+SP00854,iPhone 16,Apple,22000000,182,May tinh bang
+SP00855,OPPO Reno 12,OPPO,9250000,132,May tinh bang
+SP00856,Vivo V30,Vivo,8500000,155,Phu kien
+SP00857,Realme 12,Realme,6200000,83,Phu kien
+SP00858,Galaxy A55,Samsung,9800000,41,May tinh bang
+SP00859,iPad Air,Apple,15000000,189,May tinh bang
+SP00860,Xiaomi Pad 6,Xiaomi,8400000,86,Phu kien
+SP00861,iPhone 15,Apple,18500000,136,May tinh bang
+SP00862,Galaxy S24,Samsung,16500000,76,May tinh bang
+SP00863,Redmi Note 13,Xiaomi,5000000,94,May tinh bang
+SP00864,iPhone 16,Apple,21500000,250,May tinh bang
+SP00865,OPPO Reno 12,OPPO,9500000,78,Phu kien
+SP00866,Vivo V30,Vivo,8000000,152,May tinh bang
+SP00867,Realme 12,Realme,6200000,247,Phu kien
+SP00868,Galaxy A55,Samsung,10300000,147,Dien thoai
+SP00869,iPad Air,Apple,14000000,149,May tinh bang
+SP00870,Xiaomi Pad 6,Xiaomi,7900000,134,Phu kien
+SP00871,iPhone 15,Apple,18500000,198,May tinh bang
+SP00872,Galaxy S24,Samsung,16000000,210,Phu kien
+SP00873,Redmi Note 13,Xiaomi,5500000,8,Phu kien
+SP00874,iPhone 16,Apple,21500000,48,Dien thoai
+SP00875,OPPO Reno 12,OPPO,9250000,80,May tinh bang
+SP00876,Vivo V30,Vivo,8500000,105,Phu kien
+SP00877,Realme 12,Realme,6200000,105,Phu kien
+SP00878,Galaxy A55,Samsung,10300000,235,May tinh bang
+SP00879,iPad Air,Apple,14000000,180,Dien thoai
+SP00880,Xiaomi Pad 6,Xiaomi,8400000,53,Phu kien
+SP00881,iPhone 15,Apple,18000000,169,May tinh bang
+SP00882,Galaxy S24,Samsung,16500000,96,May tinh bang
+SP00883,Redmi Note 13,Xiaomi,5500000,117,Phu kien
+SP00884,iPhone 16,Apple,22000000,139,May tinh bang
+SP00885,OPPO Reno 12,OPPO,9000000,156,May tinh bang
+SP00886,Vivo V30,Vivo,8500000,245,Dien thoai
+SP00887,Realme 12,Realme,6200000,142,May tinh bang
+SP00888,Galaxy A55,Samsung,9800000,241,May tinh bang
+SP00889,iPad Air,Apple,14500000,180,Dien thoai
+SP00890,Xiaomi Pad 6,Xiaomi,8150000,81,May tinh bang
+SP00891,iPhone 15,Apple,18000000,143,Phu kien
+SP00892,Galaxy S24,Samsung,16000000,73,Dien thoai
+SP00893,Redmi Note 13,Xiaomi,6000000,173,Phu kien
+SP00894,iPhone 16,Apple,22250000,229,May tinh bang
+SP00895,OPPO Reno 12,OPPO,9000000,244,Dien thoai
+SP00896,Vivo V30,Vivo,8500000,10,May tinh bang
+SP00897,Realme 12,Realme,5700000,88,May tinh bang
+SP00898,Galaxy A55,Samsung,9800000,191,May tinh bang
+SP00899,iPad Air,Apple,14500000,51,Phu kien
+SP00900,Xiaomi Pad 6,Xiaomi,7900000,238,Phu kien
+SP00901,iPhone 15,Apple,18000000,35,Dien thoai
+SP00902,Galaxy S24,Samsung,16500000,189,Phu kien
+SP00903,Redmi Note 13,Xiaomi,5500000,62,Dien thoai
+SP00904,iPhone 16,Apple,22500000,57,Phu kien
+SP00905,OPPO Reno 12,OPPO,9000000,13,Dien thoai
+SP00906,Vivo V30,Vivo,8750000,84,Phu kien
+SP00907,Realme 12,Realme,6450000,25,Phu kien
+SP00908,Galaxy A55,Samsung,9800000,1,Phu kien
+SP00909,iPad Air,Apple,14500000,104,Phu kien
+SP00910,Xiaomi Pad 6,Xiaomi,8150000,122,Phu kien
+SP00911,iPhone 15,Apple,18000000,193,May tinh bang
+SP00912,Galaxy S24,Samsung,16000000,73,Phu kien
+SP00913,Redmi Note 13,Xiaomi,5000000,232,Dien thoai
+SP00914,iPhone 16,Apple,22500000,59,Phu kien
+SP00915,OPPO Reno 12,OPPO,8500000,233,Dien thoai
+SP00916,Vivo V30,Vivo,8750000,225,Dien thoai
+SP00917,Realme 12,Realme,5700000,214,May tinh bang
+SP00918,Galaxy A55,Samsung,10050000,47,Phu kien
+SP00919,iPad Air,Apple,14500000,224,Dien thoai
+SP00920,Xiaomi Pad 6,Xiaomi,7400000,76,Phu kien
+SP00921,iPhone 15,Apple,18500000,27,May tinh bang
+SP00922,Galaxy S24,Samsung,16000000,116,Phu kien
+SP00923,Redmi Note 13,Xiaomi,6000000,134,May tinh bang
+SP00924,iPhone 16,Apple,22000000,217,Phu kien
+SP00925,OPPO Reno 12,OPPO,9250000,69,Dien thoai
+SP00926,Vivo V30,Vivo,8000000,84,Dien thoai
+SP00927,Realme 12,Realme,6450000,165,May tinh bang
+SP00928,Galaxy A55,Samsung,9800000,3,Phu kien
+SP00929,iPad Air,Apple,14500000,202,May tinh bang
+SP00930,Xiaomi Pad 6,Xiaomi,8400000,172,Dien thoai
+SP00931,iPhone 15,Apple,18000000,156,Phu kien
+SP00932,Galaxy S24,Samsung,16250000,211,May tinh bang
+SP00933,Redmi Note 13,Xiaomi,6000000,83,Dien thoai
+SP00934,iPhone 16,Apple,22250000,171,Dien thoai
+SP00935,OPPO Reno 12,OPPO,9000000,35,May tinh bang
+SP00936,Vivo V30,Vivo,8500000,239,Dien thoai
+SP00937,Realme 12,Realme,5700000,66,May tinh bang
+SP00938,Galaxy A55,Samsung,9800000,114,May tinh bang
+SP00939,iPad Air,Apple,14500000,77,Phu kien
+SP00940,Xiaomi Pad 6,Xiaomi,8400000,2,May tinh bang
+SP00941,iPhone 15,Apple,18000000,177,Dien thoai
+SP00942,Galaxy S24,Samsung,15500000,170,Dien thoai
+SP00943,Redmi Note 13,Xiaomi,5750000,78,Dien thoai
+SP00944,iPhone 16,Apple,22250000,175,Phu kien
+SP00945,OPPO Reno 12,OPPO,9000000,176,Dien thoai
+SP00946,Vivo V30,Vivo,8500000,94,Phu kien
+SP00947,Realme 12,Realme,6200000,56,Dien thoai
+SP00948,Galaxy A55,Samsung,10050000,39,May tinh bang
+SP00949,iPad Air,Apple,15000000,95,May tinh bang
+SP00950,Xiaomi Pad 6,Xiaomi,8400000,233,May tinh bang
+SP00951,iPhone 15,Apple,18500000,205,Phu kien
+SP00952,Galaxy S24,Samsung,16000000,195,Dien thoai
+SP00953,Redmi Note 13,Xiaomi,6000000,223,Dien thoai
+SP00954,iPhone 16,Apple,22500000,114,Phu kien
+SP00955,OPPO Reno 12,OPPO,9000000,19,Phu kien
+SP00956,Vivo V30,Vivo,8000000,15,Phu kien
+SP00957,Realme 12,Realme,6700000,51,Phu kien
+SP00958,Galaxy A55,Samsung,10300000,38,Dien thoai
+SP00959,iPad Air,Apple,14500000,218,Phu kien
+SP00960,Xiaomi Pad 6,Xiaomi,8150000,29,Phu kien
+SP00961,iPhone 15,Apple,18000000,183,Phu kien
+SP00962,Galaxy S24,Samsung,16250000,23,Phu kien
+SP00963,Redmi Note 13,Xiaomi,5750000,207,Dien thoai
+SP00964,iPhone 16,Apple,22250000,33,Phu kien
+SP00965,OPPO Reno 12,OPPO,9250000,116,Phu kien
+SP00966,Vivo V30,Vivo,8000000,143,May tinh bang
+SP00967,Realme 12,Realme,6200000,185,Dien thoai
+SP00968,Galaxy A55,Samsung,10050000,65,Dien thoai
+SP00969,iPad Air,Apple,14500000,148,Dien thoai
+SP00970,Xiaomi Pad 6,Xiaomi,7400000,108,May tinh bang
+SP00971,iPhone 15,Apple,17500000,138,Dien thoai
+SP00972,Galaxy S24,Samsung,15500000,239,May tinh bang
+SP00973,Redmi Note 13,Xiaomi,5000000,73,May tinh bang
+SP00974,iPhone 16,Apple,22000000,196,Dien thoai
+SP00975,OPPO Reno 12,OPPO,9250000,95,May tinh bang
+SP00976,Vivo V30,Vivo,8750000,222,May tinh bang
+SP00977,Realme 12,Realme,6450000,20,Phu kien
+SP00978,Galaxy A55,Samsung,10300000,34,Phu kien
+SP00979,iPad Air,Apple,14500000,30,Dien thoai
+SP00980,Xiaomi Pad 6,Xiaomi,8400000,100,Phu kien
+SP00981,iPhone 15,Apple,18000000,186,Dien thoai
+SP00982,Galaxy S24,Samsung,15500000,193,Dien thoai
+SP00983,Redmi Note 13,Xiaomi,5500000,118,Phu kien
+SP00984,iPhone 16,Apple,22500000,108,Phu kien
+SP00985,OPPO Reno 12,OPPO,9250000,210,Dien thoai
+SP00986,Vivo V30,Vivo,8500000,117,May tinh bang
+SP00987,Realme 12,Realme,6200000,70,Dien thoai
+SP00988,Galaxy A55,Samsung,9300000,8,Phu kien
+SP00989,iPad Air,Apple,14750000,157,Dien thoai
+SP00990,Xiaomi Pad 6,Xiaomi,7900000,52,Dien thoai
+SP00991,iPhone 15,Apple,17500000,152,Dien thoai
+SP00992,Galaxy S24,Samsung,16250000,153,Phu kien
+SP00993,Redmi Note 13,Xiaomi,5000000,62,Phu kien
+SP00994,iPhone 16,Apple,21500000,102,May tinh bang
+SP00995,OPPO Reno 12,OPPO,9000000,138,Dien thoai
+SP00996,Vivo V30,Vivo,8000000,35,Phu kien
+SP00997,Realme 12,Realme,6200000,59,Phu kien
+SP00998,Galaxy A55,Samsung,10300000,81,Phu kien
+SP00999,iPad Air,Apple,15000000,197,Phu kien
+SP01000,Xiaomi Pad 6,Xiaomi,7900000,60,May tinh bang
+SP01001,iPhone 15,Apple,18000000,169,Phu kien
+SP01002,Galaxy S24,Samsung,16000000,105,May tinh bang
+SP01003,Redmi Note 13,Xiaomi,5500000,15,Phu kien
+SP01004,iPhone 16,Apple,22500000,225,Phu kien
+SP01005,OPPO Reno 12,OPPO,9000000,160,Phu kien
+SP01006,Vivo V30,Vivo,8750000,142,May tinh bang
+SP01007,Realme 12,Realme,5700000,248,May tinh bang
+SP01008,Galaxy A55,Samsung,10050000,201,Phu kien
+SP01009,iPad Air,Apple,14500000,178,May tinh bang
+SP01010,Xiaomi Pad 6,Xiaomi,8150000,38,May tinh bang
+SP01011,iPhone 15,Apple,18250000,47,Phu kien
+SP01012,Galaxy S24,Samsung,16250000,61,Dien thoai
+SP01013,Redmi Note 13,Xiaomi,5500000,219,Phu kien
+SP01014,iPhone 16,Apple,22000000,206,May tinh bang
+SP01015,OPPO Reno 12,OPPO,8500000,143,May tinh bang
+SP01016,Vivo V30,Vivo,8750000,142,Phu kien
+SP01017,Realme 12,Realme,6200000,99,Dien thoai
+SP01018,Galaxy A55,Samsung,9800000,52,May tinh bang
+SP01019,iPad Air,Apple,14000000,236,May tinh bang
+SP01020,Xiaomi Pad 6,Xiaomi,7900000,23,Phu kien
+SP01021,iPhone 15,Apple,18000000,13,May tinh bang
+SP01022,Galaxy S24,Samsung,16250000,172,Phu kien
+SP01023,Redmi Note 13,Xiaomi,6000000,10,Dien thoai
+SP01024,iPhone 16,Apple,22000000,205,Phu kien
+SP01025,OPPO Reno 12,OPPO,9500000,55,May tinh bang
+SP01026,Vivo V30,Vivo,8500000,222,May tinh bang
+SP01027,Realme 12,Realme,6200000,244,Dien thoai
+SP01028,Galaxy A55,Samsung,9800000,239,Dien thoai
+SP01029,iPad Air,Apple,14000000,191,May tinh bang
+SP01030,Xiaomi Pad 6,Xiaomi,7900000,178,Phu kien
+SP01031,iPhone 15,Apple,18000000,101,Dien thoai
+SP01032,Galaxy S24,Samsung,16500000,82,May tinh bang
+SP01033,Redmi Note 13,Xiaomi,5750000,119,Phu kien
+SP01034,iPhone 16,Apple,22000000,78,May tinh bang
+SP01035,OPPO Reno 12,OPPO,9000000,131,May tinh bang
+SP01036,Vivo V30,Vivo,8750000,25,Phu kien
+SP01037,Realme 12,Realme,6450000,194,May tinh bang
+SP01038,Galaxy A55,Samsung,9800000,94,May tinh bang
+SP01039,iPad Air,Apple,14750000,11,Phu kien
+SP01040,Xiaomi Pad 6,Xiaomi,7900000,189,Dien thoai
+SP01041,iPhone 15,Apple,17500000,66,Phu kien
+SP01042,Galaxy S24,Samsung,16500000,148,Phu kien
+SP01043,Redmi Note 13,Xiaomi,5750000,75,Dien thoai
+SP01044,iPhone 16,Apple,22000000,84,Dien thoai
+SP01045,OPPO Reno 12,OPPO,9250000,145,Dien thoai
+SP01046,Vivo V30,Vivo,8750000,140,Phu kien
+SP01047,Realme 12,Realme,6200000,65,May tinh bang
+SP01048,Galaxy A55,Samsung,10050000,117,Dien thoai
+SP01049,iPad Air,Apple,14500000,43,Dien thoai
+SP01050,Xiaomi Pad 6,Xiaomi,8400000,125,Dien thoai
+SP01051,iPhone 15,Apple,18500000,164,Dien thoai
+SP01052,Galaxy S24,Samsung,16500000,8,Dien thoai
+SP01053,Redmi Note 13,Xiaomi,5000000,195,Dien thoai
+SP01054,iPhone 16,Apple,22250000,35,Phu kien
+SP01055,OPPO Reno 12,OPPO,9000000,17,Phu kien
+SP01056,Vivo V30,Vivo,8500000,2,Dien thoai
+SP01057,Realme 12,Realme,6700000,116,May tinh bang
+SP01058,Galaxy A55,Samsung,9300000,158,Phu kien
+SP01059,iPad Air,Apple,15000000,233,May tinh bang
+SP01060,Xiaomi Pad 6,Xiaomi,8150000,4,Dien thoai
+SP01061,iPhone 15,Apple,18500000,141,May tinh bang
+SP01062,Galaxy S24,Samsung,15500000,4,Phu kien
+SP01063,Redmi Note 13,Xiaomi,5500000,137,May tinh bang
+SP01064,iPhone 16,Apple,21500000,128,Phu kien
+SP01065,OPPO Reno 12,OPPO,9250000,206,Dien thoai
+SP01066,Vivo V30,Vivo,8000000,235,Dien thoai
+SP01067,Realme 12,Realme,6700000,38,Dien thoai
+SP01068,Galaxy A55,Samsung,9800000,158,Phu kien
+SP01069,iPad Air,Apple,14500000,208,May tinh bang
+SP01070,Xiaomi Pad 6,Xiaomi,7900000,203,May tinh bang
+SP01071,iPhone 15,Apple,17500000,95,May tinh bang
+SP01072,Galaxy S24,Samsung,16250000,144,Dien thoai
+SP01073,Redmi Note 13,Xiaomi,5500000,76,Phu kien
+SP01074,iPhone 16,Apple,21500000,167,Phu kien
+SP01075,OPPO Reno 12,OPPO,8500000,23,May tinh bang
+SP01076,Vivo V30,Vivo,8750000,96,Phu kien
+SP01077,Realme 12,Realme,6450000,14,Phu kien
+SP01078,Galaxy A55,Samsung,9300000,179,Dien thoai
+SP01079,iPad Air,Apple,14000000,127,May tinh bang
+SP01080,Xiaomi Pad 6,Xiaomi,7900000,144,Dien thoai
+SP01081,iPhone 15,Apple,18500000,235,Dien thoai
+SP01082,Galaxy S24,Samsung,16000000,54,Phu kien
+SP01083,Redmi Note 13,Xiaomi,6000000,121,May tinh bang
+SP01084,iPhone 16,Apple,21500000,236,Dien thoai
+SP01085,OPPO Reno 12,OPPO,9000000,230,Phu kien
+SP01086,Vivo V30,Vivo,9000000,168,Dien thoai
+SP01087,Realme 12,Realme,6200000,237,May tinh bang
+SP01088,Galaxy A55,Samsung,9300000,246,Dien thoai
+SP01089,iPad Air,Apple,15000000,36,Phu kien
+SP01090,Xiaomi Pad 6,Xiaomi,8150000,237,Dien thoai
+SP01091,iPhone 15,Apple,18000000,41,Phu kien
+SP01092,Galaxy S24,Samsung,16000000,145,May tinh bang
+SP01093,Redmi Note 13,Xiaomi,6000000,84,May tinh bang
+SP01094,iPhone 16,Apple,22000000,202,Phu kien
+SP01095,OPPO Reno 12,OPPO,8500000,128,Phu kien
+SP01096,Vivo V30,Vivo,8500000,13,Dien thoai
+SP01097,Realme 12,Realme,6450000,59,Dien thoai
+SP01098,Galaxy A55,Samsung,9800000,154,Phu kien
+SP01099,iPad Air,Apple,15000000,101,May tinh bang
+SP01100,Xiaomi Pad 6,Xiaomi,7400000,162,May tinh bang
+SP01101,iPhone 15,Apple,18250000,125,Dien thoai
+SP01102,Galaxy S24,Samsung,16000000,141,May tinh bang
+SP01103,Redmi Note 13,Xiaomi,5750000,47,Phu kien
+SP01104,iPhone 16,Apple,22500000,169,May tinh bang
+SP01105,OPPO Reno 12,OPPO,8500000,197,Phu kien
+SP01106,Vivo V30,Vivo,8500000,204,Dien thoai
+SP01107,Realme 12,Realme,5700000,21,May tinh bang
+SP01108,Galaxy A55,Samsung,9800000,97,Phu kien
+SP01109,iPad Air,Apple,14500000,189,May tinh bang
+SP01110,Xiaomi Pad 6,Xiaomi,7900000,92,Dien thoai
+SP01111,iPhone 15,Apple,17500000,1,May tinh bang
+SP01112,Galaxy S24,Samsung,16250000,92,May tinh bang
+SP01113,Redmi Note 13,Xiaomi,5000000,33,Dien thoai
+SP01114,iPhone 16,Apple,22000000,110,May tinh bang
+SP01115,OPPO Reno 12,OPPO,9500000,142,Phu kien
+SP01116,Vivo V30,Vivo,8750000,26,Dien thoai
+SP01117,Realme 12,Realme,5700000,90,Phu kien
+SP01118,Galaxy A55,Samsung,9300000,152,Phu kien
+SP01119,iPad Air,Apple,14500000,221,May tinh bang
+SP01120,Xiaomi Pad 6,Xiaomi,7400000,74,May tinh bang
+SP01121,iPhone 15,Apple,18250000,199,Dien thoai
+SP01122,Galaxy S24,Samsung,16500000,231,Dien thoai
+SP01123,Redmi Note 13,Xiaomi,6000000,133,Dien thoai
+SP01124,iPhone 16,Apple,22250000,43,Dien thoai
+SP01125,OPPO Reno 12,OPPO,9000000,77,May tinh bang
+SP01126,Vivo V30,Vivo,8750000,37,Dien thoai
+SP01127,Realme 12,Realme,6200000,111,May tinh bang
+SP01128,Galaxy A55,Samsung,10050000,76,May tinh bang
+SP01129,iPad Air,Apple,14000000,92,May tinh bang
+SP01130,Xiaomi Pad 6,Xiaomi,7900000,184,Phu kien
+SP01131,iPhone 15,Apple,18250000,152,Phu kien
+SP01132,Galaxy S24,Samsung,16000000,117,Dien thoai
+SP01133,Redmi Note 13,Xiaomi,5500000,77,Dien thoai
+SP01134,iPhone 16,Apple,22250000,85,Phu kien
+SP01135,OPPO Reno 12,OPPO,9250000,205,May tinh bang
+SP01136,Vivo V30,Vivo,8750000,85,May tinh bang
+SP01137,Realme 12,Realme,6700000,34,May tinh bang
+SP01138,Galaxy A55,Samsung,9800000,154,Phu kien
+SP01139,iPad Air,Apple,14500000,122,May tinh bang
+SP01140,Xiaomi Pad 6,Xiaomi,7900000,246,May tinh bang
+SP01141,iPhone 15,Apple,18000000,74,Phu kien
+SP01142,Galaxy S24,Samsung,16250000,247,Phu kien
+SP01143,Redmi Note 13,Xiaomi,5500000,83,May tinh bang
+SP01144,iPhone 16,Apple,22000000,209,May tinh bang
+SP01145,OPPO Reno 12,OPPO,9000000,29,Phu kien
+SP01146,Vivo V30,Vivo,8500000,151,Phu kien
+SP01147,Realme 12,Realme,6200000,174,Phu kien
+SP01148,Galaxy A55,Samsung,9300000,243,Phu kien
+SP01149,iPad Air,Apple,14750000,241,Phu kien
+SP01150,Xiaomi Pad 6,Xiaomi,7900000,112,May tinh bang
+SP01151,iPhone 15,Apple,17500000,209,May tinh bang
+SP01152,Galaxy S24,Samsung,16250000,35,Phu kien
+SP01153,Redmi Note 13,Xiaomi,5500000,61,May tinh bang
+SP01154,iPhone 16,Apple,22000000,183,May tinh bang
+SP01155,OPPO Reno 12,OPPO,9250000,18,May tinh bang
+SP01156,Vivo V30,Vivo,9000000,122,Phu kien
+SP01157,Realme 12,Realme,6450000,136,Phu kien
+SP01158,Galaxy A55,Samsung,10050000,139,Dien thoai
+SP01159,iPad Air,Apple,14500000,179,Phu kien
+SP01160,Xiaomi Pad 6,Xiaomi,8400000,163,Dien thoai
+SP01161,iPhone 15,Apple,17500000,196,Dien thoai
+SP01162,Galaxy S24,Samsung,16000000,42,Phu kien
+SP01163,Redmi Note 13,Xiaomi,6000000,11,Phu kien
+SP01164,iPhone 16,Apple,22250000,247,May tinh bang
+SP01165,OPPO Reno 12,OPPO,9250000,27,Dien thoai
+SP01166,Vivo V30,Vivo,8000000,66,Dien thoai
+SP01167,Realme 12,Realme,6700000,191,Phu kien
+SP01168,Galaxy A55,Samsung,10300000,148,Phu kien
+SP01169,iPad Air,Apple,15000000,56,May tinh bang
+SP01170,Xiaomi Pad 6,Xiaomi,7900000,100,May tinh bang
+SP01171,iPhone 15,Apple,18500000,176,Phu kien
+SP01172,Galaxy S24,Samsung,16000000,88,Dien thoai
+SP01173,Redmi Note 13,Xiaomi,5750000,26,May tinh bang
+SP01174,iPhone 16,Apple,22250000,235,Dien thoai
+SP01175,OPPO Reno 12,OPPO,8500000,212,Phu kien
+SP01176,Vivo V30,Vivo,8500000,89,May tinh bang
+SP01177,Realme 12,Realme,6200000,116,Dien thoai
+SP01178,Galaxy A55,Samsung,10300000,123,May tinh bang
+SP01179,iPad Air,Apple,14750000,24,May tinh bang
+SP01180,Xiaomi Pad 6,Xiaomi,8150000,81,Dien thoai
+SP01181,iPhone 15,Apple,18000000,11,Phu kien
+SP01182,Galaxy S24,Samsung,15500000,5,May tinh bang
+SP01183,Redmi Note 13,Xiaomi,5000000,173,Dien thoai
+SP01184,iPhone 16,Apple,22000000,132,Dien thoai
+SP01185,OPPO Reno 12,OPPO,9500000,40,May tinh bang
+SP01186,Vivo V30,Vivo,9000000,109,May tinh bang
+SP01187,Realme 12,Realme,6200000,204,May tinh bang
+SP01188,Galaxy A55,Samsung,9800000,47,Phu kien
+SP01189,iPad Air,Apple,14750000,101,Dien thoai
+SP01190,Xiaomi Pad 6,Xiaomi,8400000,226,Dien thoai
+SP01191,iPhone 15,Apple,18250000,151,May tinh bang
+SP01192,Galaxy S24,Samsung,16250000,1,Phu kien
+SP01193,Redmi Note 13,Xiaomi,5500000,52,May tinh bang
+SP01194,iPhone 16,Apple,21500000,147,Dien thoai
+SP01195,OPPO Reno 12,OPPO,9500000,47,May tinh bang
+SP01196,Vivo V30,Vivo,8500000,50,May tinh bang
+SP01197,Realme 12,Realme,5700000,67,Phu kien
+SP01198,Galaxy A55,Samsung,10050000,135,Phu kien
+SP01199,iPad Air,Apple,14500000,152,May tinh bang
+SP01200,Xiaomi Pad 6,Xiaomi,8400000,100,Phu kien
+SP01201,iPhone 15,Apple,17500000,89,May tinh bang
+SP01202,Galaxy S24,Samsung,16250000,158,Dien thoai
+SP01203,Redmi Note 13,Xiaomi,5500000,235,Phu kien
+SP01204,iPhone 16,Apple,22500000,21,Phu kien
+SP01205,OPPO Reno 12,OPPO,9000000,80,Dien thoai
+SP01206,Vivo V30,Vivo,8500000,78,Dien thoai
+SP01207,Realme 12,Realme,6200000,95,Phu kien
+SP01208,Galaxy A55,Samsung,9800000,130,May tinh bang
+SP01209,iPad Air,Apple,14750000,152,Dien thoai
+SP01210,Xiaomi Pad 6,Xiaomi,8400000,98,May tinh bang
+SP01211,iPhone 15,Apple,18000000,124,Phu kien
+SP01212,Galaxy S24,Samsung,16500000,177,Phu kien
+SP01213,Redmi Note 13,Xiaomi,5500000,142,Dien thoai
+SP01214,iPhone 16,Apple,22250000,73,Dien thoai
+SP01215,OPPO Reno 12,OPPO,9000000,80,May tinh bang
+SP01216,Vivo V30,Vivo,9000000,13,May tinh bang
+SP01217,Realme 12,Realme,5700000,124,Dien thoai
+SP01218,Galaxy A55,Samsung,9800000,208,May tinh bang
+SP01219,iPad Air,Apple,15000000,129,Phu kien
+SP01220,Xiaomi Pad 6,Xiaomi,8150000,104,Phu kien
+SP01221,iPhone 15,Apple,18250000,106,Phu kien
+SP01222,Galaxy S24,Samsung,16250000,125,Dien thoai
+SP01223,Redmi Note 13,Xiaomi,5000000,144,Dien thoai
+SP01224,iPhone 16,Apple,22000000,74,Dien thoai
+SP01225,OPPO Reno 12,OPPO,9000000,57,Phu kien
+SP01226,Vivo V30,Vivo,8500000,43,May tinh bang
+SP01227,Realme 12,Realme,6700000,190,May tinh bang
+SP01228,Galaxy A55,Samsung,10300000,130,Dien thoai
+SP01229,iPad Air,Apple,15000000,29,May tinh bang
+SP01230,Xiaomi Pad 6,Xiaomi,8400000,210,May tinh bang
+SP01231,iPhone 15,Apple,18500000,210,Dien thoai
+SP01232,Galaxy S24,Samsung,16250000,139,Dien thoai
+SP01233,Redmi Note 13,Xiaomi,5750000,26,Phu kien
+SP01234,iPhone 16,Apple,22000000,76,Dien thoai
+SP01235,OPPO Reno 12,OPPO,9250000,67,May tinh bang
+SP01236,Vivo V30,Vivo,8000000,112,Dien thoai
+SP01237,Realme 12,Realme,6200000,53,Phu kien
+SP01238,Galaxy A55,Samsung,10300000,176,May tinh bang
+SP01239,iPad Air,Apple,15000000,161,May tinh bang
+SP01240,Xiaomi Pad 6,Xiaomi,7900000,157,Dien thoai
+SP01241,iPhone 15,Apple,18000000,208,Dien thoai
+SP01242,Galaxy S24,Samsung,15500000,145,May tinh bang
+SP01243,Redmi Note 13,Xiaomi,6000000,71,Phu kien
+SP01244,iPhone 16,Apple,22500000,43,May tinh bang
+SP01245,OPPO Reno 12,OPPO,9000000,74,Phu kien
+SP01246,Vivo V30,Vivo,8500000,243,Phu kien
+SP01247,Realme 12,Realme,5700000,34,May tinh bang
+SP01248,Galaxy A55,Samsung,9300000,70,Phu kien
+SP01249,iPad Air,Apple,14500000,179,Dien thoai
+SP01250,Xiaomi Pad 6,Xiaomi,7900000,37,Phu kien
+SP01251,iPhone 15,Apple,18000000,212,Dien thoai
+SP01252,Galaxy S24,Samsung,16250000,125,Dien thoai
+SP01253,Redmi Note 13,Xiaomi,6000000,161,May tinh bang
+SP01254,iPhone 16,Apple,22250000,96,May tinh bang
+SP01255,OPPO Reno 12,OPPO,8500000,162,Dien thoai
+SP01256,Vivo V30,Vivo,8750000,131,Phu kien
+SP01257,Realme 12,Realme,6200000,177,May tinh bang
+SP01258,Galaxy A55,Samsung,10050000,243,May tinh bang
+SP01259,iPad Air,Apple,14500000,148,Dien thoai
+SP01260,Xiaomi Pad 6,Xiaomi,7400000,187,May tinh bang
+SP01261,iPhone 15,Apple,18000000,217,Dien thoai
+SP01262,Galaxy S24,Samsung,16500000,101,Dien thoai
+SP01263,Redmi Note 13,Xiaomi,5750000,211,Dien thoai
+SP01264,iPhone 16,Apple,22250000,68,May tinh bang
+SP01265,OPPO Reno 12,OPPO,9000000,86,Phu kien
+SP01266,Vivo V30,Vivo,9000000,33,Phu kien
+SP01267,Realme 12,Realme,6450000,201,May tinh bang
+SP01268,Galaxy A55,Samsung,9300000,11,Dien thoai
+SP01269,iPad Air,Apple,14750000,4,Dien thoai
+SP01270,Xiaomi Pad 6,Xiaomi,7900000,112,May tinh bang
+SP01271,iPhone 15,Apple,17500000,245,May tinh bang
+SP01272,Galaxy S24,Samsung,16000000,176,Dien thoai
+SP01273,Redmi Note 13,Xiaomi,5500000,40,May tinh bang
+SP01274,iPhone 16,Apple,21500000,167,May tinh bang
+SP01275,OPPO Reno 12,OPPO,9000000,21,May tinh bang
+SP01276,Vivo V30,Vivo,8500000,13,May tinh bang
+SP01277,Realme 12,Realme,6200000,185,Phu kien
+SP01278,Galaxy A55,Samsung,9800000,109,Phu kien
+SP01279,iPad Air,Apple,14000000,180,Dien thoai
+SP01280,Xiaomi Pad 6,Xiaomi,7400000,54,May tinh bang
+SP01281,iPhone 15,Apple,17500000,33,Phu kien
+SP01282,Galaxy S24,Samsung,16000000,132,Phu kien
+SP01283,Redmi Note 13,Xiaomi,5750000,2,Dien thoai
+SP01284,iPhone 16,Apple,22000000,209,Dien thoai
+SP01285,OPPO Reno 12,OPPO,9250000,177,Dien thoai
+SP01286,Vivo V30,Vivo,8750000,18,Dien thoai
+SP01287,Realme 12,Realme,6450000,22,Phu kien
+SP01288,Galaxy A55,Samsung,9300000,26,May tinh bang
+SP01289,iPad Air,Apple,14500000,225,May tinh bang
+SP01290,Xiaomi Pad 6,Xiaomi,7900000,97,Dien thoai
+SP01291,iPhone 15,Apple,18000000,17,Phu kien
+SP01292,Galaxy S24,Samsung,16500000,2,Phu kien
+SP01293,Redmi Note 13,Xiaomi,5500000,112,May tinh bang
+SP01294,iPhone 16,Apple,22000000,160,Phu kien
+SP01295,OPPO Reno 12,OPPO,9000000,235,May tinh bang
+SP01296,Vivo V30,Vivo,9000000,175,May tinh bang
+SP01297,Realme 12,Realme,6200000,22,Dien thoai
+SP01298,Galaxy A55,Samsung,9800000,192,Dien thoai
+SP01299,iPad Air,Apple,15000000,186,May tinh bang
+SP01300,Xiaomi Pad 6,Xiaomi,7900000,246,May tinh bang
+SP01301,iPhone 15,Apple,18000000,202,Dien thoai
+SP01302,Galaxy S24,Samsung,16000000,70,Phu kien
+SP01303,Redmi Note 13,Xiaomi,5000000,63,Phu kien
+SP01304,iPhone 16,Apple,22500000,153,Phu kien
+SP01305,OPPO Reno 12,OPPO,9500000,72,Phu kien
+SP01306,Vivo V30,Vivo,8000000,217,Phu kien
+SP01307,Realme 12,Realme,6200000,52,Phu kien
+SP01308,Galaxy A55,Samsung,10300000,130,Dien thoai
+SP01309,iPad Air,Apple,14750000,75,Phu kien
+SP01310,Xiaomi Pad 6,Xiaomi,7400000,200,Dien thoai
+SP01311,iPhone 15,Apple,18250000,98,Dien thoai
+SP01312,Galaxy S24,Samsung,16000000,127,Phu kien
+SP01313,Redmi Note 13,Xiaomi,6000000,18,Phu kien
+SP01314,iPhone 16,Apple,21500000,92,May tinh bang
+SP01315,OPPO Reno 12,OPPO,9000000,99,Phu kien
+SP01316,Vivo V30,Vivo,8750000,93,Phu kien
+SP01317,Realme 12,Realme,6200000,195,May tinh bang
+SP01318,Galaxy A55,Samsung,9300000,4,Phu kien
+SP01319,iPad Air,Apple,14000000,3,May tinh bang
+SP01320,Xiaomi Pad 6,Xiaomi,7900000,10,Dien thoai
+SP01321,iPhone 15,Apple,18250000,129,May tinh bang
+SP01322,Galaxy S24,Samsung,16500000,196,May tinh bang
+SP01323,Redmi Note 13,Xiaomi,5750000,179,May tinh bang
+SP01324,iPhone 16,Apple,21500000,163,Phu kien
+SP01325,OPPO Reno 12,OPPO,9500000,157,Dien thoai
+SP01326,Vivo V30,Vivo,8500000,21,May tinh bang
+SP01327,Realme 12,Realme,5700000,130,Dien thoai
+SP01328,Galaxy A55,Samsung,9800000,137,May tinh bang
+SP01329,iPad Air,Apple,14750000,150,Phu kien
+SP01330,Xiaomi Pad 6,Xiaomi,7400000,79,Phu kien
+SP01331,iPhone 15,Apple,18250000,186,Dien thoai
+SP01332,Galaxy S24,Samsung,15500000,62,Dien thoai
+SP01333,Redmi Note 13,Xiaomi,5750000,29,May tinh bang
+SP01334,iPhone 16,Apple,22500000,155,Dien thoai
+SP01335,OPPO Reno 12,OPPO,9000000,170,Phu kien
+SP01336,Vivo V30,Vivo,8500000,30,Dien thoai
+SP01337,Realme 12,Realme,6200000,179,Dien thoai
+SP01338,Galaxy A55,Samsung,9800000,127,May tinh bang
+SP01339,iPad Air,Apple,15000000,132,Phu kien
+SP01340,Xiaomi Pad 6,Xiaomi,7900000,42,May tinh bang
+SP01341,iPhone 15,Apple,18000000,191,May tinh bang
+SP01342,Galaxy S24,Samsung,15500000,197,Dien thoai
+SP01343,Redmi Note 13,Xiaomi,5500000,206,May tinh bang
+SP01344,iPhone 16,Apple,22000000,134,Dien thoai
+SP01345,OPPO Reno 12,OPPO,9000000,182,Phu kien
+SP01346,Vivo V30,Vivo,8000000,127,May tinh bang
+SP01347,Realme 12,Realme,6700000,92,Dien thoai
+SP01348,Galaxy A55,Samsung,10050000,219,Phu kien
+SP01349,iPad Air,Apple,14500000,94,Dien thoai
+SP01350,Xiaomi Pad 6,Xiaomi,7900000,197,Dien thoai
+SP01351,iPhone 15,Apple,18500000,172,Phu kien
+SP01352,Galaxy S24,Samsung,15500000,58,Phu kien
+SP01353,Redmi Note 13,Xiaomi,6000000,0,Dien thoai
+SP01354,iPhone 16,Apple,21500000,62,Dien thoai
+SP01355,OPPO Reno 12,OPPO,9250000,93,May tinh bang
+SP01356,Vivo V30,Vivo,8500000,45,Dien thoai
+SP01357,Realme 12,Realme,6700000,205,Phu kien
+SP01358,Galaxy A55,Samsung,10050000,57,May tinh bang
+SP01359,iPad Air,Apple,14500000,106,Phu kien
+SP01360,Xiaomi Pad 6,Xiaomi,7900000,69,Dien thoai
+SP01361,iPhone 15,Apple,18500000,95,Dien thoai
+SP01362,Galaxy S24,Samsung,16500000,172,Dien thoai
+SP01363,Redmi Note 13,Xiaomi,5500000,57,Phu kien
+SP01364,iPhone 16,Apple,21500000,244,May tinh bang
+SP01365,OPPO Reno 12,OPPO,8500000,224,May tinh bang
+SP01366,Vivo V30,Vivo,8500000,198,May tinh bang
+SP01367,Realme 12,Realme,6200000,22,Phu kien
+SP01368,Galaxy A55,Samsung,10050000,2,May tinh bang
+SP01369,iPad Air,Apple,14500000,74,Phu kien
+SP01370,Xiaomi Pad 6,Xiaomi,7900000,189,Phu kien
+SP01371,iPhone 15,Apple,18000000,118,May tinh bang
+SP01372,Galaxy S24,Samsung,16500000,248,May tinh bang
+SP01373,Redmi Note 13,Xiaomi,5500000,187,Phu kien
+SP01374,iPhone 16,Apple,22000000,38,Dien thoai
+SP01375,OPPO Reno 12,OPPO,9250000,6,Dien thoai
+SP01376,Vivo V30,Vivo,9000000,88,Phu kien
+SP01377,Realme 12,Realme,5700000,243,May tinh bang
+SP01378,Galaxy A55,Samsung,9300000,194,Phu kien
+SP01379,iPad Air,Apple,14750000,217,Phu kien
+SP01380,Xiaomi Pad 6,Xiaomi,7900000,26,Dien thoai
+SP01381,iPhone 15,Apple,18500000,60,May tinh bang
+SP01382,Galaxy S24,Samsung,16250000,246,Dien thoai
+SP01383,Redmi Note 13,Xiaomi,5500000,182,May tinh bang
+SP01384,iPhone 16,Apple,21500000,11,Dien thoai
+SP01385,OPPO Reno 12,OPPO,9500000,105,Phu kien
+SP01386,Vivo V30,Vivo,8500000,117,Phu kien
+SP01387,Realme 12,Realme,5700000,148,Dien thoai
+SP01388,Galaxy A55,Samsung,10300000,34,Phu kien
+SP01389,iPad Air,Apple,14750000,19,Phu kien
+SP01390,Xiaomi Pad 6,Xiaomi,8400000,15,May tinh bang
+SP01391,iPhone 15,Apple,18000000,60,May tinh bang
+SP01392,Galaxy S24,Samsung,16000000,217,May tinh bang
+SP01393,Redmi Note 13,Xiaomi,5750000,179,Phu kien
+SP01394,iPhone 16,Apple,22000000,81,May tinh bang
+SP01395,OPPO Reno 12,OPPO,9000000,59,Dien thoai
+SP01396,Vivo V30,Vivo,8500000,34,Phu kien
+SP01397,Realme 12,Realme,5700000,39,Dien thoai
+SP01398,Galaxy A55,Samsung,9800000,115,May tinh bang
+SP01399,iPad Air,Apple,14500000,104,Dien thoai
+SP01400,Xiaomi Pad 6,Xiaomi,8400000,91,Dien thoai
+SP01401,iPhone 15,Apple,18250000,78,May tinh bang
+SP01402,Galaxy S24,Samsung,16000000,218,Dien thoai
+SP01403,Redmi Note 13,Xiaomi,5000000,40,Phu kien
+SP01404,iPhone 16,Apple,22000000,211,Phu kien
+SP01405,OPPO Reno 12,OPPO,9500000,10,Dien thoai
+SP01406,Vivo V30,Vivo,8500000,37,Dien thoai
+SP01407,Realme 12,Realme,6200000,247,May tinh bang
+SP01408,Galaxy A55,Samsung,10050000,131,Dien thoai
+SP01409,iPad Air,Apple,14500000,66,Dien thoai
+SP01410,Xiaomi Pad 6,Xiaomi,7400000,243,May tinh bang
+SP01411,iPhone 15,Apple,18250000,142,Phu kien
+SP01412,Galaxy S24,Samsung,16500000,63,Dien thoai
+SP01413,Redmi Note 13,Xiaomi,5750000,26,Dien thoai
+SP01414,iPhone 16,Apple,21500000,3,Dien thoai
+SP01415,OPPO Reno 12,OPPO,9000000,33,Dien thoai
+SP01416,Vivo V30,Vivo,8750000,95,Phu kien
+SP01417,Realme 12,Realme,5700000,149,Phu kien
+SP01418,Galaxy A55,Samsung,9800000,234,Dien thoai
+SP01419,iPad Air,Apple,14000000,16,Dien thoai
+SP01420,Xiaomi Pad 6,Xiaomi,8150000,207,Dien thoai
+SP01421,iPhone 15,Apple,17500000,231,May tinh bang
+SP01422,Galaxy S24,Samsung,15500000,10,May tinh bang
+SP01423,Redmi Note 13,Xiaomi,5000000,43,Phu kien
+SP01424,iPhone 16,Apple,22250000,210,Phu kien
+SP01425,OPPO Reno 12,OPPO,9250000,127,Dien thoai
+SP01426,Vivo V30,Vivo,8750000,174,May tinh bang
+SP01427,Realme 12,Realme,6200000,90,Dien thoai
+SP01428,Galaxy A55,Samsung,9800000,70,May tinh bang
+SP01429,iPad Air,Apple,14750000,226,Dien thoai
+SP01430,Xiaomi Pad 6,Xiaomi,7400000,157,Phu kien
+SP01431,iPhone 15,Apple,18500000,62,Phu kien
+SP01432,Galaxy S24,Samsung,16000000,127,May tinh bang
+SP01433,Redmi Note 13,Xiaomi,6000000,122,Dien thoai
+SP01434,iPhone 16,Apple,21500000,71,May tinh bang
+SP01435,OPPO Reno 12,OPPO,9000000,107,Dien thoai
+SP01436,Vivo V30,Vivo,9000000,63,Phu kien
+SP01437,Realme 12,Realme,6700000,203,Dien thoai
+SP01438,Galaxy A55,Samsung,10050000,200,Phu kien
+SP01439,iPad Air,Apple,14500000,122,Phu kien
+SP01440,Xiaomi Pad 6,Xiaomi,8150000,88,Phu kien
+SP01441,iPhone 15,Apple,18500000,82,May tinh bang
+SP01442,Galaxy S24,Samsung,16000000,46,Dien thoai
+SP01443,Redmi Note 13,Xiaomi,5500000,152,Dien thoai
+SP01444,iPhone 16,Apple,21500000,229,May tinh bang
+SP01445,OPPO Reno 12,OPPO,8500000,207,May tinh bang
+SP01446,Vivo V30,Vivo,9000000,91,Phu kien
+SP01447,Realme 12,Realme,6200000,249,Dien thoai
+SP01448,Galaxy A55,Samsung,9300000,63,Phu kien
+SP01449,iPad Air,Apple,14500000,68,Phu kien
+SP01450,Xiaomi Pad 6,Xiaomi,7400000,195,Dien thoai
+SP01451,iPhone 15,Apple,18500000,216,May tinh bang
+SP01452,Galaxy S24,Samsung,16000000,239,Dien thoai
+SP01453,Redmi Note 13,Xiaomi,5500000,60,Phu kien
+SP01454,iPhone 16,Apple,22000000,206,Phu kien
+SP01455,OPPO Reno 12,OPPO,9000000,233,Phu kien
+SP01456,Vivo V30,Vivo,8000000,180,Phu kien
+SP01457,Realme 12,Realme,6200000,242,Phu kien
+SP01458,Galaxy A55,Samsung,10300000,36,Phu kien
+SP01459,iPad Air,Apple,14500000,214,May tinh bang
+SP01460,Xiaomi Pad 6,Xiaomi,8400000,79,Dien thoai
+SP01461,iPhone 15,Apple,18250000,9,Dien thoai
+SP01462,Galaxy S24,Samsung,15500000,59,Phu kien
+SP01463,Redmi Note 13,Xiaomi,5500000,5,Phu kien
+SP01464,iPhone 16,Apple,22250000,0,May tinh bang
+SP01465,OPPO Reno 12,OPPO,9500000,51,Dien thoai
+SP01466,Vivo V30,Vivo,8500000,183,Dien thoai
+SP01467,Realme 12,Realme,6200000,15,Dien thoai
+SP01468,Galaxy A55,Samsung,9800000,150,Phu kien
+SP01469,iPad Air,Apple,14500000,198,Dien thoai
+SP01470,Xiaomi Pad 6,Xiaomi,8400000,220,May tinh bang
+SP01471,iPhone 15,Apple,17500000,95,Phu kien
+SP01472,Galaxy S24,Samsung,16250000,150,Dien thoai
+SP01473,Redmi Note 13,Xiaomi,5500000,77,May tinh bang
+SP01474,iPhone 16,Apple,22000000,249,Dien thoai
+SP01475,OPPO Reno 12,OPPO,9250000,202,Phu kien
+SP01476,Vivo V30,Vivo,8750000,166,May tinh bang
+SP01477,Realme 12,Realme,6200000,181,Phu kien
+SP01478,Galaxy A55,Samsung,10300000,201,May tinh bang
+SP01479,iPad Air,Apple,14500000,170,Phu kien
+SP01480,Xiaomi Pad 6,Xiaomi,7900000,96,May tinh bang
+SP01481,iPhone 15,Apple,18000000,32,Dien thoai
+SP01482,Galaxy S24,Samsung,15500000,242,Phu kien
+SP01483,Redmi Note 13,Xiaomi,6000000,100,Phu kien
+SP01484,iPhone 16,Apple,21500000,46,Phu kien
+SP01485,OPPO Reno 12,OPPO,9000000,235,Phu kien
+SP01486,Vivo V30,Vivo,8500000,163,Phu kien
+SP01487,Realme 12,Realme,5700000,239,May tinh bang
+SP01488,Galaxy A55,Samsung,9800000,84,Phu kien
+SP01489,iPad Air,Apple,14000000,60,May tinh bang
+SP01490,Xiaomi Pad 6,Xiaomi,7900000,42,Phu kien
+SP01491,iPhone 15,Apple,17500000,210,Phu kien
+SP01492,Galaxy S24,Samsung,16000000,114,Dien thoai
+SP01493,Redmi Note 13,Xiaomi,5500000,53,Dien thoai
+SP01494,iPhone 16,Apple,21500000,89,May tinh bang
+SP01495,OPPO Reno 12,OPPO,8500000,184,Dien thoai
+SP01496,Vivo V30,Vivo,8000000,98,May tinh bang
+SP01497,Realme 12,Realme,6450000,248,Dien thoai
+SP01498,Galaxy A55,Samsung,10050000,126,May tinh bang
+SP01499,iPad Air,Apple,14500000,139,May tinh bang
+SP01500,Xiaomi Pad 6,Xiaomi,7400000,212,May tinh bang
+SP01501,iPhone 15,Apple,18500000,166,Phu kien
+SP01502,Galaxy S24,Samsung,16000000,41,May tinh bang
+SP01503,Redmi Note 13,Xiaomi,5000000,204,Dien thoai
+SP01504,iPhone 16,Apple,22000000,5,May tinh bang
+SP01505,OPPO Reno 12,OPPO,9000000,243,Dien thoai
+SP01506,Vivo V30,Vivo,8000000,87,Dien thoai
+SP01507,Realme 12,Realme,6450000,41,Phu kien
+SP01508,Galaxy A55,Samsung,9300000,140,Dien thoai
+SP01509,iPad Air,Apple,14500000,152,Phu kien
+SP01510,Xiaomi Pad 6,Xiaomi,8150000,180,Dien thoai
+SP01511,iPhone 15,Apple,18250000,241,Phu kien
+SP01512,Galaxy S24,Samsung,16000000,155,May tinh bang
+SP01513,Redmi Note 13,Xiaomi,5500000,13,Dien thoai
+SP01514,iPhone 16,Apple,22000000,52,Dien thoai
+SP01515,OPPO Reno 12,OPPO,9250000,178,Phu kien
+SP01516,Vivo V30,Vivo,9000000,67,Phu kien
+SP01517,Realme 12,Realme,6200000,76,Dien thoai
+SP01518,Galaxy A55,Samsung,9300000,12,May tinh bang
+SP01519,iPad Air,Apple,15000000,140,May tinh bang
+SP01520,Xiaomi Pad 6,Xiaomi,7900000,13,May tinh bang
+SP01521,iPhone 15,Apple,17500000,109,Dien thoai
+SP01522,Galaxy S24,Samsung,16000000,210,Phu kien
+SP01523,Redmi Note 13,Xiaomi,6000000,122,Dien thoai
+SP01524,iPhone 16,Apple,21500000,6,Dien thoai
+SP01525,OPPO Reno 12,OPPO,9000000,163,May tinh bang
+SP01526,Vivo V30,Vivo,8000000,121,Dien thoai
+SP01527,Realme 12,Realme,6200000,200,May tinh bang
+SP01528,Galaxy A55,Samsung,10050000,125,Phu kien
+SP01529,iPad Air,Apple,14500000,23,Phu kien
+SP01530,Xiaomi Pad 6,Xiaomi,8400000,99,Dien thoai
+SP01531,iPhone 15,Apple,18000000,226,May tinh bang
+SP01532,Galaxy S24,Samsung,16000000,47,May tinh bang
+SP01533,Redmi Note 13,Xiaomi,5000000,67,May tinh bang
+SP01534,iPhone 16,Apple,22250000,67,Dien thoai
+SP01535,OPPO Reno 12,OPPO,9000000,144,Dien thoai
+SP01536,Vivo V30,Vivo,8500000,192,Phu kien
+SP01537,Realme 12,Realme,5700000,21,Phu kien
+SP01538,Galaxy A55,Samsung,9800000,206,Phu kien
+SP01539,iPad Air,Apple,14750000,248,Phu kien
+SP01540,Xiaomi Pad 6,Xiaomi,7900000,141,Dien thoai
+SP01541,iPhone 15,Apple,18250000,209,Phu kien
+SP01542,Galaxy S24,Samsung,16250000,247,Phu kien
+SP01543,Redmi Note 13,Xiaomi,5750000,146,Dien thoai
+SP01544,iPhone 16,Apple,22250000,76,Dien thoai
+SP01545,OPPO Reno 12,OPPO,9250000,231,Phu kien
+SP01546,Vivo V30,Vivo,8000000,128,Phu kien
+SP01547,Realme 12,Realme,6700000,204,Phu kien
+SP01548,Galaxy A55,Samsung,10300000,37,Dien thoai
+SP01549,iPad Air,Apple,14750000,44,Dien thoai
+SP01550,Xiaomi Pad 6,Xiaomi,7900000,206,Dien thoai
+SP01551,iPhone 15,Apple,18000000,10,May tinh bang
+SP01552,Galaxy S24,Samsung,15500000,174,May tinh bang
+SP01553,Redmi Note 13,Xiaomi,5500000,210,Phu kien
+SP01554,iPhone 16,Apple,22000000,213,Phu kien
+SP01555,OPPO Reno 12,OPPO,9000000,81,Phu kien
+SP01556,Vivo V30,Vivo,8000000,22,May tinh bang
+SP01557,Realme 12,Realme,6700000,101,Phu kien
+SP01558,Galaxy A55,Samsung,9800000,219,May tinh bang
+SP01559,iPad Air,Apple,15000000,117,Dien thoai
+SP01560,Xiaomi Pad 6,Xiaomi,8400000,150,Phu kien
+SP01561,iPhone 15,Apple,18250000,28,May tinh bang
+SP01562,Galaxy S24,Samsung,16000000,37,Phu kien
+SP01563,Redmi Note 13,Xiaomi,6000000,149,Dien thoai
+SP01564,iPhone 16,Apple,21500000,144,Dien thoai
+SP01565,OPPO Reno 12,OPPO,9000000,222,Phu kien
+SP01566,Vivo V30,Vivo,8500000,224,May tinh bang
+SP01567,Realme 12,Realme,6200000,98,Phu kien
+SP01568,Galaxy A55,Samsung,10050000,146,Phu kien
+SP01569,iPad Air,Apple,14750000,9,Dien thoai
+SP01570,Xiaomi Pad 6,Xiaomi,7900000,103,Dien thoai
+SP01571,iPhone 15,Apple,18500000,155,Phu kien
+SP01572,Galaxy S24,Samsung,16250000,9,May tinh bang
+SP01573,Redmi Note 13,Xiaomi,5500000,176,Dien thoai
+SP01574,iPhone 16,Apple,21500000,190,May tinh bang
+SP01575,OPPO Reno 12,OPPO,9000000,229,May tinh bang
+SP01576,Vivo V30,Vivo,8000000,86,May tinh bang
+SP01577,Realme 12,Realme,6200000,71,May tinh bang
+SP01578,Galaxy A55,Samsung,9300000,248,Dien thoai
+SP01579,iPad Air,Apple,14500000,76,Phu kien
+SP01580,Xiaomi Pad 6,Xiaomi,8150000,198,May tinh bang
+SP01581,iPhone 15,Apple,18000000,186,May tinh bang
+SP01582,Galaxy S24,Samsung,16500000,165,Dien thoai
+SP01583,Redmi Note 13,Xiaomi,5500000,113,Dien thoai
+SP01584,iPhone 16,Apple,22250000,189,May tinh bang
+SP01585,OPPO Reno 12,OPPO,9500000,222,May tinh bang
+SP01586,Vivo V30,Vivo,8000000,131,Dien thoai
+SP01587,Realme 12,Realme,5700000,79,Phu kien
+SP01588,Galaxy A55,Samsung,10300000,103,Dien thoai
+SP01589,iPad Air,Apple,15000000,225,Phu kien
+SP01590,Xiaomi Pad 6,Xiaomi,7400000,44,Dien thoai
+SP01591,iPhone 15,Apple,18000000,214,Dien thoai
+SP01592,Galaxy S24,Samsung,16000000,8,May tinh bang
+SP01593,Redmi Note 13,Xiaomi,5000000,235,May tinh bang
+SP01594,iPhone 16,Apple,22000000,70,May tinh bang
+SP01595,OPPO Reno 12,OPPO,9250000,129,May tinh bang
+SP01596,Vivo V30,Vivo,8000000,174,Dien thoai
+SP01597,Realme 12,Realme,6200000,95,May tinh bang
+SP01598,Galaxy A55,Samsung,10300000,114,Dien thoai
+SP01599,iPad Air,Apple,14750000,150,Phu kien
+SP01600,Xiaomi Pad 6,Xiaomi,7900000,88,Dien thoai
+SP01601,iPhone 15,Apple,18000000,191,Phu kien
+SP01602,Galaxy S24,Samsung,15500000,72,Dien thoai
+SP01603,Redmi Note 13,Xiaomi,5750000,12,Dien thoai
+SP01604,iPhone 16,Apple,22500000,199,Dien thoai
+SP01605,OPPO Reno 12,OPPO,9000000,165,Dien thoai
+SP01606,Vivo V30,Vivo,8500000,68,Phu kien
+SP01607,Realme 12,Realme,6450000,131,Dien thoai
+SP01608,Galaxy A55,Samsung,9300000,121,Dien thoai
+SP01609,iPad Air,Apple,14500000,153,Dien thoai
+SP01610,Xiaomi Pad 6,Xiaomi,7900000,64,Phu kien
+SP01611,iPhone 15,Apple,18000000,182,Phu kien
+SP01612,Galaxy S24,Samsung,16000000,108,May tinh bang
+SP01613,Redmi Note 13,Xiaomi,5500000,117,May tinh bang
+SP01614,iPhone 16,Apple,22000000,119,May tinh bang
+SP01615,OPPO Reno 12,OPPO,9500000,211,Phu kien
+SP01616,Vivo V30,Vivo,8750000,149,Dien thoai
+SP01617,Realme 12,Realme,5700000,130,Phu kien
+SP01618,Galaxy A55,Samsung,9800000,143,Phu kien
+SP01619,iPad Air,Apple,15000000,155,May tinh bang
+SP01620,Xiaomi Pad 6,Xiaomi,7900000,175,Dien thoai
+SP01621,iPhone 15,Apple,18250000,16,May tinh bang
+SP01622,Galaxy S24,Samsung,16000000,163,May tinh bang
+SP01623,Redmi Note 13,Xiaomi,5500000,66,Phu kien
+SP01624,iPhone 16,Apple,22000000,48,Dien thoai
+SP01625,OPPO Reno 12,OPPO,9500000,195,Dien thoai
+SP01626,Vivo V30,Vivo,8000000,206,Phu kien
+SP01627,Realme 12,Realme,6450000,169,May tinh bang
+SP01628,Galaxy A55,Samsung,9800000,184,Dien thoai
+SP01629,iPad Air,Apple,14750000,75,May tinh bang
+SP01630,Xiaomi Pad 6,Xiaomi,8150000,103,May tinh bang
+SP01631,iPhone 15,Apple,17500000,149,Phu kien
+SP01632,Galaxy S24,Samsung,16500000,208,Dien thoai
+SP01633,Redmi Note 13,Xiaomi,5500000,185,Phu kien
+SP01634,iPhone 16,Apple,22000000,175,Phu kien
+SP01635,OPPO Reno 12,OPPO,9250000,232,Phu kien
+SP01636,Vivo V30,Vivo,8500000,129,May tinh bang
+SP01637,Realme 12,Realme,6200000,215,Phu kien
+SP01638,Galaxy A55,Samsung,10300000,46,May tinh bang
+SP01639,iPad Air,Apple,14000000,120,Dien thoai
+SP01640,Xiaomi Pad 6,Xiaomi,7900000,185,Phu kien
+SP01641,iPhone 15,Apple,18000000,242,Phu kien
+SP01642,Galaxy S24,Samsung,16000000,167,Dien thoai
+SP01643,Redmi Note 13,Xiaomi,5500000,90,Dien thoai
+SP01644,iPhone 16,Apple,22000000,107,May tinh bang
+SP01645,OPPO Reno 12,OPPO,9000000,66,Phu kien
+SP01646,Vivo V30,Vivo,8500000,118,Dien thoai
+SP01647,Realme 12,Realme,6450000,13,Phu kien
+SP01648,Galaxy A55,Samsung,10300000,148,Phu kien
+SP01649,iPad Air,Apple,14000000,120,Dien thoai
+SP01650,Xiaomi Pad 6,Xiaomi,8400000,30,Phu kien
+SP01651,iPhone 15,Apple,18250000,135,May tinh bang
+SP01652,Galaxy S24,Samsung,16250000,13,Dien thoai
+SP01653,Redmi Note 13,Xiaomi,5500000,51,May tinh bang
+SP01654,iPhone 16,Apple,22250000,145,May tinh bang
+SP01655,OPPO Reno 12,OPPO,9000000,80,Phu kien
+SP01656,Vivo V30,Vivo,8500000,199,Dien thoai
+SP01657,Realme 12,Realme,6450000,85,Phu kien
+SP01658,Galaxy A55,Samsung,9800000,80,Phu kien
+SP01659,iPad Air,Apple,14000000,1,May tinh bang
+SP01660,Xiaomi Pad 6,Xiaomi,7900000,53,Dien thoai
+SP01661,iPhone 15,Apple,18500000,195,Dien thoai
+SP01662,Galaxy S24,Samsung,16250000,201,Dien thoai
+SP01663,Redmi Note 13,Xiaomi,5500000,157,May tinh bang
+SP01664,iPhone 16,Apple,22250000,103,May tinh bang
+SP01665,OPPO Reno 12,OPPO,9250000,98,Dien thoai
+SP01666,Vivo V30,Vivo,8000000,136,Dien thoai
+SP01667,Realme 12,Realme,6200000,243,Dien thoai
+SP01668,Galaxy A55,Samsung,9800000,193,Phu kien
+SP01669,iPad Air,Apple,14500000,4,Phu kien
+SP01670,Xiaomi Pad 6,Xiaomi,7400000,160,Phu kien
+SP01671,iPhone 15,Apple,18000000,57,Phu kien
+SP01672,Galaxy S24,Samsung,16000000,79,Dien thoai
+SP01673,Redmi Note 13,Xiaomi,5000000,98,Phu kien
+SP01674,iPhone 16,Apple,22500000,78,Dien thoai
+SP01675,OPPO Reno 12,OPPO,8500000,210,Dien thoai
+SP01676,Vivo V30,Vivo,8500000,242,May tinh bang
+SP01677,Realme 12,Realme,6450000,186,Phu kien
+SP01678,Galaxy A55,Samsung,10300000,134,May tinh bang
+SP01679,iPad Air,Apple,14750000,227,Phu kien
+SP01680,Xiaomi Pad 6,Xiaomi,7900000,87,May tinh bang
+SP01681,iPhone 15,Apple,18000000,192,Dien thoai
+SP01682,Galaxy S24,Samsung,16000000,242,May tinh bang
+SP01683,Redmi Note 13,Xiaomi,5000000,58,Dien thoai
+SP01684,iPhone 16,Apple,22000000,54,Phu kien
+SP01685,OPPO Reno 12,OPPO,8500000,150,Phu kien
+SP01686,Vivo V30,Vivo,8500000,31,May tinh bang
+SP01687,Realme 12,Realme,5700000,96,Phu kien
+SP01688,Galaxy A55,Samsung,9800000,197,Phu kien
+SP01689,iPad Air,Apple,15000000,12,Phu kien
+SP01690,Xiaomi Pad 6,Xiaomi,7400000,169,Dien thoai
+SP01691,iPhone 15,Apple,17500000,12,Phu kien
+SP01692,Galaxy S24,Samsung,15500000,106,May tinh bang
+SP01693,Redmi Note 13,Xiaomi,5750000,31,Phu kien
+SP01694,iPhone 16,Apple,22000000,121,Phu kien
+SP01695,OPPO Reno 12,OPPO,9000000,52,Phu kien
+SP01696,Vivo V30,Vivo,8000000,77,May tinh bang
+SP01697,Realme 12,Realme,5700000,169,Phu kien
+SP01698,Galaxy A55,Samsung,9800000,159,Phu kien
+SP01699,iPad Air,Apple,14500000,107,Dien thoai
+SP01700,Xiaomi Pad 6,Xiaomi,8400000,184,Phu kien
+SP01701,iPhone 15,Apple,17500000,72,Dien thoai
+SP01702,Galaxy S24,Samsung,15500000,127,Dien thoai
+SP01703,Redmi Note 13,Xiaomi,6000000,51,May tinh bang
+SP01704,iPhone 16,Apple,22500000,249,Dien thoai
+SP01705,OPPO Reno 12,OPPO,9000000,180,May tinh bang
+SP01706,Vivo V30,Vivo,8500000,41,Dien thoai
+SP01707,Realme 12,Realme,6700000,127,Dien thoai
+SP01708,Galaxy A55,Samsung,10050000,84,Dien thoai
+SP01709,iPad Air,Apple,14000000,3,Phu kien
+SP01710,Xiaomi Pad 6,Xiaomi,7400000,232,Dien thoai
+SP01711,iPhone 15,Apple,18500000,171,May tinh bang
+SP01712,Galaxy S24,Samsung,16000000,243,Dien thoai
+SP01713,Redmi Note 13,Xiaomi,6000000,19,Phu kien
+SP01714,iPhone 16,Apple,21500000,231,May tinh bang
+SP01715,OPPO Reno 12,OPPO,9000000,116,May tinh bang
+SP01716,Vivo V30,Vivo,8500000,118,Dien thoai
+SP01717,Realme 12,Realme,5700000,208,Dien thoai
+SP01718,Galaxy A55,Samsung,9300000,218,May tinh bang
+SP01719,iPad Air,Apple,14500000,205,Phu kien
+SP01720,Xiaomi Pad 6,Xiaomi,7900000,109,Phu kien
+SP01721,iPhone 15,Apple,17500000,24,Dien thoai
+SP01722,Galaxy S24,Samsung,15500000,218,Dien thoai
+SP01723,Redmi Note 13,Xiaomi,5500000,84,May tinh bang
+SP01724,iPhone 16,Apple,22250000,244,Phu kien
+SP01725,OPPO Reno 12,OPPO,9000000,224,Phu kien
+SP01726,Vivo V30,Vivo,8000000,95,May tinh bang
+SP01727,Realme 12,Realme,6200000,29,May tinh bang
+SP01728,Galaxy A55,Samsung,10050000,246,May tinh bang
+SP01729,iPad Air,Apple,14500000,213,May tinh bang
+SP01730,Xiaomi Pad 6,Xiaomi,8150000,204,May tinh bang
+SP01731,iPhone 15,Apple,18000000,28,Dien thoai
+SP01732,Galaxy S24,Samsung,15500000,241,Dien thoai
+SP01733,Redmi Note 13,Xiaomi,5000000,106,Phu kien
+SP01734,iPhone 16,Apple,22250000,205,Phu kien
+SP01735,OPPO Reno 12,OPPO,9250000,46,Phu kien
+SP01736,Vivo V30,Vivo,8750000,199,May tinh bang
+SP01737,Realme 12,Realme,6700000,7,Phu kien
+SP01738,Galaxy A55,Samsung,9800000,123,May tinh bang
+SP01739,iPad Air,Apple,14000000,227,May tinh bang
+SP01740,Xiaomi Pad 6,Xiaomi,8150000,11,Dien thoai
+SP01741,iPhone 15,Apple,18000000,167,May tinh bang
+SP01742,Galaxy S24,Samsung,15500000,180,Phu kien
+SP01743,Redmi Note 13,Xiaomi,6000000,196,Phu kien
+SP01744,iPhone 16,Apple,22500000,185,Phu kien
+SP01745,OPPO Reno 12,OPPO,9000000,250,Phu kien
+SP01746,Vivo V30,Vivo,8500000,132,Phu kien
+SP01747,Realme 12,Realme,6700000,24,May tinh bang
+SP01748,Galaxy A55,Samsung,9800000,123,May tinh bang
+SP01749,iPad Air,Apple,14750000,38,Phu kien
+SP01750,Xiaomi Pad 6,Xiaomi,8400000,13,Dien thoai
+SP01751,iPhone 15,Apple,18000000,129,May tinh bang
+SP01752,Galaxy S24,Samsung,16250000,222,Dien thoai
+SP01753,Redmi Note 13,Xiaomi,5000000,192,May tinh bang
+SP01754,iPhone 16,Apple,22000000,61,May tinh bang
+SP01755,OPPO Reno 12,OPPO,9000000,12,Phu kien
+SP01756,Vivo V30,Vivo,8500000,140,Phu kien
+SP01757,Realme 12,Realme,6450000,103,Dien thoai
+SP01758,Galaxy A55,Samsung,9300000,117,May tinh bang
+SP01759,iPad Air,Apple,15000000,114,Dien thoai
+SP01760,Xiaomi Pad 6,Xiaomi,8150000,114,May tinh bang
+SP01761,iPhone 15,Apple,17500000,127,Phu kien
+SP01762,Galaxy S24,Samsung,15500000,26,May tinh bang
+SP01763,Redmi Note 13,Xiaomi,5750000,9,Phu kien
+SP01764,iPhone 16,Apple,22500000,0,Dien thoai
+SP01765,OPPO Reno 12,OPPO,9500000,246,Phu kien
+SP01766,Vivo V30,Vivo,8500000,227,Phu kien
+SP01767,Realme 12,Realme,6700000,52,Phu kien
+SP01768,Galaxy A55,Samsung,10050000,243,May tinh bang
+SP01769,iPad Air,Apple,14500000,211,Dien thoai
+SP01770,Xiaomi Pad 6,Xiaomi,7900000,216,May tinh bang
+SP01771,iPhone 15,Apple,18000000,143,Phu kien
+SP01772,Galaxy S24,Samsung,16500000,121,Phu kien
+SP01773,Redmi Note 13,Xiaomi,5500000,183,May tinh bang
+SP01774,iPhone 16,Apple,21500000,24,Phu kien
+SP01775,OPPO Reno 12,OPPO,9000000,0,May tinh bang
+SP01776,Vivo V30,Vivo,8500000,212,Phu kien
+SP01777,Realme 12,Realme,6200000,140,Phu kien
+SP01778,Galaxy A55,Samsung,9800000,179,Dien thoai
+SP01779,iPad Air,Apple,14000000,229,Dien thoai
+SP01780,Xiaomi Pad 6,Xiaomi,8150000,35,Phu kien
+SP01781,iPhone 15,Apple,18250000,27,May tinh bang
+SP01782,Galaxy S24,Samsung,16500000,50,Dien thoai
+SP01783,Redmi Note 13,Xiaomi,5000000,238,May tinh bang
+SP01784,iPhone 16,Apple,22000000,117,Dien thoai
+SP01785,OPPO Reno 12,OPPO,9000000,27,May tinh bang
+SP01786,Vivo V30,Vivo,8000000,237,Phu kien
+SP01787,Realme 12,Realme,6700000,31,May tinh bang
+SP01788,Galaxy A55,Samsung,10050000,168,Phu kien
+SP01789,iPad Air,Apple,15000000,34,May tinh bang
+SP01790,Xiaomi Pad 6,Xiaomi,7400000,135,Phu kien
+SP01791,iPhone 15,Apple,17500000,141,May tinh bang
+SP01792,Galaxy S24,Samsung,16500000,123,Phu kien
+SP01793,Redmi Note 13,Xiaomi,5500000,177,Phu kien
+SP01794,iPhone 16,Apple,22000000,187,Dien thoai
+SP01795,OPPO Reno 12,OPPO,8500000,99,Phu kien
+SP01796,Vivo V30,Vivo,9000000,155,May tinh bang
+SP01797,Realme 12,Realme,6700000,225,May tinh bang
+SP01798,Galaxy A55,Samsung,10050000,250,Phu kien
+SP01799,iPad Air,Apple,14500000,70,May tinh bang
+SP01800,Xiaomi Pad 6,Xiaomi,7900000,248,May tinh bang
+SP01801,iPhone 15,Apple,18250000,206,Dien thoai
+SP01802,Galaxy S24,Samsung,16000000,105,Phu kien
+SP01803,Redmi Note 13,Xiaomi,6000000,76,Phu kien
+SP01804,iPhone 16,Apple,22500000,220,May tinh bang
+SP01805,OPPO Reno 12,OPPO,9500000,161,Dien thoai
+SP01806,Vivo V30,Vivo,8500000,53,Phu kien
+SP01807,Realme 12,Realme,6200000,175,May tinh bang
+SP01808,Galaxy A55,Samsung,9800000,181,Phu kien
+SP01809,iPad Air,Apple,14500000,128,Phu kien
+SP01810,Xiaomi Pad 6,Xiaomi,7900000,181,Dien thoai
+SP01811,iPhone 15,Apple,18000000,143,May tinh bang
+SP01812,Galaxy S24,Samsung,16500000,146,Phu kien
+SP01813,Redmi Note 13,Xiaomi,5750000,172,Phu kien
+SP01814,iPhone 16,Apple,22500000,73,May tinh bang
+SP01815,OPPO Reno 12,OPPO,8500000,133,Dien thoai
+SP01816,Vivo V30,Vivo,8000000,97,Dien thoai
+SP01817,Realme 12,Realme,5700000,171,Dien thoai
+SP01818,Galaxy A55,Samsung,9800000,68,Dien thoai
+SP01819,iPad Air,Apple,14500000,174,May tinh bang
+SP01820,Xiaomi Pad 6,Xiaomi,7900000,214,Dien thoai
+SP01821,iPhone 15,Apple,18000000,52,Phu kien
+SP01822,Galaxy S24,Samsung,15500000,91,May tinh bang
+SP01823,Redmi Note 13,Xiaomi,5000000,157,Phu kien
+SP01824,iPhone 16,Apple,22500000,221,Dien thoai
+SP01825,OPPO Reno 12,OPPO,9500000,99,Dien thoai
+SP01826,Vivo V30,Vivo,9000000,200,Phu kien
+SP01827,Realme 12,Realme,6200000,177,Phu kien
+SP01828,Galaxy A55,Samsung,9300000,237,May tinh bang
+SP01829,iPad Air,Apple,14750000,106,Phu kien
+SP01830,Xiaomi Pad 6,Xiaomi,7900000,247,Phu kien
+SP01831,iPhone 15,Apple,17500000,3,Phu kien
+SP01832,Galaxy S24,Samsung,16000000,51,Phu kien
+SP01833,Redmi Note 13,Xiaomi,5750000,212,Dien thoai
+SP01834,iPhone 16,Apple,22000000,193,Phu kien
+SP01835,OPPO Reno 12,OPPO,9500000,189,Phu kien
+SP01836,Vivo V30,Vivo,8500000,198,Phu kien
+SP01837,Realme 12,Realme,6200000,75,May tinh bang
+SP01838,Galaxy A55,Samsung,9800000,174,Dien thoai
+SP01839,iPad Air,Apple,14500000,246,Dien thoai
+SP01840,Xiaomi Pad 6,Xiaomi,8400000,30,May tinh bang
+SP01841,iPhone 15,Apple,17500000,109,May tinh bang
+SP01842,Galaxy S24,Samsung,16500000,67,Dien thoai
+SP01843,Redmi Note 13,Xiaomi,5500000,149,May tinh bang
+SP01844,iPhone 16,Apple,21500000,84,May tinh bang
+SP01845,OPPO Reno 12,OPPO,9000000,10,Dien thoai
+SP01846,Vivo V30,Vivo,8500000,152,Dien thoai
+SP01847,Realme 12,Realme,6700000,215,Phu kien
+SP01848,Galaxy A55,Samsung,9800000,125,Phu kien
+SP01849,iPad Air,Apple,15000000,91,Dien thoai
+SP01850,Xiaomi Pad 6,Xiaomi,7900000,134,Dien thoai
+SP01851,iPhone 15,Apple,18000000,133,Dien thoai
+SP01852,Galaxy S24,Samsung,16500000,40,May tinh bang
+SP01853,Redmi Note 13,Xiaomi,6000000,137,May tinh bang
+SP01854,iPhone 16,Apple,21500000,89,Dien thoai
+SP01855,OPPO Reno 12,OPPO,9000000,169,May tinh bang
+SP01856,Vivo V30,Vivo,8500000,92,May tinh bang
+SP01857,Realme 12,Realme,6200000,243,Phu kien
+SP01858,Galaxy A55,Samsung,10300000,121,Phu kien
+SP01859,iPad Air,Apple,14000000,29,Phu kien
+SP01860,Xiaomi Pad 6,Xiaomi,7900000,114,Dien thoai
+SP01861,iPhone 15,Apple,18500000,235,Phu kien
+SP01862,Galaxy S24,Samsung,16000000,245,Dien thoai
+SP01863,Redmi Note 13,Xiaomi,5500000,97,Dien thoai
+SP01864,iPhone 16,Apple,22250000,65,Phu kien
+SP01865,OPPO Reno 12,OPPO,9000000,6,Phu kien
+SP01866,Vivo V30,Vivo,8500000,131,Phu kien
+SP01867,Realme 12,Realme,6450000,124,Dien thoai
+SP01868,Galaxy A55,Samsung,9800000,229,Phu kien
+SP01869,iPad Air,Apple,14500000,82,Phu kien
+SP01870,Xiaomi Pad 6,Xiaomi,7400000,242,Dien thoai
+SP01871,iPhone 15,Apple,18000000,248,Phu kien
+SP01872,Galaxy S24,Samsung,16500000,1,Phu kien
+SP01873,Redmi Note 13,Xiaomi,5000000,53,Phu kien
+SP01874,iPhone 16,Apple,22000000,221,Phu kien
+SP01875,OPPO Reno 12,OPPO,9250000,213,Dien thoai
+SP01876,Vivo V30,Vivo,8500000,137,Phu kien
+SP01877,Realme 12,Realme,6450000,165,Dien thoai
+SP01878,Galaxy A55,Samsung,9800000,6,May tinh bang
+SP01879,iPad Air,Apple,14500000,9,Dien thoai
+SP01880,Xiaomi Pad 6,Xiaomi,7400000,13,Dien thoai
+SP01881,iPhone 15,Apple,18000000,142,Dien thoai
+SP01882,Galaxy S24,Samsung,16500000,210,Dien thoai
+SP01883,Redmi Note 13,Xiaomi,5500000,104,May tinh bang
+SP01884,iPhone 16,Apple,22250000,161,May tinh bang
+SP01885,OPPO Reno 12,OPPO,9250000,80,Dien thoai
+SP01886,Vivo V30,Vivo,8750000,172,Dien thoai
+SP01887,Realme 12,Realme,6700000,1,Phu kien
+SP01888,Galaxy A55,Samsung,10300000,16,Phu kien
+SP01889,iPad Air,Apple,15000000,11,Phu kien
+SP01890,Xiaomi Pad 6,Xiaomi,7400000,91,Phu kien
+SP01891,iPhone 15,Apple,17500000,74,Phu kien
+SP01892,Galaxy S24,Samsung,16000000,155,Dien thoai
+SP01893,Redmi Note 13,Xiaomi,5500000,195,May tinh bang
+SP01894,iPhone 16,Apple,22250000,101,Phu kien
+SP01895,OPPO Reno 12,OPPO,8500000,121,Dien thoai
+SP01896,Vivo V30,Vivo,9000000,56,Dien thoai
+SP01897,Realme 12,Realme,6450000,203,Phu kien
+SP01898,Galaxy A55,Samsung,9800000,245,Phu kien
+SP01899,iPad Air,Apple,14500000,76,Phu kien
+SP01900,Xiaomi Pad 6,Xiaomi,7900000,245,Dien thoai
+SP01901,iPhone 15,Apple,18500000,223,Phu kien
+SP01902,Galaxy S24,Samsung,16000000,31,Dien thoai
+SP01903,Redmi Note 13,Xiaomi,5000000,146,Phu kien
+SP01904,iPhone 16,Apple,22250000,137,Phu kien
+SP01905,OPPO Reno 12,OPPO,8500000,78,Dien thoai
+SP01906,Vivo V30,Vivo,8500000,54,May tinh bang
+SP01907,Realme 12,Realme,6700000,36,Dien thoai
+SP01908,Galaxy A55,Samsung,9800000,56,Phu kien
+SP01909,iPad Air,Apple,14500000,49,Dien thoai
+SP01910,Xiaomi Pad 6,Xiaomi,7900000,171,Phu kien
+SP01911,iPhone 15,Apple,17500000,217,Phu kien
+SP01912,Galaxy S24,Samsung,16250000,165,Phu kien
+SP01913,Redmi Note 13,Xiaomi,5000000,74,Phu kien
+SP01914,iPhone 16,Apple,21500000,64,Dien thoai
+SP01915,OPPO Reno 12,OPPO,9000000,185,Phu kien
+SP01916,Vivo V30,Vivo,8750000,243,May tinh bang
+SP01917,Realme 12,Realme,6200000,32,Phu kien
+SP01918,Galaxy A55,Samsung,9800000,25,May tinh bang
+SP01919,iPad Air,Apple,15000000,17,Dien thoai
+SP01920,Xiaomi Pad 6,Xiaomi,7900000,124,May tinh bang
+SP01921,iPhone 15,Apple,18000000,157,Phu kien
+SP01922,Galaxy S24,Samsung,16000000,177,Phu kien
+SP01923,Redmi Note 13,Xiaomi,5500000,144,Phu kien
+SP01924,iPhone 16,Apple,22000000,206,May tinh bang
+SP01925,OPPO Reno 12,OPPO,9250000,43,Dien thoai
+SP01926,Vivo V30,Vivo,8500000,63,Dien thoai
+SP01927,Realme 12,Realme,6450000,70,May tinh bang
+SP01928,Galaxy A55,Samsung,9800000,173,Phu kien
+SP01929,iPad Air,Apple,14500000,224,May tinh bang
+SP01930,Xiaomi Pad 6,Xiaomi,8150000,114,May tinh bang
+SP01931,iPhone 15,Apple,18000000,124,Phu kien
+SP01932,Galaxy S24,Samsung,15500000,44,Phu kien
+SP01933,Redmi Note 13,Xiaomi,6000000,20,May tinh bang
+SP01934,iPhone 16,Apple,22000000,228,Phu kien
+SP01935,OPPO Reno 12,OPPO,9000000,67,Phu kien
+SP01936,Vivo V30,Vivo,8000000,186,Dien thoai
+SP01937,Realme 12,Realme,5700000,217,Phu kien
+SP01938,Galaxy A55,Samsung,9300000,208,Phu kien
+SP01939,iPad Air,Apple,15000000,103,Phu kien
+SP01940,Xiaomi Pad 6,Xiaomi,7900000,232,Dien thoai
+SP01941,iPhone 15,Apple,18500000,66,Phu kien
+SP01942,Galaxy S24,Samsung,16500000,120,Phu kien
+SP01943,Redmi Note 13,Xiaomi,5500000,93,May tinh bang
+SP01944,iPhone 16,Apple,22000000,228,Phu kien
+SP01945,OPPO Reno 12,OPPO,9000000,34,May tinh bang
+SP01946,Vivo V30,Vivo,9000000,130,Dien thoai
+SP01947,Realme 12,Realme,6450000,93,Phu kien
+SP01948,Galaxy A55,Samsung,9300000,169,Dien thoai
+SP01949,iPad Air,Apple,15000000,175,Dien thoai
+SP01950,Xiaomi Pad 6,Xiaomi,8400000,35,May tinh bang
+SP01951,iPhone 15,Apple,18000000,45,Phu kien
+SP01952,Galaxy S24,Samsung,16500000,168,Dien thoai
+SP01953,Redmi Note 13,Xiaomi,5750000,240,May tinh bang
+SP01954,iPhone 16,Apple,21500000,56,May tinh bang
+SP01955,OPPO Reno 12,OPPO,9000000,16,May tinh bang
+SP01956,Vivo V30,Vivo,8500000,59,Dien thoai
+SP01957,Realme 12,Realme,6200000,132,May tinh bang
+SP01958,Galaxy A55,Samsung,10050000,120,May tinh bang
+SP01959,iPad Air,Apple,14000000,10,Phu kien
+SP01960,Xiaomi Pad 6,Xiaomi,7900000,26,Phu kien
+SP01961,iPhone 15,Apple,18500000,162,May tinh bang
+SP01962,Galaxy S24,Samsung,16000000,148,Phu kien
+SP01963,Redmi Note 13,Xiaomi,6000000,44,May tinh bang
+SP01964,iPhone 16,Apple,22250000,93,Phu kien
+SP01965,OPPO Reno 12,OPPO,8500000,132,May tinh bang
+SP01966,Vivo V30,Vivo,8750000,249,Dien thoai
+SP01967,Realme 12,Realme,6700000,103,May tinh bang
+SP01968,Galaxy A55,Samsung,9800000,124,May tinh bang
+SP01969,iPad Air,Apple,15000000,1,Phu kien
+SP01970,Xiaomi Pad 6,Xiaomi,7900000,112,Dien thoai
+SP01971,iPhone 15,Apple,18000000,19,Phu kien
+SP01972,Galaxy S24,Samsung,16000000,54,Dien thoai
+SP01973,Redmi Note 13,Xiaomi,5500000,40,May tinh bang
+SP01974,iPhone 16,Apple,22500000,183,Dien thoai
+SP01975,OPPO Reno 12,OPPO,9000000,106,May tinh bang
+SP01976,Vivo V30,Vivo,8000000,123,Phu kien
+SP01977,Realme 12,Realme,6450000,122,Dien thoai
+SP01978,Galaxy A55,Samsung,10300000,41,Phu kien
+SP01979,iPad Air,Apple,14750000,5,Dien thoai
+SP01980,Xiaomi Pad 6,Xiaomi,7400000,32,Phu kien
+SP01981,iPhone 15,Apple,18500000,41,Dien thoai
+SP01982,Galaxy S24,Samsung,16500000,10,Phu kien
+SP01983,Redmi Note 13,Xiaomi,5500000,14,Dien thoai
+SP01984,iPhone 16,Apple,22000000,236,Dien thoai
+SP01985,OPPO Reno 12,OPPO,9500000,245,May tinh bang
+SP01986,Vivo V30,Vivo,9000000,248,Phu kien
+SP01987,Realme 12,Realme,5700000,224,Phu kien
+SP01988,Galaxy A55,Samsung,9800000,242,Dien thoai
+SP01989,iPad Air,Apple,14500000,114,Phu kien
+SP01990,Xiaomi Pad 6,Xiaomi,8150000,222,May tinh bang
+SP01991,iPhone 15,Apple,18000000,56,May tinh bang
+SP01992,Galaxy S24,Samsung,16500000,36,Phu kien
+SP01993,Redmi Note 13,Xiaomi,5500000,159,Phu kien
+SP01994,iPhone 16,Apple,22500000,67,Dien thoai
+SP01995,OPPO Reno 12,OPPO,9000000,236,May tinh bang
+SP01996,Vivo V30,Vivo,9000000,151,Dien thoai
+SP01997,Realme 12,Realme,6200000,96,May tinh bang
+SP01998,Galaxy A55,Samsung,9800000,27,Dien thoai
+SP01999,iPad Air,Apple,14500000,133,Phu kien
+SP02000,Xiaomi Pad 6,Xiaomi,8150000,211,Dien thoai
+SP02001,iPhone 15,Apple,18500000,24,Dien thoai
+SP02002,Galaxy S24,Samsung,16250000,230,Phu kien
+SP02003,Redmi Note 13,Xiaomi,6000000,9,Phu kien
+SP02004,iPhone 16,Apple,22500000,192,Dien thoai
+SP02005,OPPO Reno 12,OPPO,8500000,123,Phu kien
+SP02006,Vivo V30,Vivo,8500000,230,Phu kien
+SP02007,Realme 12,Realme,6700000,211,Dien thoai
+SP02008,Galaxy A55,Samsung,10050000,133,May tinh bang
+SP02009,iPad Air,Apple,14500000,223,Dien thoai
+SP02010,Xiaomi Pad 6,Xiaomi,8400000,109,Dien thoai
+SP02011,iPhone 15,Apple,18250000,202,May tinh bang
+SP02012,Galaxy S24,Samsung,16000000,150,Phu kien
+SP02013,Redmi Note 13,Xiaomi,6000000,25,May tinh bang
+SP02014,iPhone 16,Apple,22000000,65,May tinh bang
+SP02015,OPPO Reno 12,OPPO,9000000,232,Dien thoai
+SP02016,Vivo V30,Vivo,8500000,153,Phu kien
+SP02017,Realme 12,Realme,6450000,65,Dien thoai
+SP02018,Galaxy A55,Samsung,9300000,181,Phu kien
+SP02019,iPad Air,Apple,14000000,147,Phu kien
+SP02020,Xiaomi Pad 6,Xiaomi,7400000,133,Dien thoai
+SP02021,iPhone 15,Apple,18250000,167,Dien thoai
+SP02022,Galaxy S24,Samsung,16000000,104,May tinh bang
+SP02023,Redmi Note 13,Xiaomi,5000000,39,May tinh bang
+SP02024,iPhone 16,Apple,22500000,64,May tinh bang
+SP02025,OPPO Reno 12,OPPO,9500000,108,Phu kien
+SP02026,Vivo V30,Vivo,8500000,156,May tinh bang
+SP02027,Realme 12,Realme,6450000,193,Dien thoai
+SP02028,Galaxy A55,Samsung,10050000,141,Phu kien
+SP02029,iPad Air,Apple,14750000,45,May tinh bang
+SP02030,Xiaomi Pad 6,Xiaomi,8400000,142,May tinh bang
+SP02031,iPhone 15,Apple,18000000,78,Phu kien
+SP02032,Galaxy S24,Samsung,16000000,198,Phu kien
+SP02033,Redmi Note 13,Xiaomi,5750000,188,Dien thoai
+SP02034,iPhone 16,Apple,21500000,191,Dien thoai
+SP02035,OPPO Reno 12,OPPO,9250000,200,Phu kien
+SP02036,Vivo V30,Vivo,8500000,25,Dien thoai
+SP02037,Realme 12,Realme,6700000,102,May tinh bang
+SP02038,Galaxy A55,Samsung,10300000,157,Phu kien
+SP02039,iPad Air,Apple,14000000,41,May tinh bang
+SP02040,Xiaomi Pad 6,Xiaomi,7400000,205,Dien thoai
+SP02041,iPhone 15,Apple,18000000,120,Phu kien
+SP02042,Galaxy S24,Samsung,16250000,22,Dien thoai
+SP02043,Redmi Note 13,Xiaomi,5500000,56,May tinh bang
+SP02044,iPhone 16,Apple,21500000,155,Dien thoai
+SP02045,OPPO Reno 12,OPPO,9250000,238,May tinh bang
+SP02046,Vivo V30,Vivo,9000000,167,Phu kien
+SP02047,Realme 12,Realme,6200000,182,Phu kien
+SP02048,Galaxy A55,Samsung,9300000,242,Dien thoai
+SP02049,iPad Air,Apple,14750000,112,Dien thoai
+SP02050,Xiaomi Pad 6,Xiaomi,7900000,217,Phu kien
+SP02051,iPhone 15,Apple,18500000,73,Dien thoai
+SP02052,Galaxy S24,Samsung,15500000,200,Phu kien
+SP02053,Redmi Note 13,Xiaomi,6000000,132,Phu kien
+SP02054,iPhone 16,Apple,22000000,157,Dien thoai
+SP02055,OPPO Reno 12,OPPO,8500000,92,Dien thoai
+SP02056,Vivo V30,Vivo,8000000,249,Dien thoai
+SP02057,Realme 12,Realme,5700000,70,May tinh bang
+SP02058,Galaxy A55,Samsung,9800000,171,May tinh bang
+SP02059,iPad Air,Apple,14750000,150,Dien thoai
+SP02060,Xiaomi Pad 6,Xiaomi,8400000,3,Phu kien
+SP02061,iPhone 15,Apple,17500000,235,Dien thoai
+SP02062,Galaxy S24,Samsung,16500000,72,Phu kien
+SP02063,Redmi Note 13,Xiaomi,6000000,234,Phu kien
+SP02064,iPhone 16,Apple,22000000,88,May tinh bang
+SP02065,OPPO Reno 12,OPPO,9000000,155,Dien thoai
+SP02066,Vivo V30,Vivo,8750000,238,May tinh bang
+SP02067,Realme 12,Realme,6700000,1,May tinh bang
+SP02068,Galaxy A55,Samsung,9800000,104,Phu kien
+SP02069,iPad Air,Apple,14000000,143,Dien thoai
+SP02070,Xiaomi Pad 6,Xiaomi,8400000,75,May tinh bang
+SP02071,iPhone 15,Apple,17500000,205,Phu kien
+SP02072,Galaxy S24,Samsung,16000000,224,Phu kien
+SP02073,Redmi Note 13,Xiaomi,6000000,64,Phu kien
+SP02074,iPhone 16,Apple,22250000,247,May tinh bang
+SP02075,OPPO Reno 12,OPPO,9500000,123,Dien thoai
+SP02076,Vivo V30,Vivo,8500000,246,May tinh bang
+SP02077,Realme 12,Realme,6450000,229,Phu kien
+SP02078,Galaxy A55,Samsung,9300000,123,Dien thoai
+SP02079,iPad Air,Apple,14500000,17,May tinh bang
+SP02080,Xiaomi Pad 6,Xiaomi,7900000,173,Phu kien
+SP02081,iPhone 15,Apple,18000000,204,May tinh bang
+SP02082,Galaxy S24,Samsung,16250000,244,May tinh bang
+SP02083,Redmi Note 13,Xiaomi,6000000,137,Dien thoai
+SP02084,iPhone 16,Apple,22000000,63,May tinh bang
+SP02085,OPPO Reno 12,OPPO,8500000,102,Phu kien
+SP02086,Vivo V30,Vivo,8500000,19,Phu kien
+SP02087,Realme 12,Realme,6200000,121,May tinh bang
+SP02088,Galaxy A55,Samsung,9800000,55,Phu kien
+SP02089,iPad Air,Apple,14500000,46,Phu kien
+SP02090,Xiaomi Pad 6,Xiaomi,7900000,127,Phu kien
+SP02091,iPhone 15,Apple,18000000,60,Phu kien
+SP02092,Galaxy S24,Samsung,16000000,223,May tinh bang
+SP02093,Redmi Note 13,Xiaomi,5500000,58,Dien thoai
+SP02094,iPhone 16,Apple,22000000,214,Phu kien
+SP02095,OPPO Reno 12,OPPO,9000000,39,Dien thoai
+SP02096,Vivo V30,Vivo,8000000,235,Dien thoai
+SP02097,Realme 12,Realme,6450000,157,Dien thoai
+SP02098,Galaxy A55,Samsung,10300000,245,Dien thoai
+SP02099,iPad Air,Apple,14750000,95,Phu kien
+SP02100,Xiaomi Pad 6,Xiaomi,7900000,126,Phu kien
+SP02101,iPhone 15,Apple,18000000,125,Dien thoai
+SP02102,Galaxy S24,Samsung,16500000,71,May tinh bang
+SP02103,Redmi Note 13,Xiaomi,5500000,192,Phu kien
+SP02104,iPhone 16,Apple,22000000,13,Phu kien
+SP02105,OPPO Reno 12,OPPO,9250000,122,Phu kien
+SP02106,Vivo V30,Vivo,8000000,128,May tinh bang
+SP02107,Realme 12,Realme,6450000,220,Phu kien
+SP02108,Galaxy A55,Samsung,9800000,117,Dien thoai
+SP02109,iPad Air,Apple,15000000,117,May tinh bang
+SP02110,Xiaomi Pad 6,Xiaomi,7400000,3,Phu kien
+SP02111,iPhone 15,Apple,18000000,97,Phu kien
+SP02112,Galaxy S24,Samsung,15500000,83,May tinh bang
+SP02113,Redmi Note 13,Xiaomi,6000000,220,May tinh bang
+SP02114,iPhone 16,Apple,22000000,140,May tinh bang
+SP02115,OPPO Reno 12,OPPO,9000000,68,May tinh bang
+SP02116,Vivo V30,Vivo,9000000,87,May tinh bang
+SP02117,Realme 12,Realme,6200000,127,May tinh bang
+SP02118,Galaxy A55,Samsung,9800000,107,Phu kien
+SP02119,iPad Air,Apple,14500000,93,May tinh bang
+SP02120,Xiaomi Pad 6,Xiaomi,7900000,115,Dien thoai
+SP02121,iPhone 15,Apple,18500000,33,Phu kien
+SP02122,Galaxy S24,Samsung,16000000,208,Dien thoai
+SP02123,Redmi Note 13,Xiaomi,5500000,205,Dien thoai
+SP02124,iPhone 16,Apple,22500000,110,May tinh bang
+SP02125,OPPO Reno 12,OPPO,9000000,37,Phu kien
+SP02126,Vivo V30,Vivo,8500000,121,Dien thoai
+SP02127,Realme 12,Realme,6200000,107,May tinh bang
+SP02128,Galaxy A55,Samsung,9800000,228,Phu kien
+SP02129,iPad Air,Apple,15000000,136,Phu kien
+SP02130,Xiaomi Pad 6,Xiaomi,7900000,201,May tinh bang
+SP02131,iPhone 15,Apple,18000000,64,Phu kien
+SP02132,Galaxy S24,Samsung,16500000,12,May tinh bang
+SP02133,Redmi Note 13,Xiaomi,5000000,176,Dien thoai
+SP02134,iPhone 16,Apple,21500000,55,May tinh bang
+SP02135,OPPO Reno 12,OPPO,9250000,214,Phu kien
+SP02136,Vivo V30,Vivo,8000000,115,Phu kien
+SP02137,Realme 12,Realme,6200000,66,May tinh bang
+SP02138,Galaxy A55,Samsung,9800000,143,Phu kien
+SP02139,iPad Air,Apple,14500000,88,Dien thoai
+SP02140,Xiaomi Pad 6,Xiaomi,8150000,31,May tinh bang
+SP02141,iPhone 15,Apple,18500000,50,Phu kien
+SP02142,Galaxy S24,Samsung,16500000,166,Phu kien
+SP02143,Redmi Note 13,Xiaomi,6000000,44,May tinh bang
+SP02144,iPhone 16,Apple,22000000,83,Phu kien
+SP02145,OPPO Reno 12,OPPO,9500000,124,Phu kien
+SP02146,Vivo V30,Vivo,8750000,227,Dien thoai
+SP02147,Realme 12,Realme,6450000,157,May tinh bang
+SP02148,Galaxy A55,Samsung,10050000,161,Dien thoai
+SP02149,iPad Air,Apple,14500000,163,May tinh bang
+SP02150,Xiaomi Pad 6,Xiaomi,8150000,161,Phu kien
+SP02151,iPhone 15,Apple,18500000,103,Dien thoai
+SP02152,Galaxy S24,Samsung,15500000,41,May tinh bang
+SP02153,Redmi Note 13,Xiaomi,5500000,80,May tinh bang
+SP02154,iPhone 16,Apple,22000000,181,May tinh bang
+SP02155,OPPO Reno 12,OPPO,9500000,165,May tinh bang
+SP02156,Vivo V30,Vivo,8500000,227,May tinh bang
+SP02157,Realme 12,Realme,6200000,191,Phu kien
+SP02158,Galaxy A55,Samsung,10300000,247,May tinh bang
+SP02159,iPad Air,Apple,14750000,42,Dien thoai
+SP02160,Xiaomi Pad 6,Xiaomi,7400000,32,Phu kien
+SP02161,iPhone 15,Apple,18000000,169,May tinh bang
+SP02162,Galaxy S24,Samsung,15500000,53,Dien thoai
+SP02163,Redmi Note 13,Xiaomi,5750000,26,Dien thoai
+SP02164,iPhone 16,Apple,21500000,239,May tinh bang
+SP02165,OPPO Reno 12,OPPO,9500000,13,Dien thoai
+SP02166,Vivo V30,Vivo,8750000,134,Dien thoai
+SP02167,Realme 12,Realme,5700000,67,Phu kien
+SP02168,Galaxy A55,Samsung,9800000,21,Phu kien
+SP02169,iPad Air,Apple,14750000,79,Dien thoai
+SP02170,Xiaomi Pad 6,Xiaomi,7900000,188,May tinh bang
+SP02171,iPhone 15,Apple,18250000,160,Dien thoai
+SP02172,Galaxy S24,Samsung,16000000,134,Dien thoai
+SP02173,Redmi Note 13,Xiaomi,5000000,8,Phu kien
+SP02174,iPhone 16,Apple,22000000,220,May tinh bang
+SP02175,OPPO Reno 12,OPPO,9250000,119,Phu kien
+SP02176,Vivo V30,Vivo,8500000,140,May tinh bang
+SP02177,Realme 12,Realme,6200000,248,Phu kien
+SP02178,Galaxy A55,Samsung,10300000,45,Phu kien
+SP02179,iPad Air,Apple,15000000,116,Phu kien
+SP02180,Xiaomi Pad 6,Xiaomi,8400000,111,Phu kien
+SP02181,iPhone 15,Apple,18500000,79,May tinh bang
+SP02182,Galaxy S24,Samsung,16250000,138,Dien thoai
+SP02183,Redmi Note 13,Xiaomi,5000000,113,May tinh bang
+SP02184,iPhone 16,Apple,22000000,105,May tinh bang
+SP02185,OPPO Reno 12,OPPO,9000000,77,Dien thoai
+SP02186,Vivo V30,Vivo,8000000,133,Dien thoai
+SP02187,Realme 12,Realme,6200000,73,May tinh bang
+SP02188,Galaxy A55,Samsung,10300000,2,Phu kien
+SP02189,iPad Air,Apple,14750000,242,May tinh bang
+SP02190,Xiaomi Pad 6,Xiaomi,7900000,2,May tinh bang
+SP02191,iPhone 15,Apple,18000000,152,Dien thoai
+SP02192,Galaxy S24,Samsung,15500000,140,May tinh bang
+SP02193,Redmi Note 13,Xiaomi,5500000,105,Phu kien
+SP02194,iPhone 16,Apple,22250000,101,Dien thoai
+SP02195,OPPO Reno 12,OPPO,9000000,183,Phu kien
+SP02196,Vivo V30,Vivo,8750000,212,May tinh bang
+SP02197,Realme 12,Realme,6200000,67,Dien thoai
+SP02198,Galaxy A55,Samsung,10050000,160,Dien thoai
+SP02199,iPad Air,Apple,15000000,195,Phu kien
+SP02200,Xiaomi Pad 6,Xiaomi,7900000,72,Phu kien
+SP02201,iPhone 15,Apple,18500000,207,May tinh bang
+SP02202,Galaxy S24,Samsung,16250000,48,Dien thoai
+SP02203,Redmi Note 13,Xiaomi,5500000,34,May tinh bang
+SP02204,iPhone 16,Apple,21500000,163,May tinh bang
+SP02205,OPPO Reno 12,OPPO,9500000,115,May tinh bang
+SP02206,Vivo V30,Vivo,9000000,125,Dien thoai
+SP02207,Realme 12,Realme,6200000,4,Dien thoai
+SP02208,Galaxy A55,Samsung,9300000,248,Phu kien
+SP02209,iPad Air,Apple,14000000,47,Dien thoai
+SP02210,Xiaomi Pad 6,Xiaomi,7900000,68,Dien thoai
+SP02211,iPhone 15,Apple,18250000,186,Dien thoai
+SP02212,Galaxy S24,Samsung,16000000,23,Dien thoai
+SP02213,Redmi Note 13,Xiaomi,5000000,126,Dien thoai
+SP02214,iPhone 16,Apple,22000000,107,May tinh bang
+SP02215,OPPO Reno 12,OPPO,9250000,95,May tinh bang
+SP02216,Vivo V30,Vivo,8000000,84,Dien thoai
+SP02217,Realme 12,Realme,6200000,14,May tinh bang
+SP02218,Galaxy A55,Samsung,10050000,18,Phu kien
+SP02219,iPad Air,Apple,14750000,46,Dien thoai
+SP02220,Xiaomi Pad 6,Xiaomi,7900000,209,May tinh bang
+SP02221,iPhone 15,Apple,17500000,31,Phu kien
+SP02222,Galaxy S24,Samsung,16000000,98,May tinh bang
+SP02223,Redmi Note 13,Xiaomi,5500000,188,Dien thoai
+SP02224,iPhone 16,Apple,22000000,117,Phu kien
+SP02225,OPPO Reno 12,OPPO,8500000,133,Phu kien
+SP02226,Vivo V30,Vivo,8500000,121,May tinh bang
+SP02227,Realme 12,Realme,6200000,239,May tinh bang
+SP02228,Galaxy A55,Samsung,9800000,161,Phu kien
+SP02229,iPad Air,Apple,14000000,190,Phu kien
+SP02230,Xiaomi Pad 6,Xiaomi,8400000,31,May tinh bang
+SP02231,iPhone 15,Apple,18250000,163,May tinh bang
+SP02232,Galaxy S24,Samsung,16000000,92,Dien thoai
+SP02233,Redmi Note 13,Xiaomi,5500000,249,Dien thoai
+SP02234,iPhone 16,Apple,22000000,162,May tinh bang
+SP02235,OPPO Reno 12,OPPO,9000000,3,Dien thoai
+SP02236,Vivo V30,Vivo,8500000,149,Dien thoai
+SP02237,Realme 12,Realme,6450000,202,Dien thoai
+SP02238,Galaxy A55,Samsung,9300000,248,Dien thoai
+SP02239,iPad Air,Apple,15000000,200,Phu kien
+SP02240,Xiaomi Pad 6,Xiaomi,8150000,176,Phu kien
+SP02241,iPhone 15,Apple,18000000,95,Dien thoai
+SP02242,Galaxy S24,Samsung,16000000,40,May tinh bang
+SP02243,Redmi Note 13,Xiaomi,5000000,175,Phu kien
+SP02244,iPhone 16,Apple,22000000,238,Phu kien
+SP02245,OPPO Reno 12,OPPO,8500000,15,May tinh bang
+SP02246,Vivo V30,Vivo,8500000,179,Phu kien
+SP02247,Realme 12,Realme,5700000,32,May tinh bang
+SP02248,Galaxy A55,Samsung,9800000,81,Phu kien
+SP02249,iPad Air,Apple,14500000,206,May tinh bang
+SP02250,Xiaomi Pad 6,Xiaomi,7900000,5,Phu kien
+SP02251,iPhone 15,Apple,18250000,91,Phu kien
+SP02252,Galaxy S24,Samsung,16000000,64,Dien thoai
+SP02253,Redmi Note 13,Xiaomi,5750000,180,May tinh bang
+SP02254,iPhone 16,Apple,22500000,75,Phu kien
+SP02255,OPPO Reno 12,OPPO,9250000,48,Phu kien
+SP02256,Vivo V30,Vivo,8500000,139,May tinh bang
+SP02257,Realme 12,Realme,6200000,187,May tinh bang
+SP02258,Galaxy A55,Samsung,9800000,222,Phu kien
+SP02259,iPad Air,Apple,15000000,41,Dien thoai
+SP02260,Xiaomi Pad 6,Xiaomi,8400000,39,May tinh bang
+SP02261,iPhone 15,Apple,18000000,209,May tinh bang
+SP02262,Galaxy S24,Samsung,16500000,93,May tinh bang
+SP02263,Redmi Note 13,Xiaomi,5000000,198,Phu kien
+SP02264,iPhone 16,Apple,22500000,97,Phu kien
+SP02265,OPPO Reno 12,OPPO,9000000,226,Dien thoai
+SP02266,Vivo V30,Vivo,9000000,219,May tinh bang
+SP02267,Realme 12,Realme,6700000,61,May tinh bang
+SP02268,Galaxy A55,Samsung,9300000,168,Phu kien
+SP02269,iPad Air,Apple,14750000,48,Phu kien
+SP02270,Xiaomi Pad 6,Xiaomi,8150000,196,Phu kien
+SP02271,iPhone 15,Apple,18000000,156,May tinh bang
+SP02272,Galaxy S24,Samsung,16000000,104,Phu kien
+SP02273,Redmi Note 13,Xiaomi,5500000,28,Dien thoai
+SP02274,iPhone 16,Apple,22500000,168,Dien thoai
+SP02275,OPPO Reno 12,OPPO,8500000,213,Dien thoai
+SP02276,Vivo V30,Vivo,8500000,223,Dien thoai
+SP02277,Realme 12,Realme,6200000,27,May tinh bang
+SP02278,Galaxy A55,Samsung,9800000,25,Dien thoai
+SP02279,iPad Air,Apple,15000000,164,May tinh bang
+SP02280,Xiaomi Pad 6,Xiaomi,8150000,134,Phu kien
+SP02281,iPhone 15,Apple,18500000,65,Dien thoai
+SP02282,Galaxy S24,Samsung,16000000,56,Phu kien
+SP02283,Redmi Note 13,Xiaomi,5000000,3,Dien thoai
+SP02284,iPhone 16,Apple,22250000,237,Dien thoai
+SP02285,OPPO Reno 12,OPPO,9250000,205,Phu kien
+SP02286,Vivo V30,Vivo,8000000,92,Phu kien
+SP02287,Realme 12,Realme,6450000,210,May tinh bang
+SP02288,Galaxy A55,Samsung,9300000,210,Phu kien
+SP02289,iPad Air,Apple,14500000,135,Dien thoai
+SP02290,Xiaomi Pad 6,Xiaomi,7400000,213,May tinh bang
+SP02291,iPhone 15,Apple,17500000,241,Dien thoai
+SP02292,Galaxy S24,Samsung,16500000,24,Dien thoai
+SP02293,Redmi Note 13,Xiaomi,5500000,136,May tinh bang
+SP02294,iPhone 16,Apple,22000000,49,Phu kien
+SP02295,OPPO Reno 12,OPPO,9000000,145,Phu kien
+SP02296,Vivo V30,Vivo,8500000,142,Phu kien
+SP02297,Realme 12,Realme,6700000,106,Phu kien
+SP02298,Galaxy A55,Samsung,9300000,196,Phu kien
+SP02299,iPad Air,Apple,15000000,91,Phu kien
+SP02300,Xiaomi Pad 6,Xiaomi,8150000,179,Phu kien
+SP02301,iPhone 15,Apple,18250000,226,Dien thoai
+SP02302,Galaxy S24,Samsung,16000000,202,Dien thoai
+SP02303,Redmi Note 13,Xiaomi,6000000,102,Phu kien
+SP02304,iPhone 16,Apple,22000000,168,Dien thoai
+SP02305,OPPO Reno 12,OPPO,9500000,153,May tinh bang
+SP02306,Vivo V30,Vivo,8500000,231,May tinh bang
+SP02307,Realme 12,Realme,6700000,83,May tinh bang
+SP02308,Galaxy A55,Samsung,10050000,195,Phu kien
+SP02309,iPad Air,Apple,14750000,211,Phu kien
+SP02310,Xiaomi Pad 6,Xiaomi,7900000,155,Dien thoai
+SP02311,iPhone 15,Apple,18500000,139,Dien thoai
+SP02312,Galaxy S24,Samsung,16250000,196,Phu kien
+SP02313,Redmi Note 13,Xiaomi,5500000,92,May tinh bang
+SP02314,iPhone 16,Apple,22250000,245,May tinh bang
+SP02315,OPPO Reno 12,OPPO,8500000,185,Dien thoai
+SP02316,Vivo V30,Vivo,8500000,152,Dien thoai
+SP02317,Realme 12,Realme,6700000,34,May tinh bang
+SP02318,Galaxy A55,Samsung,9300000,76,Dien thoai
+SP02319,iPad Air,Apple,14500000,219,May tinh bang
+SP02320,Xiaomi Pad 6,Xiaomi,7400000,197,Phu kien
+SP02321,iPhone 15,Apple,18000000,235,Phu kien
+SP02322,Galaxy S24,Samsung,16500000,142,Phu kien
+SP02323,Redmi Note 13,Xiaomi,6000000,39,Dien thoai
+SP02324,iPhone 16,Apple,21500000,117,May tinh bang
+SP02325,OPPO Reno 12,OPPO,9000000,35,May tinh bang
+SP02326,Vivo V30,Vivo,8500000,227,Phu kien
+SP02327,Realme 12,Realme,6200000,59,May tinh bang
+SP02328,Galaxy A55,Samsung,9800000,23,Phu kien
+SP02329,iPad Air,Apple,14750000,145,Dien thoai
+SP02330,Xiaomi Pad 6,Xiaomi,7400000,185,May tinh bang
+SP02331,iPhone 15,Apple,18250000,44,May tinh bang
+SP02332,Galaxy S24,Samsung,16500000,209,Dien thoai
+SP02333,Redmi Note 13,Xiaomi,6000000,164,May tinh bang
+SP02334,iPhone 16,Apple,21500000,187,Phu kien
+SP02335,OPPO Reno 12,OPPO,9250000,20,Dien thoai
+SP02336,Vivo V30,Vivo,8500000,89,May tinh bang
+SP02337,Realme 12,Realme,6450000,238,Dien thoai
+SP02338,Galaxy A55,Samsung,9800000,191,Phu kien
+SP02339,iPad Air,Apple,15000000,237,Dien thoai
+SP02340,Xiaomi Pad 6,Xiaomi,8150000,13,May tinh bang
+SP02341,iPhone 15,Apple,18500000,10,May tinh bang
+SP02342,Galaxy S24,Samsung,16500000,144,Dien thoai
+SP02343,Redmi Note 13,Xiaomi,5500000,128,Phu kien
+SP02344,iPhone 16,Apple,22000000,39,Dien thoai
+SP02345,OPPO Reno 12,OPPO,9250000,248,May tinh bang
+SP02346,Vivo V30,Vivo,9000000,147,Phu kien
+SP02347,Realme 12,Realme,5700000,56,May tinh bang
+SP02348,Galaxy A55,Samsung,9800000,201,May tinh bang
+SP02349,iPad Air,Apple,14500000,33,May tinh bang
+SP02350,Xiaomi Pad 6,Xiaomi,7400000,121,Phu kien
+SP02351,iPhone 15,Apple,17500000,140,May tinh bang
+SP02352,Galaxy S24,Samsung,16000000,21,May tinh bang
+SP02353,Redmi Note 13,Xiaomi,6000000,111,Phu kien
+SP02354,iPhone 16,Apple,22000000,195,Dien thoai
+SP02355,OPPO Reno 12,OPPO,9250000,143,Dien thoai
+SP02356,Vivo V30,Vivo,8750000,101,Phu kien
+SP02357,Realme 12,Realme,6700000,50,Phu kien
+SP02358,Galaxy A55,Samsung,10300000,188,Phu kien
+SP02359,iPad Air,Apple,14500000,62,Dien thoai
+SP02360,Xiaomi Pad 6,Xiaomi,7900000,198,May tinh bang
+SP02361,iPhone 15,Apple,18000000,175,Phu kien
+SP02362,Galaxy S24,Samsung,15500000,28,Phu kien
+SP02363,Redmi Note 13,Xiaomi,5750000,108,May tinh bang
+SP02364,iPhone 16,Apple,22000000,48,May tinh bang
+SP02365,OPPO Reno 12,OPPO,9000000,152,Phu kien
+SP02366,Vivo V30,Vivo,8000000,197,May tinh bang
+SP02367,Realme 12,Realme,6200000,89,Phu kien
+SP02368,Galaxy A55,Samsung,10050000,159,Dien thoai
+SP02369,iPad Air,Apple,14750000,11,Dien thoai
+SP02370,Xiaomi Pad 6,Xiaomi,7900000,175,May tinh bang
+SP02371,iPhone 15,Apple,18000000,193,Phu kien
+SP02372,Galaxy S24,Samsung,15500000,28,Phu kien
+SP02373,Redmi Note 13,Xiaomi,5000000,62,Phu kien
+SP02374,iPhone 16,Apple,22000000,222,May tinh bang
+SP02375,OPPO Reno 12,OPPO,8500000,87,Phu kien
+SP02376,Vivo V30,Vivo,8000000,78,May tinh bang
+SP02377,Realme 12,Realme,6450000,5,May tinh bang
+SP02378,Galaxy A55,Samsung,9800000,189,Phu kien
+SP02379,iPad Air,Apple,14500000,52,Phu kien
+SP02380,Xiaomi Pad 6,Xiaomi,8400000,192,May tinh bang
+SP02381,iPhone 15,Apple,18500000,123,Phu kien
+SP02382,Galaxy S24,Samsung,16000000,177,Phu kien
+SP02383,Redmi Note 13,Xiaomi,5000000,96,Phu kien
+SP02384,iPhone 16,Apple,22500000,11,May tinh bang
+SP02385,OPPO Reno 12,OPPO,9000000,15,May tinh bang
+SP02386,Vivo V30,Vivo,8500000,202,Phu kien
+SP02387,Realme 12,Realme,6700000,69,Dien thoai
+SP02388,Galaxy A55,Samsung,10050000,167,Dien thoai
+SP02389,iPad Air,Apple,14000000,99,Phu kien
+SP02390,Xiaomi Pad 6,Xiaomi,7900000,169,Phu kien
+SP02391,iPhone 15,Apple,18000000,221,Dien thoai
+SP02392,Galaxy S24,Samsung,15500000,74,Phu kien
+SP02393,Redmi Note 13,Xiaomi,5750000,59,May tinh bang
+SP02394,iPhone 16,Apple,22500000,250,Phu kien
+SP02395,OPPO Reno 12,OPPO,8500000,231,May tinh bang
+SP02396,Vivo V30,Vivo,8750000,221,Phu kien
+SP02397,Realme 12,Realme,6700000,22,Dien thoai
+SP02398,Galaxy A55,Samsung,9800000,128,May tinh bang
+SP02399,iPad Air,Apple,15000000,237,Phu kien
+SP02400,Xiaomi Pad 6,Xiaomi,7400000,10,Dien thoai
+SP02401,iPhone 15,Apple,18500000,78,May tinh bang
+SP02402,Galaxy S24,Samsung,16250000,100,Phu kien
+SP02403,Redmi Note 13,Xiaomi,5500000,4,May tinh bang
+SP02404,iPhone 16,Apple,22000000,90,Phu kien
+SP02405,OPPO Reno 12,OPPO,9000000,60,Phu kien
+SP02406,Vivo V30,Vivo,8500000,207,Dien thoai
+SP02407,Realme 12,Realme,6200000,224,May tinh bang
+SP02408,Galaxy A55,Samsung,9300000,241,Phu kien
+SP02409,iPad Air,Apple,14500000,57,Dien thoai
+SP02410,Xiaomi Pad 6,Xiaomi,7900000,229,May tinh bang
+SP02411,iPhone 15,Apple,18000000,22,Phu kien
+SP02412,Galaxy S24,Samsung,16250000,133,Phu kien
+SP02413,Redmi Note 13,Xiaomi,6000000,223,Phu kien
+SP02414,iPhone 16,Apple,22000000,106,Dien thoai
+SP02415,OPPO Reno 12,OPPO,9500000,39,May tinh bang
+SP02416,Vivo V30,Vivo,8500000,232,Phu kien
+SP02417,Realme 12,Realme,6200000,114,Phu kien
+SP02418,Galaxy A55,Samsung,9800000,52,Phu kien
+SP02419,iPad Air,Apple,14500000,148,Phu kien
+SP02420,Xiaomi Pad 6,Xiaomi,7900000,220,Dien thoai
+SP02421,iPhone 15,Apple,18000000,176,Phu kien
+SP02422,Galaxy S24,Samsung,16500000,232,Dien thoai
+SP02423,Redmi Note 13,Xiaomi,5750000,232,Dien thoai
+SP02424,iPhone 16,Apple,22500000,234,Dien thoai
+SP02425,OPPO Reno 12,OPPO,9000000,17,Phu kien
+SP02426,Vivo V30,Vivo,9000000,242,Phu kien
+SP02427,Realme 12,Realme,5700000,47,May tinh bang
+SP02428,Galaxy A55,Samsung,9800000,186,Dien thoai
+SP02429,iPad Air,Apple,14500000,225,May tinh bang
+SP02430,Xiaomi Pad 6,Xiaomi,8150000,77,May tinh bang
+SP02431,iPhone 15,Apple,18000000,38,Dien thoai
+SP02432,Galaxy S24,Samsung,15500000,33,Dien thoai
+SP02433,Redmi Note 13,Xiaomi,5000000,195,Phu kien
+SP02434,iPhone 16,Apple,22500000,68,Phu kien
+SP02435,OPPO Reno 12,OPPO,9500000,156,Dien thoai
+SP02436,Vivo V30,Vivo,9000000,59,Dien thoai
+SP02437,Realme 12,Realme,5700000,91,Dien thoai
+SP02438,Galaxy A55,Samsung,10050000,34,Phu kien
+SP02439,iPad Air,Apple,15000000,120,Phu kien
+SP02440,Xiaomi Pad 6,Xiaomi,7900000,47,May tinh bang
+SP02441,iPhone 15,Apple,18250000,121,Dien thoai
+SP02442,Galaxy S24,Samsung,16000000,49,Dien thoai
+SP02443,Redmi Note 13,Xiaomi,5000000,104,Dien thoai
+SP02444,iPhone 16,Apple,22000000,243,May tinh bang
+SP02445,OPPO Reno 12,OPPO,9000000,190,Phu kien
+SP02446,Vivo V30,Vivo,8500000,193,Dien thoai
+SP02447,Realme 12,Realme,5700000,45,May tinh bang
+SP02448,Galaxy A55,Samsung,10300000,125,Phu kien
+SP02449,iPad Air,Apple,14500000,221,May tinh bang
+SP02450,Xiaomi Pad 6,Xiaomi,7900000,109,May tinh bang
+SP02451,iPhone 15,Apple,17500000,155,Phu kien
+SP02452,Galaxy S24,Samsung,16250000,184,May tinh bang
+SP02453,Redmi Note 13,Xiaomi,5750000,156,Phu kien
+SP02454,iPhone 16,Apple,22500000,152,Phu kien
+SP02455,OPPO Reno 12,OPPO,9500000,164,Phu kien
+SP02456,Vivo V30,Vivo,8000000,133,Dien thoai
+SP02457,Realme 12,Realme,6450000,116,Dien thoai
+SP02458,Galaxy A55,Samsung,9800000,132,Phu kien
+SP02459,iPad Air,Apple,14750000,188,Dien thoai
+SP02460,Xiaomi Pad 6,Xiaomi,8400000,99,Phu kien
+SP02461,iPhone 15,Apple,17500000,48,May tinh bang
+SP02462,Galaxy S24,Samsung,16250000,101,May tinh bang
+SP02463,Redmi Note 13,Xiaomi,5500000,118,Dien thoai
+SP02464,iPhone 16,Apple,22250000,75,Phu kien
+SP02465,OPPO Reno 12,OPPO,8500000,176,Phu kien
+SP02466,Vivo V30,Vivo,8500000,118,Phu kien
+SP02467,Realme 12,Realme,6450000,23,Phu kien
+SP02468,Galaxy A55,Samsung,10300000,28,Dien thoai
+SP02469,iPad Air,Apple,15000000,240,Phu kien
+SP02470,Xiaomi Pad 6,Xiaomi,8400000,34,May tinh bang
+SP02471,iPhone 15,Apple,18250000,82,May tinh bang
+SP02472,Galaxy S24,Samsung,15500000,45,May tinh bang
+SP02473,Redmi Note 13,Xiaomi,6000000,229,Phu kien
+SP02474,iPhone 16,Apple,22000000,225,May tinh bang
+SP02475,OPPO Reno 12,OPPO,8500000,64,May tinh bang
+SP02476,Vivo V30,Vivo,8500000,183,Phu kien
+SP02477,Realme 12,Realme,5700000,23,Dien thoai
+SP02478,Galaxy A55,Samsung,10050000,162,May tinh bang
+SP02479,iPad Air,Apple,14000000,134,Phu kien
+SP02480,Xiaomi Pad 6,Xiaomi,8150000,186,Phu kien
+SP02481,iPhone 15,Apple,18500000,243,Dien thoai
+SP02482,Galaxy S24,Samsung,16250000,140,May tinh bang
+SP02483,Redmi Note 13,Xiaomi,5000000,196,Dien thoai
+SP02484,iPhone 16,Apple,22000000,144,Phu kien
+SP02485,OPPO Reno 12,OPPO,9000000,41,Dien thoai
+SP02486,Vivo V30,Vivo,8500000,196,Phu kien
+SP02487,Realme 12,Realme,5700000,107,May tinh bang
+SP02488,Galaxy A55,Samsung,9800000,186,May tinh bang
+SP02489,iPad Air,Apple,14500000,160,Dien thoai
+SP02490,Xiaomi Pad 6,Xiaomi,7400000,230,Dien thoai
+SP02491,iPhone 15,Apple,18000000,0,Phu kien
+SP02492,Galaxy S24,Samsung,16000000,3,May tinh bang
+SP02493,Redmi Note 13,Xiaomi,5750000,218,May tinh bang
+SP02494,iPhone 16,Apple,22500000,206,Dien thoai
+SP02495,OPPO Reno 12,OPPO,9500000,225,May tinh bang
+SP02496,Vivo V30,Vivo,8500000,55,Phu kien
+SP02497,Realme 12,Realme,6450000,116,May tinh bang
+SP02498,Galaxy A55,Samsung,10050000,20,Phu kien
+SP02499,iPad Air,Apple,15000000,1,Dien thoai
+SP02500,Xiaomi Pad 6,Xiaomi,8400000,71,Phu kien
+SP02501,iPhone 15,Apple,18500000,209,Dien thoai
+SP02502,Galaxy S24,Samsung,15500000,47,Dien thoai
+SP02503,Redmi Note 13,Xiaomi,5000000,167,May tinh bang
+SP02504,iPhone 16,Apple,21500000,37,Dien thoai
+SP02505,OPPO Reno 12,OPPO,9500000,214,Phu kien
+SP02506,Vivo V30,Vivo,8500000,84,Dien thoai
+SP02507,Realme 12,Realme,5700000,27,May tinh bang
+SP02508,Galaxy A55,Samsung,9800000,41,Phu kien
+SP02509,iPad Air,Apple,14500000,156,Phu kien
+SP02510,Xiaomi Pad 6,Xiaomi,8400000,146,Phu kien
+SP02511,iPhone 15,Apple,18000000,247,May tinh bang
+SP02512,Galaxy S24,Samsung,16500000,92,Dien thoai
+SP02513,Redmi Note 13,Xiaomi,5000000,196,May tinh bang
+SP02514,iPhone 16,Apple,22000000,94,May tinh bang
+SP02515,OPPO Reno 12,OPPO,8500000,194,May tinh bang
+SP02516,Vivo V30,Vivo,9000000,16,May tinh bang
+SP02517,Realme 12,Realme,6450000,34,Dien thoai
+SP02518,Galaxy A55,Samsung,9800000,84,Phu kien
+SP02519,iPad Air,Apple,14750000,134,Dien thoai
+SP02520,Xiaomi Pad 6,Xiaomi,7900000,156,Dien thoai
+SP02521,iPhone 15,Apple,17500000,146,Phu kien
+SP02522,Galaxy S24,Samsung,16500000,22,May tinh bang
+SP02523,Redmi Note 13,Xiaomi,6000000,239,Phu kien
+SP02524,iPhone 16,Apple,22000000,109,Phu kien
+SP02525,OPPO Reno 12,OPPO,9000000,66,Phu kien
+SP02526,Vivo V30,Vivo,9000000,159,May tinh bang
+SP02527,Realme 12,Realme,6200000,157,Phu kien
+SP02528,Galaxy A55,Samsung,10050000,133,Phu kien
+SP02529,iPad Air,Apple,14750000,126,Dien thoai
+SP02530,Xiaomi Pad 6,Xiaomi,8400000,59,Phu kien
+SP02531,iPhone 15,Apple,18000000,250,Dien thoai
+SP02532,Galaxy S24,Samsung,15500000,30,Dien thoai
+SP02533,Redmi Note 13,Xiaomi,5750000,160,Dien thoai
+SP02534,iPhone 16,Apple,22000000,204,Phu kien
+SP02535,OPPO Reno 12,OPPO,9250000,105,Dien thoai
+SP02536,Vivo V30,Vivo,8500000,89,Phu kien
+SP02537,Realme 12,Realme,6200000,2,Phu kien
+SP02538,Galaxy A55,Samsung,9800000,176,May tinh bang
+SP02539,iPad Air,Apple,14500000,202,Dien thoai
+SP02540,Xiaomi Pad 6,Xiaomi,7900000,76,Phu kien
+SP02541,iPhone 15,Apple,18500000,82,Dien thoai
+SP02542,Galaxy S24,Samsung,15500000,175,May tinh bang
+SP02543,Redmi Note 13,Xiaomi,5500000,101,Phu kien
+SP02544,iPhone 16,Apple,22500000,157,Dien thoai
+SP02545,OPPO Reno 12,OPPO,9000000,49,May tinh bang
+SP02546,Vivo V30,Vivo,8500000,236,Phu kien
+SP02547,Realme 12,Realme,6450000,234,May tinh bang
+SP02548,Galaxy A55,Samsung,9300000,165,Dien thoai
+SP02549,iPad Air,Apple,14750000,39,Phu kien
+SP02550,Xiaomi Pad 6,Xiaomi,8150000,228,Phu kien
+SP02551,iPhone 15,Apple,18000000,118,May tinh bang
+SP02552,Galaxy S24,Samsung,15500000,213,Phu kien
+SP02553,Redmi Note 13,Xiaomi,5500000,144,Phu kien
+SP02554,iPhone 16,Apple,22000000,142,Phu kien
+SP02555,OPPO Reno 12,OPPO,8500000,53,Phu kien
+SP02556,Vivo V30,Vivo,8500000,204,May tinh bang
+SP02557,Realme 12,Realme,5700000,248,Dien thoai
+SP02558,Galaxy A55,Samsung,9800000,215,Dien thoai
+SP02559,iPad Air,Apple,14500000,96,Phu kien
+SP02560,Xiaomi Pad 6,Xiaomi,8400000,215,Dien thoai
+SP02561,iPhone 15,Apple,18500000,155,May tinh bang
+SP02562,Galaxy S24,Samsung,16000000,152,Dien thoai
+SP02563,Redmi Note 13,Xiaomi,5500000,180,May tinh bang
+SP02564,iPhone 16,Apple,21500000,69,May tinh bang
+SP02565,OPPO Reno 12,OPPO,8500000,127,Dien thoai
+SP02566,Vivo V30,Vivo,8500000,115,May tinh bang
+SP02567,Realme 12,Realme,6200000,134,May tinh bang
+SP02568,Galaxy A55,Samsung,9800000,28,May tinh bang
+SP02569,iPad Air,Apple,14000000,199,Dien thoai
+SP02570,Xiaomi Pad 6,Xiaomi,7400000,113,Phu kien
+SP02571,iPhone 15,Apple,17500000,204,May tinh bang
+SP02572,Galaxy S24,Samsung,16500000,39,Dien thoai
+SP02573,Redmi Note 13,Xiaomi,5500000,236,May tinh bang
+SP02574,iPhone 16,Apple,22500000,79,May tinh bang
+SP02575,OPPO Reno 12,OPPO,9000000,196,Dien thoai
+SP02576,Vivo V30,Vivo,9000000,173,Dien thoai
+SP02577,Realme 12,Realme,6200000,185,Dien thoai
+SP02578,Galaxy A55,Samsung,10050000,99,Phu kien
+SP02579,iPad Air,Apple,15000000,29,Dien thoai
+SP02580,Xiaomi Pad 6,Xiaomi,7900000,238,Dien thoai
+SP02581,iPhone 15,Apple,18500000,223,Dien thoai
+SP02582,Galaxy S24,Samsung,16000000,119,Dien thoai
+SP02583,Redmi Note 13,Xiaomi,5000000,133,Phu kien
+SP02584,iPhone 16,Apple,22000000,5,Phu kien
+SP02585,OPPO Reno 12,OPPO,9000000,163,Dien thoai
+SP02586,Vivo V30,Vivo,8500000,51,Dien thoai
+SP02587,Realme 12,Realme,6200000,70,Phu kien
+SP02588,Galaxy A55,Samsung,9800000,197,May tinh bang
+SP02589,iPad Air,Apple,14000000,69,Dien thoai
+SP02590,Xiaomi Pad 6,Xiaomi,7900000,70,Dien thoai
+SP02591,iPhone 15,Apple,17500000,245,Phu kien
+SP02592,Galaxy S24,Samsung,16500000,131,Dien thoai
+SP02593,Redmi Note 13,Xiaomi,5500000,138,May tinh bang
+SP02594,iPhone 16,Apple,22500000,81,May tinh bang
+SP02595,OPPO Reno 12,OPPO,9000000,241,Phu kien
+SP02596,Vivo V30,Vivo,8500000,146,Dien thoai
+SP02597,Realme 12,Realme,6200000,18,May tinh bang
+SP02598,Galaxy A55,Samsung,10300000,228,May tinh bang
+SP02599,iPad Air,Apple,15000000,113,Dien thoai
+SP02600,Xiaomi Pad 6,Xiaomi,7900000,7,May tinh bang
+SP02601,iPhone 15,Apple,17500000,27,May tinh bang
+SP02602,Galaxy S24,Samsung,15500000,22,May tinh bang
+SP02603,Redmi Note 13,Xiaomi,5750000,45,Phu kien
+SP02604,iPhone 16,Apple,22500000,228,Phu kien
+SP02605,OPPO Reno 12,OPPO,9250000,157,May tinh bang
+SP02606,Vivo V30,Vivo,8500000,85,Dien thoai
+SP02607,Realme 12,Realme,6700000,20,May tinh bang
+SP02608,Galaxy A55,Samsung,10300000,33,Dien thoai
+SP02609,iPad Air,Apple,14750000,24,May tinh bang
+SP02610,Xiaomi Pad 6,Xiaomi,7900000,175,Phu kien
+SP02611,iPhone 15,Apple,18250000,120,Dien thoai
+SP02612,Galaxy S24,Samsung,16000000,36,Phu kien
+SP02613,Redmi Note 13,Xiaomi,5500000,233,May tinh bang
+SP02614,iPhone 16,Apple,22250000,46,Phu kien
+SP02615,OPPO Reno 12,OPPO,9000000,201,May tinh bang
+SP02616,Vivo V30,Vivo,8750000,124,Dien thoai
+SP02617,Realme 12,Realme,5700000,121,Dien thoai
+SP02618,Galaxy A55,Samsung,9800000,122,May tinh bang
+SP02619,iPad Air,Apple,14500000,72,May tinh bang
+SP02620,Xiaomi Pad 6,Xiaomi,8400000,147,Dien thoai
+SP02621,iPhone 15,Apple,18500000,26,May tinh bang
+SP02622,Galaxy S24,Samsung,15500000,83,Phu kien
+SP02623,Redmi Note 13,Xiaomi,5000000,202,May tinh bang
+SP02624,iPhone 16,Apple,22500000,118,May tinh bang
+SP02625,OPPO Reno 12,OPPO,9500000,105,Dien thoai
+SP02626,Vivo V30,Vivo,9000000,62,Phu kien
+SP02627,Realme 12,Realme,6200000,249,May tinh bang
+SP02628,Galaxy A55,Samsung,10050000,16,May tinh bang
+SP02629,iPad Air,Apple,14500000,208,Phu kien
+SP02630,Xiaomi Pad 6,Xiaomi,8400000,110,May tinh bang
+SP02631,iPhone 15,Apple,18500000,201,May tinh bang
+SP02632,Galaxy S24,Samsung,16500000,177,Dien thoai
+SP02633,Redmi Note 13,Xiaomi,5500000,169,Phu kien
+SP02634,iPhone 16,Apple,21500000,189,Phu kien
+SP02635,OPPO Reno 12,OPPO,9500000,214,May tinh bang
+SP02636,Vivo V30,Vivo,8000000,151,Phu kien
+SP02637,Realme 12,Realme,6450000,83,Phu kien
+SP02638,Galaxy A55,Samsung,9300000,210,May tinh bang
+SP02639,iPad Air,Apple,14500000,78,May tinh bang
+SP02640,Xiaomi Pad 6,Xiaomi,7400000,153,Dien thoai
+SP02641,iPhone 15,Apple,18500000,197,May tinh bang
+SP02642,Galaxy S24,Samsung,16000000,126,Phu kien
+SP02643,Redmi Note 13,Xiaomi,5000000,23,Dien thoai
+SP02644,iPhone 16,Apple,22000000,227,Phu kien
+SP02645,OPPO Reno 12,OPPO,8500000,193,Dien thoai
+SP02646,Vivo V30,Vivo,8500000,115,Phu kien
+SP02647,Realme 12,Realme,6200000,99,Phu kien
+SP02648,Galaxy A55,Samsung,10300000,114,Dien thoai
+SP02649,iPad Air,Apple,14500000,174,May tinh bang
+SP02650,Xiaomi Pad 6,Xiaomi,7900000,145,Phu kien
+SP02651,iPhone 15,Apple,18000000,235,May tinh bang
+SP02652,Galaxy S24,Samsung,16000000,22,Phu kien
+SP02653,Redmi Note 13,Xiaomi,5000000,156,Phu kien
+SP02654,iPhone 16,Apple,22250000,216,Dien thoai
+SP02655,OPPO Reno 12,OPPO,9000000,15,May tinh bang
+SP02656,Vivo V30,Vivo,9000000,247,Dien thoai
+SP02657,Realme 12,Realme,5700000,180,Phu kien
+SP02658,Galaxy A55,Samsung,9800000,28,May tinh bang
+SP02659,iPad Air,Apple,14000000,60,May tinh bang
+SP02660,Xiaomi Pad 6,Xiaomi,8400000,100,Phu kien
+SP02661,iPhone 15,Apple,18000000,182,May tinh bang
+SP02662,Galaxy S24,Samsung,16250000,97,May tinh bang
+SP02663,Redmi Note 13,Xiaomi,6000000,54,Phu kien
+SP02664,iPhone 16,Apple,22000000,121,Dien thoai
+SP02665,OPPO Reno 12,OPPO,9000000,142,May tinh bang
+SP02666,Vivo V30,Vivo,8500000,215,May tinh bang
+SP02667,Realme 12,Realme,6200000,73,Phu kien
+SP02668,Galaxy A55,Samsung,9800000,34,Dien thoai
+SP02669,iPad Air,Apple,14000000,165,Dien thoai
+SP02670,Xiaomi Pad 6,Xiaomi,7900000,184,May tinh bang
+SP02671,iPhone 15,Apple,18250000,249,Dien thoai
+SP02672,Galaxy S24,Samsung,15500000,35,Phu kien
+SP02673,Redmi Note 13,Xiaomi,5750000,220,May tinh bang
+SP02674,iPhone 16,Apple,22500000,238,May tinh bang
+SP02675,OPPO Reno 12,OPPO,9500000,46,May tinh bang
+SP02676,Vivo V30,Vivo,9000000,108,Phu kien
+SP02677,Realme 12,Realme,6450000,98,May tinh bang
+SP02678,Galaxy A55,Samsung,9800000,47,May tinh bang
+SP02679,iPad Air,Apple,15000000,1,Phu kien
+SP02680,Xiaomi Pad 6,Xiaomi,8150000,216,Phu kien
+SP02681,iPhone 15,Apple,18000000,182,Phu kien
+SP02682,Galaxy S24,Samsung,16000000,105,Phu kien
+SP02683,Redmi Note 13,Xiaomi,6000000,93,Dien thoai
+SP02684,iPhone 16,Apple,21500000,145,May tinh bang
+SP02685,OPPO Reno 12,OPPO,9000000,28,Phu kien
+SP02686,Vivo V30,Vivo,8750000,246,Phu kien
+SP02687,Realme 12,Realme,5700000,36,Phu kien
+SP02688,Galaxy A55,Samsung,10300000,219,May tinh bang
+SP02689,iPad Air,Apple,14750000,132,Dien thoai
+SP02690,Xiaomi Pad 6,Xiaomi,8400000,227,Phu kien
+SP02691,iPhone 15,Apple,17500000,62,May tinh bang
+SP02692,Galaxy S24,Samsung,15500000,175,Phu kien
+SP02693,Redmi Note 13,Xiaomi,6000000,204,Phu kien
+SP02694,iPhone 16,Apple,22000000,156,Dien thoai
+SP02695,OPPO Reno 12,OPPO,9000000,136,Dien thoai
+SP02696,Vivo V30,Vivo,8750000,116,Phu kien
+SP02697,Realme 12,Realme,6450000,146,Phu kien
+SP02698,Galaxy A55,Samsung,9800000,107,May tinh bang
+SP02699,iPad Air,Apple,14500000,74,Dien thoai
+SP02700,Xiaomi Pad 6,Xiaomi,7400000,177,Phu kien
+SP02701,iPhone 15,Apple,18000000,186,Phu kien
+SP02702,Galaxy S24,Samsung,16000000,15,Phu kien
+SP02703,Redmi Note 13,Xiaomi,5750000,148,Dien thoai
+SP02704,iPhone 16,Apple,22500000,13,Phu kien
+SP02705,OPPO Reno 12,OPPO,9000000,207,Phu kien
+SP02706,Vivo V30,Vivo,9000000,6,May tinh bang
+SP02707,Realme 12,Realme,6450000,21,Dien thoai
+SP02708,Galaxy A55,Samsung,10300000,19,May tinh bang
+SP02709,iPad Air,Apple,14500000,33,Phu kien
+SP02710,Xiaomi Pad 6,Xiaomi,7900000,70,May tinh bang
+SP02711,iPhone 15,Apple,17500000,189,Dien thoai
+SP02712,Galaxy S24,Samsung,16500000,44,Phu kien
+SP02713,Redmi Note 13,Xiaomi,5500000,168,May tinh bang
+SP02714,iPhone 16,Apple,22000000,206,Dien thoai
+SP02715,OPPO Reno 12,OPPO,9000000,200,Phu kien
+SP02716,Vivo V30,Vivo,8500000,124,Dien thoai
+SP02717,Realme 12,Realme,6700000,220,Dien thoai
+SP02718,Galaxy A55,Samsung,9800000,21,Dien thoai
+SP02719,iPad Air,Apple,15000000,239,Dien thoai
+SP02720,Xiaomi Pad 6,Xiaomi,8150000,192,May tinh bang
+SP02721,iPhone 15,Apple,18250000,60,Phu kien
+SP02722,Galaxy S24,Samsung,16250000,185,Phu kien
+SP02723,Redmi Note 13,Xiaomi,5500000,53,Phu kien
+SP02724,iPhone 16,Apple,22000000,13,Phu kien
+SP02725,OPPO Reno 12,OPPO,9000000,193,Dien thoai
+SP02726,Vivo V30,Vivo,8000000,42,May tinh bang
+SP02727,Realme 12,Realme,6450000,121,May tinh bang
+SP02728,Galaxy A55,Samsung,10050000,191,Phu kien
+SP02729,iPad Air,Apple,14500000,97,Phu kien
+SP02730,Xiaomi Pad 6,Xiaomi,8150000,121,May tinh bang
+SP02731,iPhone 15,Apple,18000000,135,May tinh bang
+SP02732,Galaxy S24,Samsung,15500000,73,May tinh bang
+SP02733,Redmi Note 13,Xiaomi,5750000,173,May tinh bang
+SP02734,iPhone 16,Apple,22500000,174,Dien thoai
+SP02735,OPPO Reno 12,OPPO,8500000,234,Phu kien
+SP02736,Vivo V30,Vivo,8500000,244,May tinh bang
+SP02737,Realme 12,Realme,6700000,235,Phu kien
+SP02738,Galaxy A55,Samsung,9800000,85,May tinh bang
+SP02739,iPad Air,Apple,14500000,205,Dien thoai
+SP02740,Xiaomi Pad 6,Xiaomi,7900000,167,Phu kien
+SP02741,iPhone 15,Apple,18250000,118,Phu kien
+SP02742,Galaxy S24,Samsung,16000000,187,Phu kien
+SP02743,Redmi Note 13,Xiaomi,6000000,197,Dien thoai
+SP02744,iPhone 16,Apple,22500000,86,Phu kien
+SP02745,OPPO Reno 12,OPPO,9000000,80,Phu kien
+SP02746,Vivo V30,Vivo,8000000,172,Dien thoai
+SP02747,Realme 12,Realme,5700000,3,May tinh bang
+SP02748,Galaxy A55,Samsung,9300000,134,Dien thoai
+SP02749,iPad Air,Apple,14750000,89,Dien thoai
+SP02750,Xiaomi Pad 6,Xiaomi,7900000,64,Dien thoai
+SP02751,iPhone 15,Apple,17500000,6,Phu kien
+SP02752,Galaxy S24,Samsung,15500000,14,Phu kien
+SP02753,Redmi Note 13,Xiaomi,5500000,243,Phu kien
+SP02754,iPhone 16,Apple,21500000,181,Dien thoai
+SP02755,OPPO Reno 12,OPPO,8500000,219,Phu kien
+SP02756,Vivo V30,Vivo,8500000,96,Phu kien
+SP02757,Realme 12,Realme,6700000,205,Dien thoai
+SP02758,Galaxy A55,Samsung,9300000,178,Dien thoai
+SP02759,iPad Air,Apple,14500000,75,May tinh bang
+SP02760,Xiaomi Pad 6,Xiaomi,7400000,163,May tinh bang
+SP02761,iPhone 15,Apple,18000000,196,May tinh bang
+SP02762,Galaxy S24,Samsung,16000000,65,Dien thoai
+SP02763,Redmi Note 13,Xiaomi,5000000,70,Dien thoai
+SP02764,iPhone 16,Apple,22250000,99,May tinh bang
+SP02765,OPPO Reno 12,OPPO,8500000,66,May tinh bang
+SP02766,Vivo V30,Vivo,8500000,112,Dien thoai
+SP02767,Realme 12,Realme,6450000,250,Dien thoai
+SP02768,Galaxy A55,Samsung,10300000,100,Dien thoai
+SP02769,iPad Air,Apple,14750000,27,Dien thoai
+SP02770,Xiaomi Pad 6,Xiaomi,8400000,196,May tinh bang
+SP02771,iPhone 15,Apple,18000000,157,Phu kien
+SP02772,Galaxy S24,Samsung,15500000,233,May tinh bang
+SP02773,Redmi Note 13,Xiaomi,5500000,26,Dien thoai
+SP02774,iPhone 16,Apple,21500000,18,Phu kien
+SP02775,OPPO Reno 12,OPPO,9000000,198,May tinh bang
+SP02776,Vivo V30,Vivo,8000000,229,May tinh bang
+SP02777,Realme 12,Realme,6200000,167,Phu kien
+SP02778,Galaxy A55,Samsung,9300000,238,Dien thoai
+SP02779,iPad Air,Apple,14750000,68,Dien thoai
+SP02780,Xiaomi Pad 6,Xiaomi,7900000,231,May tinh bang
+SP02781,iPhone 15,Apple,18500000,0,Phu kien
+SP02782,Galaxy S24,Samsung,16250000,122,May tinh bang
+SP02783,Redmi Note 13,Xiaomi,5750000,216,Phu kien
+SP02784,iPhone 16,Apple,21500000,138,Dien thoai
+SP02785,OPPO Reno 12,OPPO,8500000,98,Phu kien
+SP02786,Vivo V30,Vivo,8750000,31,Phu kien
+SP02787,Realme 12,Realme,6700000,239,May tinh bang
+SP02788,Galaxy A55,Samsung,9800000,174,May tinh bang
+SP02789,iPad Air,Apple,14750000,14,Phu kien
+SP02790,Xiaomi Pad 6,Xiaomi,7400000,93,Phu kien
+SP02791,iPhone 15,Apple,18000000,20,May tinh bang
+SP02792,Galaxy S24,Samsung,16000000,165,Dien thoai
+SP02793,Redmi Note 13,Xiaomi,5500000,141,Dien thoai
+SP02794,iPhone 16,Apple,22250000,169,Dien thoai
+SP02795,OPPO Reno 12,OPPO,9000000,178,May tinh bang
+SP02796,Vivo V30,Vivo,8000000,161,Phu kien
+SP02797,Realme 12,Realme,6200000,124,Dien thoai
+SP02798,Galaxy A55,Samsung,10050000,188,Dien thoai
+SP02799,iPad Air,Apple,14500000,9,Dien thoai
+SP02800,Xiaomi Pad 6,Xiaomi,7400000,184,Phu kien
+SP02801,iPhone 15,Apple,18000000,125,May tinh bang
+SP02802,Galaxy S24,Samsung,15500000,202,Phu kien
+SP02803,Redmi Note 13,Xiaomi,5500000,127,Phu kien
+SP02804,iPhone 16,Apple,22250000,247,Dien thoai
+SP02805,OPPO Reno 12,OPPO,8500000,86,Dien thoai
+SP02806,Vivo V30,Vivo,8500000,201,Phu kien
+SP02807,Realme 12,Realme,5700000,103,Dien thoai
+SP02808,Galaxy A55,Samsung,9800000,206,Phu kien
+SP02809,iPad Air,Apple,15000000,117,Phu kien
+SP02810,Xiaomi Pad 6,Xiaomi,8400000,38,Phu kien
+SP02811,iPhone 15,Apple,18500000,59,Dien thoai
+SP02812,Galaxy S24,Samsung,15500000,188,Dien thoai
+SP02813,Redmi Note 13,Xiaomi,5750000,167,Dien thoai
+SP02814,iPhone 16,Apple,22250000,232,Phu kien
+SP02815,OPPO Reno 12,OPPO,8500000,62,Phu kien
+SP02816,Vivo V30,Vivo,8500000,3,Dien thoai
+SP02817,Realme 12,Realme,5700000,231,May tinh bang
+SP02818,Galaxy A55,Samsung,9300000,116,Phu kien
+SP02819,iPad Air,Apple,14500000,213,Phu kien
+SP02820,Xiaomi Pad 6,Xiaomi,7400000,209,Dien thoai
+SP02821,iPhone 15,Apple,17500000,127,Phu kien
+SP02822,Galaxy S24,Samsung,16500000,56,Dien thoai
+SP02823,Redmi Note 13,Xiaomi,5500000,109,May tinh bang
+SP02824,iPhone 16,Apple,22250000,83,Dien thoai
+SP02825,OPPO Reno 12,OPPO,9500000,139,Dien thoai
+SP02826,Vivo V30,Vivo,8500000,214,Dien thoai
+SP02827,Realme 12,Realme,5700000,151,Dien thoai
+SP02828,Galaxy A55,Samsung,9800000,16,Dien thoai
+SP02829,iPad Air,Apple,14500000,36,May tinh bang
+SP02830,Xiaomi Pad 6,Xiaomi,7900000,178,May tinh bang
+SP02831,iPhone 15,Apple,18500000,42,May tinh bang
+SP02832,Galaxy S24,Samsung,16000000,236,Phu kien
+SP02833,Redmi Note 13,Xiaomi,5000000,34,Dien thoai
+SP02834,iPhone 16,Apple,22500000,96,Dien thoai
+SP02835,OPPO Reno 12,OPPO,8500000,225,May tinh bang
+SP02836,Vivo V30,Vivo,8000000,1,Dien thoai
+SP02837,Realme 12,Realme,6200000,237,Dien thoai
+SP02838,Galaxy A55,Samsung,10300000,227,May tinh bang
+SP02839,iPad Air,Apple,14750000,177,May tinh bang
+SP02840,Xiaomi Pad 6,Xiaomi,7900000,52,Dien thoai
+SP02841,iPhone 15,Apple,18000000,133,May tinh bang
+SP02842,Galaxy S24,Samsung,16250000,61,Dien thoai
+SP02843,Redmi Note 13,Xiaomi,6000000,177,Dien thoai
+SP02844,iPhone 16,Apple,22500000,46,Phu kien
+SP02845,OPPO Reno 12,OPPO,9250000,156,Dien thoai
+SP02846,Vivo V30,Vivo,8500000,89,May tinh bang
+SP02847,Realme 12,Realme,5700000,142,Dien thoai
+SP02848,Galaxy A55,Samsung,9800000,30,Phu kien
+SP02849,iPad Air,Apple,14000000,158,May tinh bang
+SP02850,Xiaomi Pad 6,Xiaomi,8400000,129,Dien thoai
+SP02851,iPhone 15,Apple,18250000,197,Phu kien
+SP02852,Galaxy S24,Samsung,16000000,70,Dien thoai
+SP02853,Redmi Note 13,Xiaomi,5500000,28,Dien thoai
+SP02854,iPhone 16,Apple,22250000,127,Dien thoai
+SP02855,OPPO Reno 12,OPPO,9000000,171,Dien thoai
+SP02856,Vivo V30,Vivo,8000000,165,May tinh bang
+SP02857,Realme 12,Realme,6200000,53,May tinh bang
+SP02858,Galaxy A55,Samsung,9800000,85,Phu kien
+SP02859,iPad Air,Apple,14750000,11,Dien thoai
+SP02860,Xiaomi Pad 6,Xiaomi,7400000,236,Phu kien
+SP02861,iPhone 15,Apple,18000000,40,Dien thoai
+SP02862,Galaxy S24,Samsung,16250000,131,Dien thoai
+SP02863,Redmi Note 13,Xiaomi,5000000,229,Dien thoai
+SP02864,iPhone 16,Apple,22250000,151,Phu kien
+SP02865,OPPO Reno 12,OPPO,9000000,107,Dien thoai
+SP02866,Vivo V30,Vivo,8500000,58,Dien thoai
+SP02867,Realme 12,Realme,6200000,58,Dien thoai
+SP02868,Galaxy A55,Samsung,9800000,188,May tinh bang
+SP02869,iPad Air,Apple,14500000,96,Dien thoai
+SP02870,Xiaomi Pad 6,Xiaomi,7400000,120,Phu kien
+SP02871,iPhone 15,Apple,18250000,13,May tinh bang
+SP02872,Galaxy S24,Samsung,16000000,55,Phu kien
+SP02873,Redmi Note 13,Xiaomi,5750000,45,May tinh bang
+SP02874,iPhone 16,Apple,22000000,34,May tinh bang
+SP02875,OPPO Reno 12,OPPO,9000000,161,May tinh bang
+SP02876,Vivo V30,Vivo,8500000,51,May tinh bang
+SP02877,Realme 12,Realme,6200000,8,Phu kien
+SP02878,Galaxy A55,Samsung,10300000,15,May tinh bang
+SP02879,iPad Air,Apple,14500000,28,May tinh bang
+SP02880,Xiaomi Pad 6,Xiaomi,8150000,107,Dien thoai
+SP02881,iPhone 15,Apple,18000000,56,May tinh bang
+SP02882,Galaxy S24,Samsung,16500000,40,Phu kien
+SP02883,Redmi Note 13,Xiaomi,6000000,231,Dien thoai
+SP02884,iPhone 16,Apple,22500000,248,Phu kien
+SP02885,OPPO Reno 12,OPPO,9000000,22,May tinh bang
+SP02886,Vivo V30,Vivo,9000000,125,Dien thoai
+SP02887,Realme 12,Realme,6700000,121,May tinh bang
+SP02888,Galaxy A55,Samsung,9800000,3,Phu kien
+SP02889,iPad Air,Apple,14750000,188,Dien thoai
+SP02890,Xiaomi Pad 6,Xiaomi,7900000,83,May tinh bang
+SP02891,iPhone 15,Apple,18500000,56,Phu kien
+SP02892,Galaxy S24,Samsung,16000000,233,Phu kien
+SP02893,Redmi Note 13,Xiaomi,5000000,106,Dien thoai
+SP02894,iPhone 16,Apple,21500000,120,Phu kien
+SP02895,OPPO Reno 12,OPPO,9500000,8,May tinh bang
+SP02896,Vivo V30,Vivo,9000000,100,May tinh bang
+SP02897,Realme 12,Realme,5700000,115,May tinh bang
+SP02898,Galaxy A55,Samsung,9800000,21,Phu kien
+SP02899,iPad Air,Apple,14000000,177,Phu kien
+SP02900,Xiaomi Pad 6,Xiaomi,8150000,243,Dien thoai
+SP02901,iPhone 15,Apple,18000000,91,May tinh bang
+SP02902,Galaxy S24,Samsung,16000000,165,Dien thoai
+SP02903,Redmi Note 13,Xiaomi,5000000,122,Phu kien
+SP02904,iPhone 16,Apple,22000000,41,Phu kien
+SP02905,OPPO Reno 12,OPPO,9250000,219,Phu kien
+SP02906,Vivo V30,Vivo,9000000,6,May tinh bang
+SP02907,Realme 12,Realme,6450000,197,Dien thoai
+SP02908,Galaxy A55,Samsung,10050000,47,May tinh bang
+SP02909,iPad Air,Apple,14750000,180,Phu kien
+SP02910,Xiaomi Pad 6,Xiaomi,7400000,220,Phu kien
+SP02911,iPhone 15,Apple,17500000,98,Phu kien
+SP02912,Galaxy S24,Samsung,16000000,135,Dien thoai
+SP02913,Redmi Note 13,Xiaomi,5500000,109,May tinh bang
+SP02914,iPhone 16,Apple,22500000,138,Phu kien
+SP02915,OPPO Reno 12,OPPO,9000000,201,Phu kien
+SP02916,Vivo V30,Vivo,8000000,158,May tinh bang
+SP02917,Realme 12,Realme,5700000,131,Phu kien
+SP02918,Galaxy A55,Samsung,9800000,227,Dien thoai
+SP02919,iPad Air,Apple,14000000,98,May tinh bang
+SP02920,Xiaomi Pad 6,Xiaomi,8150000,158,Dien thoai
+SP02921,iPhone 15,Apple,18000000,93,Dien thoai
+SP02922,Galaxy S24,Samsung,16500000,180,Dien thoai
+SP02923,Redmi Note 13,Xiaomi,6000000,181,Dien thoai
+SP02924,iPhone 16,Apple,22000000,85,Dien thoai
+SP02925,OPPO Reno 12,OPPO,9500000,29,Phu kien
+SP02926,Vivo V30,Vivo,8750000,188,Phu kien
+SP02927,Realme 12,Realme,6200000,192,Phu kien
+SP02928,Galaxy A55,Samsung,9800000,82,May tinh bang
+SP02929,iPad Air,Apple,14500000,128,Phu kien
+SP02930,Xiaomi Pad 6,Xiaomi,8150000,70,Dien thoai
+SP02931,iPhone 15,Apple,17500000,95,May tinh bang
+SP02932,Galaxy S24,Samsung,16250000,124,Phu kien
+SP02933,Redmi Note 13,Xiaomi,6000000,212,Dien thoai
+SP02934,iPhone 16,Apple,22250000,181,Phu kien
+SP02935,OPPO Reno 12,OPPO,9500000,230,May tinh bang
+SP02936,Vivo V30,Vivo,8750000,158,May tinh bang
+SP02937,Realme 12,Realme,5700000,48,May tinh bang
+SP02938,Galaxy A55,Samsung,9300000,20,May tinh bang
+SP02939,iPad Air,Apple,14500000,73,Dien thoai
+SP02940,Xiaomi Pad 6,Xiaomi,7400000,42,May tinh bang
+SP02941,iPhone 15,Apple,17500000,178,Dien thoai
+SP02942,Galaxy S24,Samsung,16250000,38,Dien thoai
+SP02943,Redmi Note 13,Xiaomi,6000000,243,Phu kien
+SP02944,iPhone 16,Apple,21500000,75,May tinh bang
+SP02945,OPPO Reno 12,OPPO,9500000,238,Dien thoai
+SP02946,Vivo V30,Vivo,8750000,88,May tinh bang
+SP02947,Realme 12,Realme,6450000,188,Phu kien
+SP02948,Galaxy A55,Samsung,9300000,74,Dien thoai
+SP02949,iPad Air,Apple,14000000,5,Dien thoai
+SP02950,Xiaomi Pad 6,Xiaomi,8400000,165,May tinh bang
+SP02951,iPhone 15,Apple,18250000,148,May tinh bang
+SP02952,Galaxy S24,Samsung,16000000,124,Phu kien
+SP02953,Redmi Note 13,Xiaomi,6000000,215,Phu kien
+SP02954,iPhone 16,Apple,22250000,117,May tinh bang
+SP02955,OPPO Reno 12,OPPO,9500000,33,May tinh bang
+SP02956,Vivo V30,Vivo,8500000,202,May tinh bang
+SP02957,Realme 12,Realme,6200000,123,May tinh bang
+SP02958,Galaxy A55,Samsung,9800000,197,Dien thoai
+SP02959,iPad Air,Apple,14500000,90,May tinh bang
+SP02960,Xiaomi Pad 6,Xiaomi,8150000,244,Dien thoai
+SP02961,iPhone 15,Apple,18500000,236,Dien thoai
+SP02962,Galaxy S24,Samsung,16500000,73,Dien thoai
+SP02963,Redmi Note 13,Xiaomi,5500000,214,Phu kien
+SP02964,iPhone 16,Apple,22000000,41,Dien thoai
+SP02965,OPPO Reno 12,OPPO,8500000,10,May tinh bang
+SP02966,Vivo V30,Vivo,9000000,32,May tinh bang
+SP02967,Realme 12,Realme,6200000,94,Dien thoai
+SP02968,Galaxy A55,Samsung,9800000,143,Phu kien
+SP02969,iPad Air,Apple,14000000,170,May tinh bang
+SP02970,Xiaomi Pad 6,Xiaomi,7900000,37,May tinh bang
+SP02971,iPhone 15,Apple,18250000,138,Dien thoai
+SP02972,Galaxy S24,Samsung,16500000,77,Dien thoai
+SP02973,Redmi Note 13,Xiaomi,5000000,103,May tinh bang
+SP02974,iPhone 16,Apple,22000000,242,May tinh bang
+SP02975,OPPO Reno 12,OPPO,9000000,39,Dien thoai
+SP02976,Vivo V30,Vivo,9000000,249,Phu kien
+SP02977,Realme 12,Realme,6200000,165,Phu kien
+SP02978,Galaxy A55,Samsung,9800000,121,May tinh bang
+SP02979,iPad Air,Apple,15000000,170,Dien thoai
+SP02980,Xiaomi Pad 6,Xiaomi,8400000,186,May tinh bang
+SP02981,iPhone 15,Apple,18000000,176,Dien thoai
+SP02982,Galaxy S24,Samsung,16250000,230,Dien thoai
+SP02983,Redmi Note 13,Xiaomi,5500000,173,Phu kien
+SP02984,iPhone 16,Apple,21500000,78,Dien thoai
+SP02985,OPPO Reno 12,OPPO,9250000,158,Dien thoai
+SP02986,Vivo V30,Vivo,8750000,91,Dien thoai
+SP02987,Realme 12,Realme,6200000,14,Phu kien
+SP02988,Galaxy A55,Samsung,9800000,149,Phu kien
+SP02989,iPad Air,Apple,14500000,200,May tinh bang
+SP02990,Xiaomi Pad 6,Xiaomi,7900000,5,Dien thoai
+SP02991,iPhone 15,Apple,18500000,217,May tinh bang
+SP02992,Galaxy S24,Samsung,15500000,249,Phu kien
+SP02993,Redmi Note 13,Xiaomi,5750000,49,May tinh bang
+SP02994,iPhone 16,Apple,22000000,154,Phu kien
+SP02995,OPPO Reno 12,OPPO,9500000,241,Dien thoai
+SP02996,Vivo V30,Vivo,8500000,101,Dien thoai
+SP02997,Realme 12,Realme,6450000,94,May tinh bang
+SP02998,Galaxy A55,Samsung,9800000,3,May tinh bang
+SP02999,iPad Air,Apple,14500000,89,May tinh bang
+SP03000,Xiaomi Pad 6,Xiaomi,8150000,223,Phu kien

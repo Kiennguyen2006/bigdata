@@ -1,0 +1,12 @@
+BAI 08 - BLOCK VA REPLICATION
+
+Du lieu CSV lon de thuc hanh HDFS.
+So dong du lieu: 650,000 (khong tinh dong tieu de).
+Kich thuoc CSV: 55,380,296 bytes (52.81 MiB).
+
+Lenh goi y:
+hdfs dfs -mkdir -p /bai08
+hdfs dfs -put giaodich_Bai08.csv /bai08/
+hdfs fsck /bai08/giaodich_Bai08.csv -files -blocks -locations
+
+Luu y quan trong: block size mac dinh thuong la 128 MiB. File 50-100 MB nho hon 128 MiB nen co the chi nam trong 1 block. De thay file duoc chia thanh nhieu block voi cau hinh mac dinh, can file lon hon 128 MiB. So block cu the phu thuoc block size cua cau hinh.

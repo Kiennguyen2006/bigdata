@@ -1,0 +1,19 @@
+PHÂN TÍCH VIỄN THÔNG
+====================
+
+File dữ liệu: su_dung.csv
+Số dòng dữ liệu xấp xỉ: 6000
+Schema: MaThueBao, Thang, LoaiGoi, PhutGoi, DataMB, SoSMS, CongNghe, TinhThanh, CuocPhi
+
+YÊU CẦU
+1. Tổng DataMB theo loại gói.
+2. Tổng cước theo tỉnh và công nghệ.
+3. Mức sử dụng trung bình theo thuê bao/tháng.
+4. Top 10 thuê bao dùng data nhiều nhất mỗi tháng.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

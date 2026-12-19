@@ -1,0 +1,1501 @@
+MaNCC,TenNCC,ThanhPho,SoDienThoai,Email
+NCC00001,Nha cung cap 00001,Hai Phong,0970565221,ncc00001@example.com
+NCC00002,Nha cung cap 00002,Hue,0916312059,ncc00002@example.com
+NCC00003,Nha cung cap 00003,Ha Noi,0991777159,ncc00003@example.com
+NCC00004,Nha cung cap 00004,Can Tho,0926984606,ncc00004@example.com
+NCC00005,Nha cung cap 00005,Quang Ninh,0960864753,ncc00005@example.com
+NCC00006,Nha cung cap 00006,TPHCM,0977610730,ncc00006@example.com
+NCC00007,Nha cung cap 00007,Can Tho,0997318114,ncc00007@example.com
+NCC00008,Nha cung cap 00008,Hue,0943455678,ncc00008@example.com
+NCC00009,Nha cung cap 00009,Hai Phong,0966332899,ncc00009@example.com
+NCC00010,Nha cung cap 00010,Hue,0912103999,ncc00010@example.com
+NCC00011,Nha cung cap 00011,Da Nang,0938250987,ncc00011@example.com
+NCC00012,Nha cung cap 00012,Ha Noi,0920476136,ncc00012@example.com
+NCC00013,Nha cung cap 00013,Quang Ninh,0954206990,ncc00013@example.com
+NCC00014,Nha cung cap 00014,Hai Phong,0997576696,ncc00014@example.com
+NCC00015,Nha cung cap 00015,Quang Ninh,0930336494,ncc00015@example.com
+NCC00016,Nha cung cap 00016,Ha Noi,0975872571,ncc00016@example.com
+NCC00017,Nha cung cap 00017,Da Nang,0992031748,ncc00017@example.com
+NCC00018,Nha cung cap 00018,TPHCM,0978636896,ncc00018@example.com
+NCC00019,Nha cung cap 00019,Quang Ninh,0974693194,ncc00019@example.com
+NCC00020,Nha cung cap 00020,TPHCM,0986148644,ncc00020@example.com
+NCC00021,Nha cung cap 00021,Hue,0928064771,ncc00021@example.com
+NCC00022,Nha cung cap 00022,Can Tho,0925596823,ncc00022@example.com
+NCC00023,Nha cung cap 00023,Hue,0986211418,ncc00023@example.com
+NCC00024,Nha cung cap 00024,Quang Ninh,0977401241,ncc00024@example.com
+NCC00025,Nha cung cap 00025,Quang Ninh,0935319577,ncc00025@example.com
+NCC00026,Nha cung cap 00026,Can Tho,0910016884,ncc00026@example.com
+NCC00027,Nha cung cap 00027,Hai Phong,0984374457,ncc00027@example.com
+NCC00028,Nha cung cap 00028,Quang Ninh,0946162669,ncc00028@example.com
+NCC00029,Nha cung cap 00029,Da Nang,0969037565,ncc00029@example.com
+NCC00030,Nha cung cap 00030,Hue,0940930861,ncc00030@example.com
+NCC00031,Nha cung cap 00031,Nam Dinh,0965302233,ncc00031@example.com
+NCC00032,Nha cung cap 00032,Hai Phong,0973525961,ncc00032@example.com
+NCC00033,Nha cung cap 00033,Hue,0910743277,ncc00033@example.com
+NCC00034,Nha cung cap 00034,TPHCM,0921556892,ncc00034@example.com
+NCC00035,Nha cung cap 00035,Can Tho,0977955021,ncc00035@example.com
+NCC00036,Nha cung cap 00036,Nam Dinh,0929488729,ncc00036@example.com
+NCC00037,Nha cung cap 00037,Can Tho,0935258456,ncc00037@example.com
+NCC00038,Nha cung cap 00038,Hai Phong,0958891028,ncc00038@example.com
+NCC00039,Nha cung cap 00039,Hue,0985196091,ncc00039@example.com
+NCC00040,Nha cung cap 00040,Quang Ninh,0972433912,ncc00040@example.com
+NCC00041,Nha cung cap 00041,Nam Dinh,0958226735,ncc00041@example.com
+NCC00042,Nha cung cap 00042,Da Nang,0997753548,ncc00042@example.com
+NCC00043,Nha cung cap 00043,Can Tho,0986954571,ncc00043@example.com
+NCC00044,Nha cung cap 00044,Hai Phong,0911040720,ncc00044@example.com
+NCC00045,Nha cung cap 00045,TPHCM,0936595759,ncc00045@example.com
+NCC00046,Nha cung cap 00046,Quang Ninh,0942660962,ncc00046@example.com
+NCC00047,Nha cung cap 00047,TPHCM,0929451954,ncc00047@example.com
+NCC00048,Nha cung cap 00048,Hue,0916798312,ncc00048@example.com
+NCC00049,Nha cung cap 00049,Nam Dinh,0929622325,ncc00049@example.com
+NCC00050,Nha cung cap 00050,Hue,0962306893,ncc00050@example.com
+NCC00051,Nha cung cap 00051,Nam Dinh,0931920246,ncc00051@example.com
+NCC00052,Nha cung cap 00052,Quang Ninh,0979941241,ncc00052@example.com
+NCC00053,Nha cung cap 00053,Da Nang,0965515508,ncc00053@example.com
+NCC00054,Nha cung cap 00054,Ha Noi,0970169269,ncc00054@example.com
+NCC00055,Nha cung cap 00055,Hai Phong,0963128457,ncc00055@example.com
+NCC00056,Nha cung cap 00056,Da Nang,0916567478,ncc00056@example.com
+NCC00057,Nha cung cap 00057,Nam Dinh,0951257016,ncc00057@example.com
+NCC00058,Nha cung cap 00058,Hue,0925722433,ncc00058@example.com
+NCC00059,Nha cung cap 00059,Da Nang,0983904126,ncc00059@example.com
+NCC00060,Nha cung cap 00060,Nam Dinh,0984810748,ncc00060@example.com
+NCC00061,Nha cung cap 00061,Quang Ninh,0929175868,ncc00061@example.com
+NCC00062,Nha cung cap 00062,Quang Ninh,0937260303,ncc00062@example.com
+NCC00063,Nha cung cap 00063,TPHCM,0967526810,ncc00063@example.com
+NCC00064,Nha cung cap 00064,Hue,0962705139,ncc00064@example.com
+NCC00065,Nha cung cap 00065,Hue,0961340529,ncc00065@example.com
+NCC00066,Nha cung cap 00066,Quang Ninh,0963838280,ncc00066@example.com
+NCC00067,Nha cung cap 00067,TPHCM,0996527250,ncc00067@example.com
+NCC00068,Nha cung cap 00068,Da Nang,0934536054,ncc00068@example.com
+NCC00069,Nha cung cap 00069,Hai Phong,0963037879,ncc00069@example.com
+NCC00070,Nha cung cap 00070,Hue,0980895132,ncc00070@example.com
+NCC00071,Nha cung cap 00071,Nam Dinh,0966732918,ncc00071@example.com
+NCC00072,Nha cung cap 00072,Hai Phong,0925229440,ncc00072@example.com
+NCC00073,Nha cung cap 00073,TPHCM,0959893605,ncc00073@example.com
+NCC00074,Nha cung cap 00074,Nam Dinh,0932785599,ncc00074@example.com
+NCC00075,Nha cung cap 00075,Can Tho,0978274982,ncc00075@example.com
+NCC00076,Nha cung cap 00076,Da Nang,0924643413,ncc00076@example.com
+NCC00077,Nha cung cap 00077,Can Tho,0937556520,ncc00077@example.com
+NCC00078,Nha cung cap 00078,Quang Ninh,0978698270,ncc00078@example.com
+NCC00079,Nha cung cap 00079,Hai Phong,0954806113,ncc00079@example.com
+NCC00080,Nha cung cap 00080,TPHCM,0941279321,ncc00080@example.com
+NCC00081,Nha cung cap 00081,Hai Phong,0935933578,ncc00081@example.com
+NCC00082,Nha cung cap 00082,Ha Noi,0911296127,ncc00082@example.com
+NCC00083,Nha cung cap 00083,Hue,0963612876,ncc00083@example.com
+NCC00084,Nha cung cap 00084,Quang Ninh,0965819453,ncc00084@example.com
+NCC00085,Nha cung cap 00085,Hue,0976798349,ncc00085@example.com
+NCC00086,Nha cung cap 00086,Hai Phong,0980231531,ncc00086@example.com
+NCC00087,Nha cung cap 00087,TPHCM,0969558964,ncc00087@example.com
+NCC00088,Nha cung cap 00088,Da Nang,0934224589,ncc00088@example.com
+NCC00089,Nha cung cap 00089,Ha Noi,0995985917,ncc00089@example.com
+NCC00090,Nha cung cap 00090,Ha Noi,0914903297,ncc00090@example.com
+NCC00091,Nha cung cap 00091,Ha Noi,0925650576,ncc00091@example.com
+NCC00092,Nha cung cap 00092,Quang Ninh,0952686542,ncc00092@example.com
+NCC00093,Nha cung cap 00093,Hai Phong,0914029223,ncc00093@example.com
+NCC00094,Nha cung cap 00094,Da Nang,0981291960,ncc00094@example.com
+NCC00095,Nha cung cap 00095,Can Tho,0915204684,ncc00095@example.com
+NCC00096,Nha cung cap 00096,Hai Phong,0962086157,ncc00096@example.com
+NCC00097,Nha cung cap 00097,Da Nang,0978458883,ncc00097@example.com
+NCC00098,Nha cung cap 00098,Quang Ninh,0911432357,ncc00098@example.com
+NCC00099,Nha cung cap 00099,Nam Dinh,0995732125,ncc00099@example.com
+NCC00100,Nha cung cap 00100,Hue,0918345202,ncc00100@example.com
+NCC00101,Nha cung cap 00101,Quang Ninh,0947376360,ncc00101@example.com
+NCC00102,Nha cung cap 00102,Da Nang,0937335372,ncc00102@example.com
+NCC00103,Nha cung cap 00103,Can Tho,0954049158,ncc00103@example.com
+NCC00104,Nha cung cap 00104,Can Tho,0916507230,ncc00104@example.com
+NCC00105,Nha cung cap 00105,Quang Ninh,0918059156,ncc00105@example.com
+NCC00106,Nha cung cap 00106,Hai Phong,0964060305,ncc00106@example.com
+NCC00107,Nha cung cap 00107,Hai Phong,0985872331,ncc00107@example.com
+NCC00108,Nha cung cap 00108,Quang Ninh,0997555847,ncc00108@example.com
+NCC00109,Nha cung cap 00109,Hue,0958501331,ncc00109@example.com
+NCC00110,Nha cung cap 00110,Hue,0974933918,ncc00110@example.com
+NCC00111,Nha cung cap 00111,Quang Ninh,0975119163,ncc00111@example.com
+NCC00112,Nha cung cap 00112,Da Nang,0970937080,ncc00112@example.com
+NCC00113,Nha cung cap 00113,Nam Dinh,0927936710,ncc00113@example.com
+NCC00114,Nha cung cap 00114,Hue,0965470907,ncc00114@example.com
+NCC00115,Nha cung cap 00115,Da Nang,0965540122,ncc00115@example.com
+NCC00116,Nha cung cap 00116,Nam Dinh,0926499167,ncc00116@example.com
+NCC00117,Nha cung cap 00117,Nam Dinh,0932709629,ncc00117@example.com
+NCC00118,Nha cung cap 00118,Ha Noi,0949852932,ncc00118@example.com
+NCC00119,Nha cung cap 00119,Quang Ninh,0952458540,ncc00119@example.com
+NCC00120,Nha cung cap 00120,Can Tho,0990720797,ncc00120@example.com
+NCC00121,Nha cung cap 00121,Quang Ninh,0993048188,ncc00121@example.com
+NCC00122,Nha cung cap 00122,Ha Noi,0935838890,ncc00122@example.com
+NCC00123,Nha cung cap 00123,Quang Ninh,0950295754,ncc00123@example.com
+NCC00124,Nha cung cap 00124,Ha Noi,0962446787,ncc00124@example.com
+NCC00125,Nha cung cap 00125,TPHCM,0913136372,ncc00125@example.com
+NCC00126,Nha cung cap 00126,Hai Phong,0966899143,ncc00126@example.com
+NCC00127,Nha cung cap 00127,Hue,0965923042,ncc00127@example.com
+NCC00128,Nha cung cap 00128,TPHCM,0980291817,ncc00128@example.com
+NCC00129,Nha cung cap 00129,Hue,0948945676,ncc00129@example.com
+NCC00130,Nha cung cap 00130,Quang Ninh,0993114217,ncc00130@example.com
+NCC00131,Nha cung cap 00131,Da Nang,0933447477,ncc00131@example.com
+NCC00132,Nha cung cap 00132,Ha Noi,0987126068,ncc00132@example.com
+NCC00133,Nha cung cap 00133,Quang Ninh,0965090239,ncc00133@example.com
+NCC00134,Nha cung cap 00134,Can Tho,0914132781,ncc00134@example.com
+NCC00135,Nha cung cap 00135,Nam Dinh,0970670287,ncc00135@example.com
+NCC00136,Nha cung cap 00136,Hai Phong,0936905815,ncc00136@example.com
+NCC00137,Nha cung cap 00137,Hue,0927142311,ncc00137@example.com
+NCC00138,Nha cung cap 00138,Hue,0925273673,ncc00138@example.com
+NCC00139,Nha cung cap 00139,TPHCM,0939143972,ncc00139@example.com
+NCC00140,Nha cung cap 00140,Nam Dinh,0937924503,ncc00140@example.com
+NCC00141,Nha cung cap 00141,Da Nang,0913513935,ncc00141@example.com
+NCC00142,Nha cung cap 00142,Can Tho,0930957582,ncc00142@example.com
+NCC00143,Nha cung cap 00143,Da Nang,0964305501,ncc00143@example.com
+NCC00144,Nha cung cap 00144,Da Nang,0961384030,ncc00144@example.com
+NCC00145,Nha cung cap 00145,Da Nang,0986890407,ncc00145@example.com
+NCC00146,Nha cung cap 00146,Nam Dinh,0962533618,ncc00146@example.com
+NCC00147,Nha cung cap 00147,Da Nang,0970350260,ncc00147@example.com
+NCC00148,Nha cung cap 00148,Can Tho,0950764875,ncc00148@example.com
+NCC00149,Nha cung cap 00149,Da Nang,0996346301,ncc00149@example.com
+NCC00150,Nha cung cap 00150,Can Tho,0969332060,ncc00150@example.com
+NCC00151,Nha cung cap 00151,Da Nang,0927145844,ncc00151@example.com
+NCC00152,Nha cung cap 00152,Hai Phong,0955360834,ncc00152@example.com
+NCC00153,Nha cung cap 00153,Hue,0932187495,ncc00153@example.com
+NCC00154,Nha cung cap 00154,Da Nang,0943104217,ncc00154@example.com
+NCC00155,Nha cung cap 00155,Hue,0991174543,ncc00155@example.com
+NCC00156,Nha cung cap 00156,Hai Phong,0967182310,ncc00156@example.com
+NCC00157,Nha cung cap 00157,Can Tho,0999057369,ncc00157@example.com
+NCC00158,Nha cung cap 00158,Hai Phong,0998117206,ncc00158@example.com
+NCC00159,Nha cung cap 00159,Hue,0951462898,ncc00159@example.com
+NCC00160,Nha cung cap 00160,TPHCM,0990016491,ncc00160@example.com
+NCC00161,Nha cung cap 00161,Da Nang,0920755510,ncc00161@example.com
+NCC00162,Nha cung cap 00162,Quang Ninh,0971809607,ncc00162@example.com
+NCC00163,Nha cung cap 00163,Can Tho,0931051740,ncc00163@example.com
+NCC00164,Nha cung cap 00164,Can Tho,0983783713,ncc00164@example.com
+NCC00165,Nha cung cap 00165,Can Tho,0980991709,ncc00165@example.com
+NCC00166,Nha cung cap 00166,Hue,0973742205,ncc00166@example.com
+NCC00167,Nha cung cap 00167,Can Tho,0994327051,ncc00167@example.com
+NCC00168,Nha cung cap 00168,TPHCM,0925524060,ncc00168@example.com
+NCC00169,Nha cung cap 00169,Da Nang,0980326380,ncc00169@example.com
+NCC00170,Nha cung cap 00170,Da Nang,0977460409,ncc00170@example.com
+NCC00171,Nha cung cap 00171,Can Tho,0972549420,ncc00171@example.com
+NCC00172,Nha cung cap 00172,TPHCM,0910129677,ncc00172@example.com
+NCC00173,Nha cung cap 00173,Ha Noi,0974380266,ncc00173@example.com
+NCC00174,Nha cung cap 00174,TPHCM,0935779573,ncc00174@example.com
+NCC00175,Nha cung cap 00175,Da Nang,0950841219,ncc00175@example.com
+NCC00176,Nha cung cap 00176,TPHCM,0973910667,ncc00176@example.com
+NCC00177,Nha cung cap 00177,Hai Phong,0986182777,ncc00177@example.com
+NCC00178,Nha cung cap 00178,Can Tho,0943689874,ncc00178@example.com
+NCC00179,Nha cung cap 00179,Hai Phong,0969274352,ncc00179@example.com
+NCC00180,Nha cung cap 00180,Ha Noi,0980506903,ncc00180@example.com
+NCC00181,Nha cung cap 00181,Ha Noi,0934264703,ncc00181@example.com
+NCC00182,Nha cung cap 00182,TPHCM,0954109007,ncc00182@example.com
+NCC00183,Nha cung cap 00183,Quang Ninh,0922300434,ncc00183@example.com
+NCC00184,Nha cung cap 00184,Hai Phong,0998433027,ncc00184@example.com
+NCC00185,Nha cung cap 00185,Nam Dinh,0941090703,ncc00185@example.com
+NCC00186,Nha cung cap 00186,Ha Noi,0967043266,ncc00186@example.com
+NCC00187,Nha cung cap 00187,Hue,0911934375,ncc00187@example.com
+NCC00188,Nha cung cap 00188,Hue,0928321750,ncc00188@example.com
+NCC00189,Nha cung cap 00189,TPHCM,0924700678,ncc00189@example.com
+NCC00190,Nha cung cap 00190,Ha Noi,0940805372,ncc00190@example.com
+NCC00191,Nha cung cap 00191,Hai Phong,0975627317,ncc00191@example.com
+NCC00192,Nha cung cap 00192,TPHCM,0915364118,ncc00192@example.com
+NCC00193,Nha cung cap 00193,TPHCM,0943259348,ncc00193@example.com
+NCC00194,Nha cung cap 00194,Da Nang,0980975418,ncc00194@example.com
+NCC00195,Nha cung cap 00195,TPHCM,0965099592,ncc00195@example.com
+NCC00196,Nha cung cap 00196,Hai Phong,0950642634,ncc00196@example.com
+NCC00197,Nha cung cap 00197,Hai Phong,0968838197,ncc00197@example.com
+NCC00198,Nha cung cap 00198,Da Nang,0965517645,ncc00198@example.com
+NCC00199,Nha cung cap 00199,Hue,0986954488,ncc00199@example.com
+NCC00200,Nha cung cap 00200,Ha Noi,0946826433,ncc00200@example.com
+NCC00201,Nha cung cap 00201,TPHCM,0978865679,ncc00201@example.com
+NCC00202,Nha cung cap 00202,Da Nang,0948133763,ncc00202@example.com
+NCC00203,Nha cung cap 00203,Da Nang,0943338488,ncc00203@example.com
+NCC00204,Nha cung cap 00204,Hue,0932090294,ncc00204@example.com
+NCC00205,Nha cung cap 00205,TPHCM,0978601532,ncc00205@example.com
+NCC00206,Nha cung cap 00206,Can Tho,0992876725,ncc00206@example.com
+NCC00207,Nha cung cap 00207,Hai Phong,0917805262,ncc00207@example.com
+NCC00208,Nha cung cap 00208,Hai Phong,0915906210,ncc00208@example.com
+NCC00209,Nha cung cap 00209,Can Tho,0986153463,ncc00209@example.com
+NCC00210,Nha cung cap 00210,Hue,0975632831,ncc00210@example.com
+NCC00211,Nha cung cap 00211,Da Nang,0938156370,ncc00211@example.com
+NCC00212,Nha cung cap 00212,Quang Ninh,0999775434,ncc00212@example.com
+NCC00213,Nha cung cap 00213,TPHCM,0950110131,ncc00213@example.com
+NCC00214,Nha cung cap 00214,Nam Dinh,0912755936,ncc00214@example.com
+NCC00215,Nha cung cap 00215,Hue,0976765946,ncc00215@example.com
+NCC00216,Nha cung cap 00216,Ha Noi,0933121542,ncc00216@example.com
+NCC00217,Nha cung cap 00217,Nam Dinh,0935016249,ncc00217@example.com
+NCC00218,Nha cung cap 00218,Da Nang,0984514511,ncc00218@example.com
+NCC00219,Nha cung cap 00219,Quang Ninh,0926977389,ncc00219@example.com
+NCC00220,Nha cung cap 00220,Hue,0944378654,ncc00220@example.com
+NCC00221,Nha cung cap 00221,Da Nang,0960616756,ncc00221@example.com
+NCC00222,Nha cung cap 00222,Hue,0967828079,ncc00222@example.com
+NCC00223,Nha cung cap 00223,TPHCM,0939881570,ncc00223@example.com
+NCC00224,Nha cung cap 00224,Hue,0940526567,ncc00224@example.com
+NCC00225,Nha cung cap 00225,Hai Phong,0994365572,ncc00225@example.com
+NCC00226,Nha cung cap 00226,Hai Phong,0934491794,ncc00226@example.com
+NCC00227,Nha cung cap 00227,Ha Noi,0981852062,ncc00227@example.com
+NCC00228,Nha cung cap 00228,Hue,0951471731,ncc00228@example.com
+NCC00229,Nha cung cap 00229,Nam Dinh,0917874817,ncc00229@example.com
+NCC00230,Nha cung cap 00230,Nam Dinh,0955320001,ncc00230@example.com
+NCC00231,Nha cung cap 00231,Da Nang,0910339258,ncc00231@example.com
+NCC00232,Nha cung cap 00232,Hai Phong,0967643099,ncc00232@example.com
+NCC00233,Nha cung cap 00233,Ha Noi,0989000701,ncc00233@example.com
+NCC00234,Nha cung cap 00234,Hue,0926507204,ncc00234@example.com
+NCC00235,Nha cung cap 00235,TPHCM,0917029047,ncc00235@example.com
+NCC00236,Nha cung cap 00236,Hue,0982190325,ncc00236@example.com
+NCC00237,Nha cung cap 00237,Hai Phong,0996123881,ncc00237@example.com
+NCC00238,Nha cung cap 00238,Hue,0982621592,ncc00238@example.com
+NCC00239,Nha cung cap 00239,Can Tho,0992685630,ncc00239@example.com
+NCC00240,Nha cung cap 00240,Nam Dinh,0924537631,ncc00240@example.com
+NCC00241,Nha cung cap 00241,Quang Ninh,0918650650,ncc00241@example.com
+NCC00242,Nha cung cap 00242,TPHCM,0966469916,ncc00242@example.com
+NCC00243,Nha cung cap 00243,Da Nang,0911081258,ncc00243@example.com
+NCC00244,Nha cung cap 00244,TPHCM,0988681865,ncc00244@example.com
+NCC00245,Nha cung cap 00245,Quang Ninh,0962201835,ncc00245@example.com
+NCC00246,Nha cung cap 00246,TPHCM,0951085188,ncc00246@example.com
+NCC00247,Nha cung cap 00247,Hue,0941921740,ncc00247@example.com
+NCC00248,Nha cung cap 00248,Hai Phong,0966516633,ncc00248@example.com
+NCC00249,Nha cung cap 00249,TPHCM,0934707086,ncc00249@example.com
+NCC00250,Nha cung cap 00250,Hai Phong,0993429132,ncc00250@example.com
+NCC00251,Nha cung cap 00251,Hai Phong,0932449732,ncc00251@example.com
+NCC00252,Nha cung cap 00252,Hue,0953069472,ncc00252@example.com
+NCC00253,Nha cung cap 00253,Da Nang,0930975359,ncc00253@example.com
+NCC00254,Nha cung cap 00254,Nam Dinh,0947426442,ncc00254@example.com
+NCC00255,Nha cung cap 00255,Hue,0954296865,ncc00255@example.com
+NCC00256,Nha cung cap 00256,Can Tho,0941701689,ncc00256@example.com
+NCC00257,Nha cung cap 00257,Hue,0917574599,ncc00257@example.com
+NCC00258,Nha cung cap 00258,Quang Ninh,0980435926,ncc00258@example.com
+NCC00259,Nha cung cap 00259,Da Nang,0963149379,ncc00259@example.com
+NCC00260,Nha cung cap 00260,Nam Dinh,0963704206,ncc00260@example.com
+NCC00261,Nha cung cap 00261,Da Nang,0959984648,ncc00261@example.com
+NCC00262,Nha cung cap 00262,Hai Phong,0976850940,ncc00262@example.com
+NCC00263,Nha cung cap 00263,Can Tho,0981425166,ncc00263@example.com
+NCC00264,Nha cung cap 00264,Quang Ninh,0932277595,ncc00264@example.com
+NCC00265,Nha cung cap 00265,Hue,0943565436,ncc00265@example.com
+NCC00266,Nha cung cap 00266,Ha Noi,0980575460,ncc00266@example.com
+NCC00267,Nha cung cap 00267,TPHCM,0924238026,ncc00267@example.com
+NCC00268,Nha cung cap 00268,Can Tho,0989540660,ncc00268@example.com
+NCC00269,Nha cung cap 00269,Nam Dinh,0913441255,ncc00269@example.com
+NCC00270,Nha cung cap 00270,Hai Phong,0955491239,ncc00270@example.com
+NCC00271,Nha cung cap 00271,TPHCM,0985111450,ncc00271@example.com
+NCC00272,Nha cung cap 00272,Da Nang,0935091779,ncc00272@example.com
+NCC00273,Nha cung cap 00273,TPHCM,0983279454,ncc00273@example.com
+NCC00274,Nha cung cap 00274,Da Nang,0985476042,ncc00274@example.com
+NCC00275,Nha cung cap 00275,Da Nang,0973179525,ncc00275@example.com
+NCC00276,Nha cung cap 00276,Ha Noi,0922654843,ncc00276@example.com
+NCC00277,Nha cung cap 00277,Ha Noi,0918481935,ncc00277@example.com
+NCC00278,Nha cung cap 00278,Da Nang,0952530165,ncc00278@example.com
+NCC00279,Nha cung cap 00279,Hue,0936685539,ncc00279@example.com
+NCC00280,Nha cung cap 00280,Nam Dinh,0923668552,ncc00280@example.com
+NCC00281,Nha cung cap 00281,Hue,0972720565,ncc00281@example.com
+NCC00282,Nha cung cap 00282,Hai Phong,0961326247,ncc00282@example.com
+NCC00283,Nha cung cap 00283,Ha Noi,0911578866,ncc00283@example.com
+NCC00284,Nha cung cap 00284,Ha Noi,0934344248,ncc00284@example.com
+NCC00285,Nha cung cap 00285,Can Tho,0911712966,ncc00285@example.com
+NCC00286,Nha cung cap 00286,Ha Noi,0976122572,ncc00286@example.com
+NCC00287,Nha cung cap 00287,Hai Phong,0968423897,ncc00287@example.com
+NCC00288,Nha cung cap 00288,Ha Noi,0941635097,ncc00288@example.com
+NCC00289,Nha cung cap 00289,Da Nang,0985263100,ncc00289@example.com
+NCC00290,Nha cung cap 00290,Ha Noi,0933800238,ncc00290@example.com
+NCC00291,Nha cung cap 00291,TPHCM,0920681563,ncc00291@example.com
+NCC00292,Nha cung cap 00292,Nam Dinh,0994803083,ncc00292@example.com
+NCC00293,Nha cung cap 00293,Ha Noi,0916725019,ncc00293@example.com
+NCC00294,Nha cung cap 00294,Da Nang,0998702866,ncc00294@example.com
+NCC00295,Nha cung cap 00295,Nam Dinh,0949097445,ncc00295@example.com
+NCC00296,Nha cung cap 00296,Hai Phong,0961877706,ncc00296@example.com
+NCC00297,Nha cung cap 00297,Hue,0979696491,ncc00297@example.com
+NCC00298,Nha cung cap 00298,Hue,0927737789,ncc00298@example.com
+NCC00299,Nha cung cap 00299,Can Tho,0962392829,ncc00299@example.com
+NCC00300,Nha cung cap 00300,Ha Noi,0950177753,ncc00300@example.com
+NCC00301,Nha cung cap 00301,Can Tho,0977370627,ncc00301@example.com
+NCC00302,Nha cung cap 00302,Ha Noi,0982312218,ncc00302@example.com
+NCC00303,Nha cung cap 00303,Hue,0922356709,ncc00303@example.com
+NCC00304,Nha cung cap 00304,Hai Phong,0977449872,ncc00304@example.com
+NCC00305,Nha cung cap 00305,Ha Noi,0995059132,ncc00305@example.com
+NCC00306,Nha cung cap 00306,Nam Dinh,0985173464,ncc00306@example.com
+NCC00307,Nha cung cap 00307,Hue,0978036527,ncc00307@example.com
+NCC00308,Nha cung cap 00308,Quang Ninh,0954099523,ncc00308@example.com
+NCC00309,Nha cung cap 00309,Da Nang,0922941942,ncc00309@example.com
+NCC00310,Nha cung cap 00310,Hue,0993436823,ncc00310@example.com
+NCC00311,Nha cung cap 00311,Nam Dinh,0923181746,ncc00311@example.com
+NCC00312,Nha cung cap 00312,Quang Ninh,0996654193,ncc00312@example.com
+NCC00313,Nha cung cap 00313,Hai Phong,0942990267,ncc00313@example.com
+NCC00314,Nha cung cap 00314,Nam Dinh,0932921832,ncc00314@example.com
+NCC00315,Nha cung cap 00315,Nam Dinh,0973540760,ncc00315@example.com
+NCC00316,Nha cung cap 00316,Ha Noi,0946005342,ncc00316@example.com
+NCC00317,Nha cung cap 00317,Ha Noi,0919315677,ncc00317@example.com
+NCC00318,Nha cung cap 00318,Ha Noi,0966842381,ncc00318@example.com
+NCC00319,Nha cung cap 00319,TPHCM,0965844778,ncc00319@example.com
+NCC00320,Nha cung cap 00320,Hue,0917789820,ncc00320@example.com
+NCC00321,Nha cung cap 00321,TPHCM,0955507043,ncc00321@example.com
+NCC00322,Nha cung cap 00322,Quang Ninh,0971596471,ncc00322@example.com
+NCC00323,Nha cung cap 00323,Da Nang,0951917078,ncc00323@example.com
+NCC00324,Nha cung cap 00324,Can Tho,0939894103,ncc00324@example.com
+NCC00325,Nha cung cap 00325,Hai Phong,0933773507,ncc00325@example.com
+NCC00326,Nha cung cap 00326,Nam Dinh,0911462557,ncc00326@example.com
+NCC00327,Nha cung cap 00327,Hai Phong,0913253185,ncc00327@example.com
+NCC00328,Nha cung cap 00328,Can Tho,0982156023,ncc00328@example.com
+NCC00329,Nha cung cap 00329,Ha Noi,0946948962,ncc00329@example.com
+NCC00330,Nha cung cap 00330,Hue,0984316504,ncc00330@example.com
+NCC00331,Nha cung cap 00331,Quang Ninh,0964886882,ncc00331@example.com
+NCC00332,Nha cung cap 00332,Nam Dinh,0998914856,ncc00332@example.com
+NCC00333,Nha cung cap 00333,Da Nang,0991163639,ncc00333@example.com
+NCC00334,Nha cung cap 00334,Can Tho,0931233198,ncc00334@example.com
+NCC00335,Nha cung cap 00335,Nam Dinh,0972411892,ncc00335@example.com
+NCC00336,Nha cung cap 00336,Hue,0975391539,ncc00336@example.com
+NCC00337,Nha cung cap 00337,Da Nang,0958423239,ncc00337@example.com
+NCC00338,Nha cung cap 00338,Can Tho,0918694435,ncc00338@example.com
+NCC00339,Nha cung cap 00339,Can Tho,0939702987,ncc00339@example.com
+NCC00340,Nha cung cap 00340,Can Tho,0992418983,ncc00340@example.com
+NCC00341,Nha cung cap 00341,Nam Dinh,0958029130,ncc00341@example.com
+NCC00342,Nha cung cap 00342,Da Nang,0925590162,ncc00342@example.com
+NCC00343,Nha cung cap 00343,Can Tho,0971514576,ncc00343@example.com
+NCC00344,Nha cung cap 00344,Da Nang,0922530102,ncc00344@example.com
+NCC00345,Nha cung cap 00345,Ha Noi,0934156955,ncc00345@example.com
+NCC00346,Nha cung cap 00346,Hai Phong,0954611287,ncc00346@example.com
+NCC00347,Nha cung cap 00347,TPHCM,0946627328,ncc00347@example.com
+NCC00348,Nha cung cap 00348,Nam Dinh,0930349606,ncc00348@example.com
+NCC00349,Nha cung cap 00349,Hue,0924926974,ncc00349@example.com
+NCC00350,Nha cung cap 00350,Da Nang,0923699626,ncc00350@example.com
+NCC00351,Nha cung cap 00351,TPHCM,0922866504,ncc00351@example.com
+NCC00352,Nha cung cap 00352,TPHCM,0979354250,ncc00352@example.com
+NCC00353,Nha cung cap 00353,Quang Ninh,0955310503,ncc00353@example.com
+NCC00354,Nha cung cap 00354,Ha Noi,0941763087,ncc00354@example.com
+NCC00355,Nha cung cap 00355,TPHCM,0949178836,ncc00355@example.com
+NCC00356,Nha cung cap 00356,Quang Ninh,0943130218,ncc00356@example.com
+NCC00357,Nha cung cap 00357,Quang Ninh,0941067379,ncc00357@example.com
+NCC00358,Nha cung cap 00358,Quang Ninh,0938270891,ncc00358@example.com
+NCC00359,Nha cung cap 00359,Quang Ninh,0960432051,ncc00359@example.com
+NCC00360,Nha cung cap 00360,Ha Noi,0945456832,ncc00360@example.com
+NCC00361,Nha cung cap 00361,TPHCM,0942747211,ncc00361@example.com
+NCC00362,Nha cung cap 00362,Can Tho,0934291899,ncc00362@example.com
+NCC00363,Nha cung cap 00363,Hue,0979893712,ncc00363@example.com
+NCC00364,Nha cung cap 00364,Hue,0989218939,ncc00364@example.com
+NCC00365,Nha cung cap 00365,Hai Phong,0918946761,ncc00365@example.com
+NCC00366,Nha cung cap 00366,TPHCM,0959230481,ncc00366@example.com
+NCC00367,Nha cung cap 00367,Ha Noi,0986249408,ncc00367@example.com
+NCC00368,Nha cung cap 00368,Can Tho,0934125924,ncc00368@example.com
+NCC00369,Nha cung cap 00369,Ha Noi,0965611275,ncc00369@example.com
+NCC00370,Nha cung cap 00370,Hai Phong,0990363685,ncc00370@example.com
+NCC00371,Nha cung cap 00371,Nam Dinh,0921679614,ncc00371@example.com
+NCC00372,Nha cung cap 00372,Da Nang,0992663682,ncc00372@example.com
+NCC00373,Nha cung cap 00373,Da Nang,0996231977,ncc00373@example.com
+NCC00374,Nha cung cap 00374,Ha Noi,0917043120,ncc00374@example.com
+NCC00375,Nha cung cap 00375,Can Tho,0986025784,ncc00375@example.com
+NCC00376,Nha cung cap 00376,Nam Dinh,0912489316,ncc00376@example.com
+NCC00377,Nha cung cap 00377,Ha Noi,0950486045,ncc00377@example.com
+NCC00378,Nha cung cap 00378,Ha Noi,0916167488,ncc00378@example.com
+NCC00379,Nha cung cap 00379,TPHCM,0991933189,ncc00379@example.com
+NCC00380,Nha cung cap 00380,TPHCM,0966234785,ncc00380@example.com
+NCC00381,Nha cung cap 00381,Hue,0967131012,ncc00381@example.com
+NCC00382,Nha cung cap 00382,Hue,0950012100,ncc00382@example.com
+NCC00383,Nha cung cap 00383,Hai Phong,0960749539,ncc00383@example.com
+NCC00384,Nha cung cap 00384,Hai Phong,0946133174,ncc00384@example.com
+NCC00385,Nha cung cap 00385,Can Tho,0910430116,ncc00385@example.com
+NCC00386,Nha cung cap 00386,Quang Ninh,0922219786,ncc00386@example.com
+NCC00387,Nha cung cap 00387,Hue,0959590574,ncc00387@example.com
+NCC00388,Nha cung cap 00388,Nam Dinh,0972725312,ncc00388@example.com
+NCC00389,Nha cung cap 00389,Hue,0941957588,ncc00389@example.com
+NCC00390,Nha cung cap 00390,Ha Noi,0920152423,ncc00390@example.com
+NCC00391,Nha cung cap 00391,Hue,0976300581,ncc00391@example.com
+NCC00392,Nha cung cap 00392,Hai Phong,0995335261,ncc00392@example.com
+NCC00393,Nha cung cap 00393,Hue,0933710298,ncc00393@example.com
+NCC00394,Nha cung cap 00394,Hai Phong,0989432377,ncc00394@example.com
+NCC00395,Nha cung cap 00395,Hai Phong,0915497876,ncc00395@example.com
+NCC00396,Nha cung cap 00396,TPHCM,0986925964,ncc00396@example.com
+NCC00397,Nha cung cap 00397,Ha Noi,0967388860,ncc00397@example.com
+NCC00398,Nha cung cap 00398,Nam Dinh,0953514763,ncc00398@example.com
+NCC00399,Nha cung cap 00399,Da Nang,0948956455,ncc00399@example.com
+NCC00400,Nha cung cap 00400,Hue,0997133928,ncc00400@example.com
+NCC00401,Nha cung cap 00401,Da Nang,0974590717,ncc00401@example.com
+NCC00402,Nha cung cap 00402,Quang Ninh,0956320221,ncc00402@example.com
+NCC00403,Nha cung cap 00403,Quang Ninh,0997597913,ncc00403@example.com
+NCC00404,Nha cung cap 00404,Can Tho,0968264392,ncc00404@example.com
+NCC00405,Nha cung cap 00405,Hue,0937270563,ncc00405@example.com
+NCC00406,Nha cung cap 00406,Hai Phong,0994125611,ncc00406@example.com
+NCC00407,Nha cung cap 00407,Can Tho,0910691023,ncc00407@example.com
+NCC00408,Nha cung cap 00408,Ha Noi,0973349147,ncc00408@example.com
+NCC00409,Nha cung cap 00409,Can Tho,0984472656,ncc00409@example.com
+NCC00410,Nha cung cap 00410,Quang Ninh,0934577515,ncc00410@example.com
+NCC00411,Nha cung cap 00411,Ha Noi,0954618898,ncc00411@example.com
+NCC00412,Nha cung cap 00412,Hai Phong,0951925622,ncc00412@example.com
+NCC00413,Nha cung cap 00413,Quang Ninh,0922948726,ncc00413@example.com
+NCC00414,Nha cung cap 00414,Ha Noi,0956127860,ncc00414@example.com
+NCC00415,Nha cung cap 00415,TPHCM,0998492792,ncc00415@example.com
+NCC00416,Nha cung cap 00416,Da Nang,0973857459,ncc00416@example.com
+NCC00417,Nha cung cap 00417,Quang Ninh,0955299974,ncc00417@example.com
+NCC00418,Nha cung cap 00418,Can Tho,0990694123,ncc00418@example.com
+NCC00419,Nha cung cap 00419,Quang Ninh,0936857875,ncc00419@example.com
+NCC00420,Nha cung cap 00420,Da Nang,0972340468,ncc00420@example.com
+NCC00421,Nha cung cap 00421,TPHCM,0959920132,ncc00421@example.com
+NCC00422,Nha cung cap 00422,Hai Phong,0913651691,ncc00422@example.com
+NCC00423,Nha cung cap 00423,Ha Noi,0966746574,ncc00423@example.com
+NCC00424,Nha cung cap 00424,TPHCM,0935090109,ncc00424@example.com
+NCC00425,Nha cung cap 00425,Nam Dinh,0929155809,ncc00425@example.com
+NCC00426,Nha cung cap 00426,Hai Phong,0981870191,ncc00426@example.com
+NCC00427,Nha cung cap 00427,Hue,0932838596,ncc00427@example.com
+NCC00428,Nha cung cap 00428,TPHCM,0983785979,ncc00428@example.com
+NCC00429,Nha cung cap 00429,Ha Noi,0914173733,ncc00429@example.com
+NCC00430,Nha cung cap 00430,TPHCM,0964492857,ncc00430@example.com
+NCC00431,Nha cung cap 00431,TPHCM,0961042317,ncc00431@example.com
+NCC00432,Nha cung cap 00432,Hai Phong,0977368182,ncc00432@example.com
+NCC00433,Nha cung cap 00433,Da Nang,0911246915,ncc00433@example.com
+NCC00434,Nha cung cap 00434,Nam Dinh,0939169293,ncc00434@example.com
+NCC00435,Nha cung cap 00435,Ha Noi,0954321129,ncc00435@example.com
+NCC00436,Nha cung cap 00436,TPHCM,0994531194,ncc00436@example.com
+NCC00437,Nha cung cap 00437,Nam Dinh,0971135036,ncc00437@example.com
+NCC00438,Nha cung cap 00438,Quang Ninh,0932920352,ncc00438@example.com
+NCC00439,Nha cung cap 00439,Nam Dinh,0929783187,ncc00439@example.com
+NCC00440,Nha cung cap 00440,Quang Ninh,0914504676,ncc00440@example.com
+NCC00441,Nha cung cap 00441,TPHCM,0983357892,ncc00441@example.com
+NCC00442,Nha cung cap 00442,Ha Noi,0969776360,ncc00442@example.com
+NCC00443,Nha cung cap 00443,TPHCM,0980041382,ncc00443@example.com
+NCC00444,Nha cung cap 00444,Can Tho,0933006838,ncc00444@example.com
+NCC00445,Nha cung cap 00445,Can Tho,0937813115,ncc00445@example.com
+NCC00446,Nha cung cap 00446,Da Nang,0926396937,ncc00446@example.com
+NCC00447,Nha cung cap 00447,Nam Dinh,0939433795,ncc00447@example.com
+NCC00448,Nha cung cap 00448,Hue,0918941070,ncc00448@example.com
+NCC00449,Nha cung cap 00449,Quang Ninh,0925505037,ncc00449@example.com
+NCC00450,Nha cung cap 00450,Nam Dinh,0940291138,ncc00450@example.com
+NCC00451,Nha cung cap 00451,Can Tho,0964187040,ncc00451@example.com
+NCC00452,Nha cung cap 00452,Hai Phong,0940427742,ncc00452@example.com
+NCC00453,Nha cung cap 00453,Hai Phong,0961276108,ncc00453@example.com
+NCC00454,Nha cung cap 00454,TPHCM,0986633765,ncc00454@example.com
+NCC00455,Nha cung cap 00455,Can Tho,0980598473,ncc00455@example.com
+NCC00456,Nha cung cap 00456,Da Nang,0981899156,ncc00456@example.com
+NCC00457,Nha cung cap 00457,Ha Noi,0997750001,ncc00457@example.com
+NCC00458,Nha cung cap 00458,Ha Noi,0977073611,ncc00458@example.com
+NCC00459,Nha cung cap 00459,TPHCM,0983167642,ncc00459@example.com
+NCC00460,Nha cung cap 00460,Ha Noi,0979408790,ncc00460@example.com
+NCC00461,Nha cung cap 00461,Can Tho,0999321874,ncc00461@example.com
+NCC00462,Nha cung cap 00462,Nam Dinh,0941047938,ncc00462@example.com
+NCC00463,Nha cung cap 00463,Da Nang,0979822999,ncc00463@example.com
+NCC00464,Nha cung cap 00464,Nam Dinh,0958049449,ncc00464@example.com
+NCC00465,Nha cung cap 00465,Nam Dinh,0991962944,ncc00465@example.com
+NCC00466,Nha cung cap 00466,Hue,0959267494,ncc00466@example.com
+NCC00467,Nha cung cap 00467,Hai Phong,0922037779,ncc00467@example.com
+NCC00468,Nha cung cap 00468,Ha Noi,0975235240,ncc00468@example.com
+NCC00469,Nha cung cap 00469,Da Nang,0913001059,ncc00469@example.com
+NCC00470,Nha cung cap 00470,Ha Noi,0941270230,ncc00470@example.com
+NCC00471,Nha cung cap 00471,Nam Dinh,0921633096,ncc00471@example.com
+NCC00472,Nha cung cap 00472,Nam Dinh,0957722349,ncc00472@example.com
+NCC00473,Nha cung cap 00473,TPHCM,0970455660,ncc00473@example.com
+NCC00474,Nha cung cap 00474,Nam Dinh,0953904713,ncc00474@example.com
+NCC00475,Nha cung cap 00475,Quang Ninh,0922917185,ncc00475@example.com
+NCC00476,Nha cung cap 00476,Quang Ninh,0992228731,ncc00476@example.com
+NCC00477,Nha cung cap 00477,Hai Phong,0913081397,ncc00477@example.com
+NCC00478,Nha cung cap 00478,Can Tho,0941019431,ncc00478@example.com
+NCC00479,Nha cung cap 00479,Can Tho,0965143362,ncc00479@example.com
+NCC00480,Nha cung cap 00480,Da Nang,0945920222,ncc00480@example.com
+NCC00481,Nha cung cap 00481,Da Nang,0922853688,ncc00481@example.com
+NCC00482,Nha cung cap 00482,Nam Dinh,0970792019,ncc00482@example.com
+NCC00483,Nha cung cap 00483,Hai Phong,0933352376,ncc00483@example.com
+NCC00484,Nha cung cap 00484,Hue,0929724507,ncc00484@example.com
+NCC00485,Nha cung cap 00485,Da Nang,0952374347,ncc00485@example.com
+NCC00486,Nha cung cap 00486,Nam Dinh,0998757892,ncc00486@example.com
+NCC00487,Nha cung cap 00487,Can Tho,0959924614,ncc00487@example.com
+NCC00488,Nha cung cap 00488,Can Tho,0987821565,ncc00488@example.com
+NCC00489,Nha cung cap 00489,TPHCM,0967315438,ncc00489@example.com
+NCC00490,Nha cung cap 00490,Can Tho,0952972248,ncc00490@example.com
+NCC00491,Nha cung cap 00491,Nam Dinh,0974103517,ncc00491@example.com
+NCC00492,Nha cung cap 00492,Quang Ninh,0977105699,ncc00492@example.com
+NCC00493,Nha cung cap 00493,Nam Dinh,0945957203,ncc00493@example.com
+NCC00494,Nha cung cap 00494,Hai Phong,0946507140,ncc00494@example.com
+NCC00495,Nha cung cap 00495,TPHCM,0916330925,ncc00495@example.com
+NCC00496,Nha cung cap 00496,Nam Dinh,0990524434,ncc00496@example.com
+NCC00497,Nha cung cap 00497,Nam Dinh,0943078547,ncc00497@example.com
+NCC00498,Nha cung cap 00498,Hai Phong,0980198532,ncc00498@example.com
+NCC00499,Nha cung cap 00499,Nam Dinh,0961590236,ncc00499@example.com
+NCC00500,Nha cung cap 00500,Quang Ninh,0975916120,ncc00500@example.com
+NCC00501,Nha cung cap 00501,Hai Phong,0920005644,ncc00501@example.com
+NCC00502,Nha cung cap 00502,Hai Phong,0954465066,ncc00502@example.com
+NCC00503,Nha cung cap 00503,Can Tho,0989091910,ncc00503@example.com
+NCC00504,Nha cung cap 00504,Can Tho,0972865492,ncc00504@example.com
+NCC00505,Nha cung cap 00505,Ha Noi,0930845624,ncc00505@example.com
+NCC00506,Nha cung cap 00506,Hai Phong,0959677909,ncc00506@example.com
+NCC00507,Nha cung cap 00507,Hue,0989610305,ncc00507@example.com
+NCC00508,Nha cung cap 00508,Da Nang,0983079473,ncc00508@example.com
+NCC00509,Nha cung cap 00509,TPHCM,0960862416,ncc00509@example.com
+NCC00510,Nha cung cap 00510,Can Tho,0946668366,ncc00510@example.com
+NCC00511,Nha cung cap 00511,Hue,0928914192,ncc00511@example.com
+NCC00512,Nha cung cap 00512,Ha Noi,0912541779,ncc00512@example.com
+NCC00513,Nha cung cap 00513,Ha Noi,0947361646,ncc00513@example.com
+NCC00514,Nha cung cap 00514,Can Tho,0939969653,ncc00514@example.com
+NCC00515,Nha cung cap 00515,Hai Phong,0966012536,ncc00515@example.com
+NCC00516,Nha cung cap 00516,Da Nang,0935097345,ncc00516@example.com
+NCC00517,Nha cung cap 00517,TPHCM,0957928902,ncc00517@example.com
+NCC00518,Nha cung cap 00518,Quang Ninh,0975127852,ncc00518@example.com
+NCC00519,Nha cung cap 00519,Ha Noi,0930702449,ncc00519@example.com
+NCC00520,Nha cung cap 00520,Ha Noi,0974398081,ncc00520@example.com
+NCC00521,Nha cung cap 00521,Da Nang,0937707747,ncc00521@example.com
+NCC00522,Nha cung cap 00522,Can Tho,0954099141,ncc00522@example.com
+NCC00523,Nha cung cap 00523,Nam Dinh,0936325142,ncc00523@example.com
+NCC00524,Nha cung cap 00524,Quang Ninh,0982674843,ncc00524@example.com
+NCC00525,Nha cung cap 00525,TPHCM,0939095353,ncc00525@example.com
+NCC00526,Nha cung cap 00526,Ha Noi,0970786138,ncc00526@example.com
+NCC00527,Nha cung cap 00527,Hai Phong,0950991803,ncc00527@example.com
+NCC00528,Nha cung cap 00528,Can Tho,0957220816,ncc00528@example.com
+NCC00529,Nha cung cap 00529,Ha Noi,0930503031,ncc00529@example.com
+NCC00530,Nha cung cap 00530,Nam Dinh,0913257504,ncc00530@example.com
+NCC00531,Nha cung cap 00531,TPHCM,0918493614,ncc00531@example.com
+NCC00532,Nha cung cap 00532,Can Tho,0929405616,ncc00532@example.com
+NCC00533,Nha cung cap 00533,Nam Dinh,0948209019,ncc00533@example.com
+NCC00534,Nha cung cap 00534,Ha Noi,0947460059,ncc00534@example.com
+NCC00535,Nha cung cap 00535,Ha Noi,0914992693,ncc00535@example.com
+NCC00536,Nha cung cap 00536,Ha Noi,0958956225,ncc00536@example.com
+NCC00537,Nha cung cap 00537,Hai Phong,0910984542,ncc00537@example.com
+NCC00538,Nha cung cap 00538,Can Tho,0967305277,ncc00538@example.com
+NCC00539,Nha cung cap 00539,Hai Phong,0933892353,ncc00539@example.com
+NCC00540,Nha cung cap 00540,Can Tho,0947630184,ncc00540@example.com
+NCC00541,Nha cung cap 00541,Hai Phong,0969542784,ncc00541@example.com
+NCC00542,Nha cung cap 00542,Hai Phong,0967011071,ncc00542@example.com
+NCC00543,Nha cung cap 00543,Nam Dinh,0940023916,ncc00543@example.com
+NCC00544,Nha cung cap 00544,Da Nang,0920240741,ncc00544@example.com
+NCC00545,Nha cung cap 00545,Quang Ninh,0973084711,ncc00545@example.com
+NCC00546,Nha cung cap 00546,TPHCM,0927052436,ncc00546@example.com
+NCC00547,Nha cung cap 00547,TPHCM,0997314617,ncc00547@example.com
+NCC00548,Nha cung cap 00548,TPHCM,0996807935,ncc00548@example.com
+NCC00549,Nha cung cap 00549,Nam Dinh,0996282372,ncc00549@example.com
+NCC00550,Nha cung cap 00550,TPHCM,0983536522,ncc00550@example.com
+NCC00551,Nha cung cap 00551,Hai Phong,0910675216,ncc00551@example.com
+NCC00552,Nha cung cap 00552,Ha Noi,0953973858,ncc00552@example.com
+NCC00553,Nha cung cap 00553,Nam Dinh,0971099969,ncc00553@example.com
+NCC00554,Nha cung cap 00554,Nam Dinh,0924893215,ncc00554@example.com
+NCC00555,Nha cung cap 00555,Hue,0960571990,ncc00555@example.com
+NCC00556,Nha cung cap 00556,Can Tho,0918043316,ncc00556@example.com
+NCC00557,Nha cung cap 00557,Nam Dinh,0941448725,ncc00557@example.com
+NCC00558,Nha cung cap 00558,Quang Ninh,0968158251,ncc00558@example.com
+NCC00559,Nha cung cap 00559,Hue,0953298894,ncc00559@example.com
+NCC00560,Nha cung cap 00560,Can Tho,0932663923,ncc00560@example.com
+NCC00561,Nha cung cap 00561,Hue,0973725698,ncc00561@example.com
+NCC00562,Nha cung cap 00562,Hai Phong,0924615061,ncc00562@example.com
+NCC00563,Nha cung cap 00563,Hai Phong,0984824275,ncc00563@example.com
+NCC00564,Nha cung cap 00564,Nam Dinh,0946694101,ncc00564@example.com
+NCC00565,Nha cung cap 00565,Quang Ninh,0934802917,ncc00565@example.com
+NCC00566,Nha cung cap 00566,Quang Ninh,0971404159,ncc00566@example.com
+NCC00567,Nha cung cap 00567,Ha Noi,0918896167,ncc00567@example.com
+NCC00568,Nha cung cap 00568,Can Tho,0930677078,ncc00568@example.com
+NCC00569,Nha cung cap 00569,Ha Noi,0999696100,ncc00569@example.com
+NCC00570,Nha cung cap 00570,Da Nang,0990800924,ncc00570@example.com
+NCC00571,Nha cung cap 00571,Hai Phong,0966296739,ncc00571@example.com
+NCC00572,Nha cung cap 00572,Ha Noi,0963370075,ncc00572@example.com
+NCC00573,Nha cung cap 00573,Da Nang,0927742255,ncc00573@example.com
+NCC00574,Nha cung cap 00574,Can Tho,0913829316,ncc00574@example.com
+NCC00575,Nha cung cap 00575,Ha Noi,0970048199,ncc00575@example.com
+NCC00576,Nha cung cap 00576,TPHCM,0922915262,ncc00576@example.com
+NCC00577,Nha cung cap 00577,TPHCM,0991212740,ncc00577@example.com
+NCC00578,Nha cung cap 00578,Nam Dinh,0987103857,ncc00578@example.com
+NCC00579,Nha cung cap 00579,Can Tho,0980886901,ncc00579@example.com
+NCC00580,Nha cung cap 00580,Nam Dinh,0993241931,ncc00580@example.com
+NCC00581,Nha cung cap 00581,Hai Phong,0982253201,ncc00581@example.com
+NCC00582,Nha cung cap 00582,Nam Dinh,0963176738,ncc00582@example.com
+NCC00583,Nha cung cap 00583,Da Nang,0995651884,ncc00583@example.com
+NCC00584,Nha cung cap 00584,Quang Ninh,0969794661,ncc00584@example.com
+NCC00585,Nha cung cap 00585,Can Tho,0982524723,ncc00585@example.com
+NCC00586,Nha cung cap 00586,Quang Ninh,0993708370,ncc00586@example.com
+NCC00587,Nha cung cap 00587,TPHCM,0972221163,ncc00587@example.com
+NCC00588,Nha cung cap 00588,Hai Phong,0952390403,ncc00588@example.com
+NCC00589,Nha cung cap 00589,Ha Noi,0941194804,ncc00589@example.com
+NCC00590,Nha cung cap 00590,Da Nang,0977707360,ncc00590@example.com
+NCC00591,Nha cung cap 00591,Quang Ninh,0928366313,ncc00591@example.com
+NCC00592,Nha cung cap 00592,Da Nang,0998778031,ncc00592@example.com
+NCC00593,Nha cung cap 00593,Can Tho,0991548513,ncc00593@example.com
+NCC00594,Nha cung cap 00594,Quang Ninh,0922783409,ncc00594@example.com
+NCC00595,Nha cung cap 00595,Nam Dinh,0926691966,ncc00595@example.com
+NCC00596,Nha cung cap 00596,TPHCM,0994866364,ncc00596@example.com
+NCC00597,Nha cung cap 00597,Hue,0970291581,ncc00597@example.com
+NCC00598,Nha cung cap 00598,Nam Dinh,0997914741,ncc00598@example.com
+NCC00599,Nha cung cap 00599,Can Tho,0915936336,ncc00599@example.com
+NCC00600,Nha cung cap 00600,Da Nang,0995140656,ncc00600@example.com
+NCC00601,Nha cung cap 00601,Nam Dinh,0922248758,ncc00601@example.com
+NCC00602,Nha cung cap 00602,Da Nang,0976219744,ncc00602@example.com
+NCC00603,Nha cung cap 00603,Da Nang,0936112651,ncc00603@example.com
+NCC00604,Nha cung cap 00604,Hai Phong,0996171060,ncc00604@example.com
+NCC00605,Nha cung cap 00605,Ha Noi,0953037547,ncc00605@example.com
+NCC00606,Nha cung cap 00606,Hue,0957549987,ncc00606@example.com
+NCC00607,Nha cung cap 00607,Can Tho,0936766011,ncc00607@example.com
+NCC00608,Nha cung cap 00608,Ha Noi,0984166761,ncc00608@example.com
+NCC00609,Nha cung cap 00609,Hue,0992336815,ncc00609@example.com
+NCC00610,Nha cung cap 00610,Hai Phong,0944011913,ncc00610@example.com
+NCC00611,Nha cung cap 00611,Da Nang,0938138673,ncc00611@example.com
+NCC00612,Nha cung cap 00612,Quang Ninh,0971227645,ncc00612@example.com
+NCC00613,Nha cung cap 00613,Ha Noi,0954204190,ncc00613@example.com
+NCC00614,Nha cung cap 00614,Hai Phong,0924206550,ncc00614@example.com
+NCC00615,Nha cung cap 00615,Hai Phong,0929441034,ncc00615@example.com
+NCC00616,Nha cung cap 00616,Hai Phong,0968135483,ncc00616@example.com
+NCC00617,Nha cung cap 00617,Hue,0919696661,ncc00617@example.com
+NCC00618,Nha cung cap 00618,Ha Noi,0914234114,ncc00618@example.com
+NCC00619,Nha cung cap 00619,Hue,0983718913,ncc00619@example.com
+NCC00620,Nha cung cap 00620,Can Tho,0930413871,ncc00620@example.com
+NCC00621,Nha cung cap 00621,Can Tho,0917579368,ncc00621@example.com
+NCC00622,Nha cung cap 00622,Hue,0926419751,ncc00622@example.com
+NCC00623,Nha cung cap 00623,Hue,0931789714,ncc00623@example.com
+NCC00624,Nha cung cap 00624,Hue,0968706213,ncc00624@example.com
+NCC00625,Nha cung cap 00625,Quang Ninh,0953093972,ncc00625@example.com
+NCC00626,Nha cung cap 00626,Can Tho,0914226112,ncc00626@example.com
+NCC00627,Nha cung cap 00627,Ha Noi,0991409379,ncc00627@example.com
+NCC00628,Nha cung cap 00628,Nam Dinh,0990364497,ncc00628@example.com
+NCC00629,Nha cung cap 00629,Nam Dinh,0961248017,ncc00629@example.com
+NCC00630,Nha cung cap 00630,Quang Ninh,0929101418,ncc00630@example.com
+NCC00631,Nha cung cap 00631,Quang Ninh,0933418587,ncc00631@example.com
+NCC00632,Nha cung cap 00632,Nam Dinh,0992424354,ncc00632@example.com
+NCC00633,Nha cung cap 00633,TPHCM,0937628824,ncc00633@example.com
+NCC00634,Nha cung cap 00634,Da Nang,0996795948,ncc00634@example.com
+NCC00635,Nha cung cap 00635,Hue,0990677644,ncc00635@example.com
+NCC00636,Nha cung cap 00636,Hue,0943210779,ncc00636@example.com
+NCC00637,Nha cung cap 00637,Quang Ninh,0970308682,ncc00637@example.com
+NCC00638,Nha cung cap 00638,Nam Dinh,0962912931,ncc00638@example.com
+NCC00639,Nha cung cap 00639,Nam Dinh,0913423901,ncc00639@example.com
+NCC00640,Nha cung cap 00640,TPHCM,0922426789,ncc00640@example.com
+NCC00641,Nha cung cap 00641,Ha Noi,0985477813,ncc00641@example.com
+NCC00642,Nha cung cap 00642,Quang Ninh,0924665678,ncc00642@example.com
+NCC00643,Nha cung cap 00643,Ha Noi,0993284737,ncc00643@example.com
+NCC00644,Nha cung cap 00644,Can Tho,0977773256,ncc00644@example.com
+NCC00645,Nha cung cap 00645,Quang Ninh,0978253178,ncc00645@example.com
+NCC00646,Nha cung cap 00646,Hai Phong,0974936695,ncc00646@example.com
+NCC00647,Nha cung cap 00647,Hue,0982082775,ncc00647@example.com
+NCC00648,Nha cung cap 00648,Quang Ninh,0926849451,ncc00648@example.com
+NCC00649,Nha cung cap 00649,Quang Ninh,0950137134,ncc00649@example.com
+NCC00650,Nha cung cap 00650,Da Nang,0913290358,ncc00650@example.com
+NCC00651,Nha cung cap 00651,Ha Noi,0916595297,ncc00651@example.com
+NCC00652,Nha cung cap 00652,Da Nang,0932918231,ncc00652@example.com
+NCC00653,Nha cung cap 00653,Ha Noi,0983044451,ncc00653@example.com
+NCC00654,Nha cung cap 00654,Da Nang,0915575938,ncc00654@example.com
+NCC00655,Nha cung cap 00655,Can Tho,0952936992,ncc00655@example.com
+NCC00656,Nha cung cap 00656,Nam Dinh,0975935053,ncc00656@example.com
+NCC00657,Nha cung cap 00657,Nam Dinh,0942674913,ncc00657@example.com
+NCC00658,Nha cung cap 00658,Da Nang,0933325615,ncc00658@example.com
+NCC00659,Nha cung cap 00659,Hai Phong,0920671980,ncc00659@example.com
+NCC00660,Nha cung cap 00660,Quang Ninh,0970380326,ncc00660@example.com
+NCC00661,Nha cung cap 00661,Can Tho,0923217318,ncc00661@example.com
+NCC00662,Nha cung cap 00662,Hue,0976116294,ncc00662@example.com
+NCC00663,Nha cung cap 00663,Da Nang,0974881734,ncc00663@example.com
+NCC00664,Nha cung cap 00664,TPHCM,0944915075,ncc00664@example.com
+NCC00665,Nha cung cap 00665,Can Tho,0942885048,ncc00665@example.com
+NCC00666,Nha cung cap 00666,Da Nang,0951540334,ncc00666@example.com
+NCC00667,Nha cung cap 00667,TPHCM,0947707968,ncc00667@example.com
+NCC00668,Nha cung cap 00668,Hue,0910299030,ncc00668@example.com
+NCC00669,Nha cung cap 00669,Ha Noi,0914048005,ncc00669@example.com
+NCC00670,Nha cung cap 00670,Hue,0963886945,ncc00670@example.com
+NCC00671,Nha cung cap 00671,Hai Phong,0937017128,ncc00671@example.com
+NCC00672,Nha cung cap 00672,Ha Noi,0977315410,ncc00672@example.com
+NCC00673,Nha cung cap 00673,Ha Noi,0969774072,ncc00673@example.com
+NCC00674,Nha cung cap 00674,Da Nang,0987600222,ncc00674@example.com
+NCC00675,Nha cung cap 00675,Hue,0967256172,ncc00675@example.com
+NCC00676,Nha cung cap 00676,Nam Dinh,0926884793,ncc00676@example.com
+NCC00677,Nha cung cap 00677,Ha Noi,0937788210,ncc00677@example.com
+NCC00678,Nha cung cap 00678,Quang Ninh,0971866389,ncc00678@example.com
+NCC00679,Nha cung cap 00679,Nam Dinh,0911024099,ncc00679@example.com
+NCC00680,Nha cung cap 00680,Hai Phong,0935203081,ncc00680@example.com
+NCC00681,Nha cung cap 00681,Hue,0953870096,ncc00681@example.com
+NCC00682,Nha cung cap 00682,Ha Noi,0972056153,ncc00682@example.com
+NCC00683,Nha cung cap 00683,Da Nang,0982353434,ncc00683@example.com
+NCC00684,Nha cung cap 00684,Can Tho,0916440042,ncc00684@example.com
+NCC00685,Nha cung cap 00685,Can Tho,0955877741,ncc00685@example.com
+NCC00686,Nha cung cap 00686,Da Nang,0934114433,ncc00686@example.com
+NCC00687,Nha cung cap 00687,Quang Ninh,0991604300,ncc00687@example.com
+NCC00688,Nha cung cap 00688,TPHCM,0938837439,ncc00688@example.com
+NCC00689,Nha cung cap 00689,Can Tho,0918705409,ncc00689@example.com
+NCC00690,Nha cung cap 00690,Hai Phong,0991650036,ncc00690@example.com
+NCC00691,Nha cung cap 00691,Ha Noi,0992260342,ncc00691@example.com
+NCC00692,Nha cung cap 00692,Ha Noi,0933729839,ncc00692@example.com
+NCC00693,Nha cung cap 00693,Da Nang,0957924459,ncc00693@example.com
+NCC00694,Nha cung cap 00694,Can Tho,0947450738,ncc00694@example.com
+NCC00695,Nha cung cap 00695,Quang Ninh,0964670273,ncc00695@example.com
+NCC00696,Nha cung cap 00696,Quang Ninh,0965929908,ncc00696@example.com
+NCC00697,Nha cung cap 00697,TPHCM,0930399922,ncc00697@example.com
+NCC00698,Nha cung cap 00698,Can Tho,0977146640,ncc00698@example.com
+NCC00699,Nha cung cap 00699,Hue,0958206858,ncc00699@example.com
+NCC00700,Nha cung cap 00700,Quang Ninh,0944280367,ncc00700@example.com
+NCC00701,Nha cung cap 00701,Hue,0994702594,ncc00701@example.com
+NCC00702,Nha cung cap 00702,Quang Ninh,0981240281,ncc00702@example.com
+NCC00703,Nha cung cap 00703,Can Tho,0930290938,ncc00703@example.com
+NCC00704,Nha cung cap 00704,Hue,0986370737,ncc00704@example.com
+NCC00705,Nha cung cap 00705,TPHCM,0911898868,ncc00705@example.com
+NCC00706,Nha cung cap 00706,Quang Ninh,0987474633,ncc00706@example.com
+NCC00707,Nha cung cap 00707,Ha Noi,0981390184,ncc00707@example.com
+NCC00708,Nha cung cap 00708,Da Nang,0943320076,ncc00708@example.com
+NCC00709,Nha cung cap 00709,Can Tho,0954990316,ncc00709@example.com
+NCC00710,Nha cung cap 00710,TPHCM,0934335819,ncc00710@example.com
+NCC00711,Nha cung cap 00711,Hai Phong,0987673905,ncc00711@example.com
+NCC00712,Nha cung cap 00712,Hai Phong,0977007769,ncc00712@example.com
+NCC00713,Nha cung cap 00713,Can Tho,0982745210,ncc00713@example.com
+NCC00714,Nha cung cap 00714,Da Nang,0938948877,ncc00714@example.com
+NCC00715,Nha cung cap 00715,Can Tho,0975652029,ncc00715@example.com
+NCC00716,Nha cung cap 00716,Can Tho,0934221598,ncc00716@example.com
+NCC00717,Nha cung cap 00717,Quang Ninh,0976332678,ncc00717@example.com
+NCC00718,Nha cung cap 00718,Nam Dinh,0922759826,ncc00718@example.com
+NCC00719,Nha cung cap 00719,Nam Dinh,0967120043,ncc00719@example.com
+NCC00720,Nha cung cap 00720,Quang Ninh,0975425694,ncc00720@example.com
+NCC00721,Nha cung cap 00721,TPHCM,0927838346,ncc00721@example.com
+NCC00722,Nha cung cap 00722,Ha Noi,0972158864,ncc00722@example.com
+NCC00723,Nha cung cap 00723,Nam Dinh,0951896134,ncc00723@example.com
+NCC00724,Nha cung cap 00724,Da Nang,0940043345,ncc00724@example.com
+NCC00725,Nha cung cap 00725,Quang Ninh,0997318429,ncc00725@example.com
+NCC00726,Nha cung cap 00726,Can Tho,0929982594,ncc00726@example.com
+NCC00727,Nha cung cap 00727,TPHCM,0994295455,ncc00727@example.com
+NCC00728,Nha cung cap 00728,Nam Dinh,0993931965,ncc00728@example.com
+NCC00729,Nha cung cap 00729,Can Tho,0924077049,ncc00729@example.com
+NCC00730,Nha cung cap 00730,Quang Ninh,0939031788,ncc00730@example.com
+NCC00731,Nha cung cap 00731,Ha Noi,0914785911,ncc00731@example.com
+NCC00732,Nha cung cap 00732,Hue,0968303933,ncc00732@example.com
+NCC00733,Nha cung cap 00733,Quang Ninh,0989709913,ncc00733@example.com
+NCC00734,Nha cung cap 00734,TPHCM,0976238021,ncc00734@example.com
+NCC00735,Nha cung cap 00735,Quang Ninh,0952868053,ncc00735@example.com
+NCC00736,Nha cung cap 00736,TPHCM,0985442641,ncc00736@example.com
+NCC00737,Nha cung cap 00737,Da Nang,0931734679,ncc00737@example.com
+NCC00738,Nha cung cap 00738,Can Tho,0934112926,ncc00738@example.com
+NCC00739,Nha cung cap 00739,Hai Phong,0943559001,ncc00739@example.com
+NCC00740,Nha cung cap 00740,Hue,0984668457,ncc00740@example.com
+NCC00741,Nha cung cap 00741,Hue,0997091752,ncc00741@example.com
+NCC00742,Nha cung cap 00742,Da Nang,0919907143,ncc00742@example.com
+NCC00743,Nha cung cap 00743,Quang Ninh,0951268909,ncc00743@example.com
+NCC00744,Nha cung cap 00744,Quang Ninh,0949000477,ncc00744@example.com
+NCC00745,Nha cung cap 00745,Can Tho,0915333640,ncc00745@example.com
+NCC00746,Nha cung cap 00746,Quang Ninh,0910061307,ncc00746@example.com
+NCC00747,Nha cung cap 00747,Da Nang,0977139073,ncc00747@example.com
+NCC00748,Nha cung cap 00748,Da Nang,0927955202,ncc00748@example.com
+NCC00749,Nha cung cap 00749,TPHCM,0914524913,ncc00749@example.com
+NCC00750,Nha cung cap 00750,TPHCM,0934903155,ncc00750@example.com
+NCC00751,Nha cung cap 00751,Can Tho,0998798785,ncc00751@example.com
+NCC00752,Nha cung cap 00752,Can Tho,0936249642,ncc00752@example.com
+NCC00753,Nha cung cap 00753,Da Nang,0914288605,ncc00753@example.com
+NCC00754,Nha cung cap 00754,Can Tho,0960818137,ncc00754@example.com
+NCC00755,Nha cung cap 00755,Can Tho,0934528010,ncc00755@example.com
+NCC00756,Nha cung cap 00756,Can Tho,0923908555,ncc00756@example.com
+NCC00757,Nha cung cap 00757,Hue,0963823808,ncc00757@example.com
+NCC00758,Nha cung cap 00758,Hue,0992460962,ncc00758@example.com
+NCC00759,Nha cung cap 00759,Can Tho,0958664346,ncc00759@example.com
+NCC00760,Nha cung cap 00760,Da Nang,0915852164,ncc00760@example.com
+NCC00761,Nha cung cap 00761,Nam Dinh,0994153857,ncc00761@example.com
+NCC00762,Nha cung cap 00762,Hai Phong,0936345834,ncc00762@example.com
+NCC00763,Nha cung cap 00763,Ha Noi,0925762306,ncc00763@example.com
+NCC00764,Nha cung cap 00764,Da Nang,0943137921,ncc00764@example.com
+NCC00765,Nha cung cap 00765,Ha Noi,0971768205,ncc00765@example.com
+NCC00766,Nha cung cap 00766,Quang Ninh,0945851756,ncc00766@example.com
+NCC00767,Nha cung cap 00767,Can Tho,0971340671,ncc00767@example.com
+NCC00768,Nha cung cap 00768,Ha Noi,0916175027,ncc00768@example.com
+NCC00769,Nha cung cap 00769,Nam Dinh,0932903056,ncc00769@example.com
+NCC00770,Nha cung cap 00770,TPHCM,0999757400,ncc00770@example.com
+NCC00771,Nha cung cap 00771,Hai Phong,0922741341,ncc00771@example.com
+NCC00772,Nha cung cap 00772,Can Tho,0994451805,ncc00772@example.com
+NCC00773,Nha cung cap 00773,Can Tho,0992787780,ncc00773@example.com
+NCC00774,Nha cung cap 00774,Da Nang,0962027550,ncc00774@example.com
+NCC00775,Nha cung cap 00775,Nam Dinh,0941066392,ncc00775@example.com
+NCC00776,Nha cung cap 00776,Nam Dinh,0997067499,ncc00776@example.com
+NCC00777,Nha cung cap 00777,TPHCM,0917380287,ncc00777@example.com
+NCC00778,Nha cung cap 00778,Ha Noi,0934624020,ncc00778@example.com
+NCC00779,Nha cung cap 00779,Quang Ninh,0987553044,ncc00779@example.com
+NCC00780,Nha cung cap 00780,Hai Phong,0992782650,ncc00780@example.com
+NCC00781,Nha cung cap 00781,Hai Phong,0968481728,ncc00781@example.com
+NCC00782,Nha cung cap 00782,Hai Phong,0926883382,ncc00782@example.com
+NCC00783,Nha cung cap 00783,Hue,0941670634,ncc00783@example.com
+NCC00784,Nha cung cap 00784,Da Nang,0982956249,ncc00784@example.com
+NCC00785,Nha cung cap 00785,Quang Ninh,0952515893,ncc00785@example.com
+NCC00786,Nha cung cap 00786,Hai Phong,0931317169,ncc00786@example.com
+NCC00787,Nha cung cap 00787,TPHCM,0980425378,ncc00787@example.com
+NCC00788,Nha cung cap 00788,Quang Ninh,0985606412,ncc00788@example.com
+NCC00789,Nha cung cap 00789,Ha Noi,0921686860,ncc00789@example.com
+NCC00790,Nha cung cap 00790,TPHCM,0993448679,ncc00790@example.com
+NCC00791,Nha cung cap 00791,Ha Noi,0921375801,ncc00791@example.com
+NCC00792,Nha cung cap 00792,Nam Dinh,0938910473,ncc00792@example.com
+NCC00793,Nha cung cap 00793,Nam Dinh,0956404604,ncc00793@example.com
+NCC00794,Nha cung cap 00794,Da Nang,0947248735,ncc00794@example.com
+NCC00795,Nha cung cap 00795,TPHCM,0949676849,ncc00795@example.com
+NCC00796,Nha cung cap 00796,Ha Noi,0995112208,ncc00796@example.com
+NCC00797,Nha cung cap 00797,Nam Dinh,0980140172,ncc00797@example.com
+NCC00798,Nha cung cap 00798,Can Tho,0957477029,ncc00798@example.com
+NCC00799,Nha cung cap 00799,Quang Ninh,0926730137,ncc00799@example.com
+NCC00800,Nha cung cap 00800,TPHCM,0954292341,ncc00800@example.com
+NCC00801,Nha cung cap 00801,Hue,0979730395,ncc00801@example.com
+NCC00802,Nha cung cap 00802,Ha Noi,0926293239,ncc00802@example.com
+NCC00803,Nha cung cap 00803,Da Nang,0984977851,ncc00803@example.com
+NCC00804,Nha cung cap 00804,Ha Noi,0949652337,ncc00804@example.com
+NCC00805,Nha cung cap 00805,TPHCM,0926796796,ncc00805@example.com
+NCC00806,Nha cung cap 00806,Nam Dinh,0913037495,ncc00806@example.com
+NCC00807,Nha cung cap 00807,Quang Ninh,0947447425,ncc00807@example.com
+NCC00808,Nha cung cap 00808,Quang Ninh,0998602610,ncc00808@example.com
+NCC00809,Nha cung cap 00809,Can Tho,0942956141,ncc00809@example.com
+NCC00810,Nha cung cap 00810,Ha Noi,0942390513,ncc00810@example.com
+NCC00811,Nha cung cap 00811,Hai Phong,0987772147,ncc00811@example.com
+NCC00812,Nha cung cap 00812,Quang Ninh,0912596149,ncc00812@example.com
+NCC00813,Nha cung cap 00813,TPHCM,0917891228,ncc00813@example.com
+NCC00814,Nha cung cap 00814,Da Nang,0947884350,ncc00814@example.com
+NCC00815,Nha cung cap 00815,Nam Dinh,0998746076,ncc00815@example.com
+NCC00816,Nha cung cap 00816,Da Nang,0926492579,ncc00816@example.com
+NCC00817,Nha cung cap 00817,Can Tho,0959219397,ncc00817@example.com
+NCC00818,Nha cung cap 00818,Ha Noi,0997356116,ncc00818@example.com
+NCC00819,Nha cung cap 00819,Hai Phong,0946102136,ncc00819@example.com
+NCC00820,Nha cung cap 00820,Ha Noi,0961736647,ncc00820@example.com
+NCC00821,Nha cung cap 00821,Hue,0914974998,ncc00821@example.com
+NCC00822,Nha cung cap 00822,Ha Noi,0918657644,ncc00822@example.com
+NCC00823,Nha cung cap 00823,Nam Dinh,0973576924,ncc00823@example.com
+NCC00824,Nha cung cap 00824,Can Tho,0976869734,ncc00824@example.com
+NCC00825,Nha cung cap 00825,TPHCM,0970046548,ncc00825@example.com
+NCC00826,Nha cung cap 00826,TPHCM,0928504848,ncc00826@example.com
+NCC00827,Nha cung cap 00827,Nam Dinh,0979954000,ncc00827@example.com
+NCC00828,Nha cung cap 00828,Da Nang,0942043691,ncc00828@example.com
+NCC00829,Nha cung cap 00829,Da Nang,0967985817,ncc00829@example.com
+NCC00830,Nha cung cap 00830,Nam Dinh,0992980255,ncc00830@example.com
+NCC00831,Nha cung cap 00831,Quang Ninh,0937774890,ncc00831@example.com
+NCC00832,Nha cung cap 00832,TPHCM,0913302396,ncc00832@example.com
+NCC00833,Nha cung cap 00833,TPHCM,0960432979,ncc00833@example.com
+NCC00834,Nha cung cap 00834,TPHCM,0955127734,ncc00834@example.com
+NCC00835,Nha cung cap 00835,Hai Phong,0910928084,ncc00835@example.com
+NCC00836,Nha cung cap 00836,Hue,0918031505,ncc00836@example.com
+NCC00837,Nha cung cap 00837,Hue,0945212526,ncc00837@example.com
+NCC00838,Nha cung cap 00838,Hai Phong,0913171652,ncc00838@example.com
+NCC00839,Nha cung cap 00839,Hue,0950886048,ncc00839@example.com
+NCC00840,Nha cung cap 00840,Da Nang,0950283225,ncc00840@example.com
+NCC00841,Nha cung cap 00841,Quang Ninh,0991382420,ncc00841@example.com
+NCC00842,Nha cung cap 00842,Nam Dinh,0944397651,ncc00842@example.com
+NCC00843,Nha cung cap 00843,Hai Phong,0980837016,ncc00843@example.com
+NCC00844,Nha cung cap 00844,Hai Phong,0969298093,ncc00844@example.com
+NCC00845,Nha cung cap 00845,Hai Phong,0916872418,ncc00845@example.com
+NCC00846,Nha cung cap 00846,Quang Ninh,0992666966,ncc00846@example.com
+NCC00847,Nha cung cap 00847,Ha Noi,0968838608,ncc00847@example.com
+NCC00848,Nha cung cap 00848,Quang Ninh,0920997746,ncc00848@example.com
+NCC00849,Nha cung cap 00849,Ha Noi,0935399415,ncc00849@example.com
+NCC00850,Nha cung cap 00850,Da Nang,0988496345,ncc00850@example.com
+NCC00851,Nha cung cap 00851,TPHCM,0958852085,ncc00851@example.com
+NCC00852,Nha cung cap 00852,TPHCM,0950554616,ncc00852@example.com
+NCC00853,Nha cung cap 00853,Nam Dinh,0928548597,ncc00853@example.com
+NCC00854,Nha cung cap 00854,Hue,0947049714,ncc00854@example.com
+NCC00855,Nha cung cap 00855,Da Nang,0976857265,ncc00855@example.com
+NCC00856,Nha cung cap 00856,Hai Phong,0943779590,ncc00856@example.com
+NCC00857,Nha cung cap 00857,Hue,0968410066,ncc00857@example.com
+NCC00858,Nha cung cap 00858,Can Tho,0968156092,ncc00858@example.com
+NCC00859,Nha cung cap 00859,Hai Phong,0946682753,ncc00859@example.com
+NCC00860,Nha cung cap 00860,Nam Dinh,0926947984,ncc00860@example.com
+NCC00861,Nha cung cap 00861,Can Tho,0984050776,ncc00861@example.com
+NCC00862,Nha cung cap 00862,Nam Dinh,0971369655,ncc00862@example.com
+NCC00863,Nha cung cap 00863,Nam Dinh,0969587093,ncc00863@example.com
+NCC00864,Nha cung cap 00864,Can Tho,0937315739,ncc00864@example.com
+NCC00865,Nha cung cap 00865,Nam Dinh,0934323444,ncc00865@example.com
+NCC00866,Nha cung cap 00866,TPHCM,0987210589,ncc00866@example.com
+NCC00867,Nha cung cap 00867,TPHCM,0976378493,ncc00867@example.com
+NCC00868,Nha cung cap 00868,Da Nang,0977445849,ncc00868@example.com
+NCC00869,Nha cung cap 00869,Nam Dinh,0974258179,ncc00869@example.com
+NCC00870,Nha cung cap 00870,Hue,0968943476,ncc00870@example.com
+NCC00871,Nha cung cap 00871,Can Tho,0917425803,ncc00871@example.com
+NCC00872,Nha cung cap 00872,Quang Ninh,0974856251,ncc00872@example.com
+NCC00873,Nha cung cap 00873,Hai Phong,0995043537,ncc00873@example.com
+NCC00874,Nha cung cap 00874,TPHCM,0971208608,ncc00874@example.com
+NCC00875,Nha cung cap 00875,Ha Noi,0987998881,ncc00875@example.com
+NCC00876,Nha cung cap 00876,Hai Phong,0912803322,ncc00876@example.com
+NCC00877,Nha cung cap 00877,Ha Noi,0948742839,ncc00877@example.com
+NCC00878,Nha cung cap 00878,Hue,0955119460,ncc00878@example.com
+NCC00879,Nha cung cap 00879,Hue,0943552781,ncc00879@example.com
+NCC00880,Nha cung cap 00880,Hai Phong,0936283484,ncc00880@example.com
+NCC00881,Nha cung cap 00881,Hai Phong,0929356623,ncc00881@example.com
+NCC00882,Nha cung cap 00882,Quang Ninh,0933557275,ncc00882@example.com
+NCC00883,Nha cung cap 00883,Quang Ninh,0980523298,ncc00883@example.com
+NCC00884,Nha cung cap 00884,Ha Noi,0960535067,ncc00884@example.com
+NCC00885,Nha cung cap 00885,Da Nang,0951817225,ncc00885@example.com
+NCC00886,Nha cung cap 00886,Ha Noi,0912759831,ncc00886@example.com
+NCC00887,Nha cung cap 00887,TPHCM,0992712459,ncc00887@example.com
+NCC00888,Nha cung cap 00888,Nam Dinh,0917547806,ncc00888@example.com
+NCC00889,Nha cung cap 00889,Hai Phong,0931154052,ncc00889@example.com
+NCC00890,Nha cung cap 00890,Nam Dinh,0989609503,ncc00890@example.com
+NCC00891,Nha cung cap 00891,Da Nang,0994648750,ncc00891@example.com
+NCC00892,Nha cung cap 00892,Nam Dinh,0956582345,ncc00892@example.com
+NCC00893,Nha cung cap 00893,Can Tho,0932515608,ncc00893@example.com
+NCC00894,Nha cung cap 00894,Can Tho,0974424288,ncc00894@example.com
+NCC00895,Nha cung cap 00895,Da Nang,0973981981,ncc00895@example.com
+NCC00896,Nha cung cap 00896,Quang Ninh,0942816663,ncc00896@example.com
+NCC00897,Nha cung cap 00897,Hai Phong,0976357037,ncc00897@example.com
+NCC00898,Nha cung cap 00898,TPHCM,0968816239,ncc00898@example.com
+NCC00899,Nha cung cap 00899,Ha Noi,0946707322,ncc00899@example.com
+NCC00900,Nha cung cap 00900,Hue,0969371346,ncc00900@example.com
+NCC00901,Nha cung cap 00901,TPHCM,0954549610,ncc00901@example.com
+NCC00902,Nha cung cap 00902,Can Tho,0915853558,ncc00902@example.com
+NCC00903,Nha cung cap 00903,Hue,0977489137,ncc00903@example.com
+NCC00904,Nha cung cap 00904,Nam Dinh,0993332316,ncc00904@example.com
+NCC00905,Nha cung cap 00905,Ha Noi,0940123169,ncc00905@example.com
+NCC00906,Nha cung cap 00906,Hue,0910275532,ncc00906@example.com
+NCC00907,Nha cung cap 00907,Can Tho,0956093608,ncc00907@example.com
+NCC00908,Nha cung cap 00908,Ha Noi,0962101874,ncc00908@example.com
+NCC00909,Nha cung cap 00909,Hue,0958122638,ncc00909@example.com
+NCC00910,Nha cung cap 00910,Hai Phong,0912422764,ncc00910@example.com
+NCC00911,Nha cung cap 00911,Nam Dinh,0911692121,ncc00911@example.com
+NCC00912,Nha cung cap 00912,Hai Phong,0915469046,ncc00912@example.com
+NCC00913,Nha cung cap 00913,TPHCM,0980279842,ncc00913@example.com
+NCC00914,Nha cung cap 00914,Hue,0936458529,ncc00914@example.com
+NCC00915,Nha cung cap 00915,Da Nang,0921443130,ncc00915@example.com
+NCC00916,Nha cung cap 00916,Can Tho,0910337415,ncc00916@example.com
+NCC00917,Nha cung cap 00917,Nam Dinh,0973589155,ncc00917@example.com
+NCC00918,Nha cung cap 00918,Quang Ninh,0947131128,ncc00918@example.com
+NCC00919,Nha cung cap 00919,Nam Dinh,0970924662,ncc00919@example.com
+NCC00920,Nha cung cap 00920,Hue,0936202033,ncc00920@example.com
+NCC00921,Nha cung cap 00921,Quang Ninh,0914196923,ncc00921@example.com
+NCC00922,Nha cung cap 00922,Da Nang,0957702711,ncc00922@example.com
+NCC00923,Nha cung cap 00923,Quang Ninh,0972225138,ncc00923@example.com
+NCC00924,Nha cung cap 00924,Can Tho,0983431880,ncc00924@example.com
+NCC00925,Nha cung cap 00925,Quang Ninh,0958094862,ncc00925@example.com
+NCC00926,Nha cung cap 00926,Hue,0993009661,ncc00926@example.com
+NCC00927,Nha cung cap 00927,Hue,0944644710,ncc00927@example.com
+NCC00928,Nha cung cap 00928,Ha Noi,0950678211,ncc00928@example.com
+NCC00929,Nha cung cap 00929,Quang Ninh,0917082522,ncc00929@example.com
+NCC00930,Nha cung cap 00930,Nam Dinh,0994877084,ncc00930@example.com
+NCC00931,Nha cung cap 00931,Hai Phong,0949527738,ncc00931@example.com
+NCC00932,Nha cung cap 00932,Hai Phong,0917598786,ncc00932@example.com
+NCC00933,Nha cung cap 00933,Da Nang,0911198646,ncc00933@example.com
+NCC00934,Nha cung cap 00934,TPHCM,0983811760,ncc00934@example.com
+NCC00935,Nha cung cap 00935,Nam Dinh,0947650449,ncc00935@example.com
+NCC00936,Nha cung cap 00936,Hue,0992156491,ncc00936@example.com
+NCC00937,Nha cung cap 00937,TPHCM,0918122880,ncc00937@example.com
+NCC00938,Nha cung cap 00938,Hue,0912297700,ncc00938@example.com
+NCC00939,Nha cung cap 00939,TPHCM,0947499961,ncc00939@example.com
+NCC00940,Nha cung cap 00940,Quang Ninh,0918939353,ncc00940@example.com
+NCC00941,Nha cung cap 00941,Hai Phong,0999577245,ncc00941@example.com
+NCC00942,Nha cung cap 00942,Quang Ninh,0988228050,ncc00942@example.com
+NCC00943,Nha cung cap 00943,Hue,0935680811,ncc00943@example.com
+NCC00944,Nha cung cap 00944,Hue,0941870963,ncc00944@example.com
+NCC00945,Nha cung cap 00945,Can Tho,0974758264,ncc00945@example.com
+NCC00946,Nha cung cap 00946,Ha Noi,0983523529,ncc00946@example.com
+NCC00947,Nha cung cap 00947,Nam Dinh,0997263829,ncc00947@example.com
+NCC00948,Nha cung cap 00948,Da Nang,0912716148,ncc00948@example.com
+NCC00949,Nha cung cap 00949,Ha Noi,0968974857,ncc00949@example.com
+NCC00950,Nha cung cap 00950,Nam Dinh,0935942644,ncc00950@example.com
+NCC00951,Nha cung cap 00951,Ha Noi,0984586045,ncc00951@example.com
+NCC00952,Nha cung cap 00952,TPHCM,0948637271,ncc00952@example.com
+NCC00953,Nha cung cap 00953,Ha Noi,0964095056,ncc00953@example.com
+NCC00954,Nha cung cap 00954,Can Tho,0955798674,ncc00954@example.com
+NCC00955,Nha cung cap 00955,Ha Noi,0928868561,ncc00955@example.com
+NCC00956,Nha cung cap 00956,Nam Dinh,0921237161,ncc00956@example.com
+NCC00957,Nha cung cap 00957,Da Nang,0983724173,ncc00957@example.com
+NCC00958,Nha cung cap 00958,Hue,0934379230,ncc00958@example.com
+NCC00959,Nha cung cap 00959,Quang Ninh,0919801554,ncc00959@example.com
+NCC00960,Nha cung cap 00960,Can Tho,0944115118,ncc00960@example.com
+NCC00961,Nha cung cap 00961,Ha Noi,0954167950,ncc00961@example.com
+NCC00962,Nha cung cap 00962,Da Nang,0917895292,ncc00962@example.com
+NCC00963,Nha cung cap 00963,Hue,0971365190,ncc00963@example.com
+NCC00964,Nha cung cap 00964,Nam Dinh,0994098035,ncc00964@example.com
+NCC00965,Nha cung cap 00965,Quang Ninh,0990490104,ncc00965@example.com
+NCC00966,Nha cung cap 00966,Da Nang,0989152915,ncc00966@example.com
+NCC00967,Nha cung cap 00967,Can Tho,0934173683,ncc00967@example.com
+NCC00968,Nha cung cap 00968,Da Nang,0916450594,ncc00968@example.com
+NCC00969,Nha cung cap 00969,TPHCM,0948387629,ncc00969@example.com
+NCC00970,Nha cung cap 00970,Hai Phong,0929557586,ncc00970@example.com
+NCC00971,Nha cung cap 00971,Quang Ninh,0988092671,ncc00971@example.com
+NCC00972,Nha cung cap 00972,Hue,0917273483,ncc00972@example.com
+NCC00973,Nha cung cap 00973,Hue,0984187627,ncc00973@example.com
+NCC00974,Nha cung cap 00974,Da Nang,0953162840,ncc00974@example.com
+NCC00975,Nha cung cap 00975,TPHCM,0995048121,ncc00975@example.com
+NCC00976,Nha cung cap 00976,Quang Ninh,0940398671,ncc00976@example.com
+NCC00977,Nha cung cap 00977,Ha Noi,0962130545,ncc00977@example.com
+NCC00978,Nha cung cap 00978,Nam Dinh,0975810243,ncc00978@example.com
+NCC00979,Nha cung cap 00979,TPHCM,0934103854,ncc00979@example.com
+NCC00980,Nha cung cap 00980,Hai Phong,0998831931,ncc00980@example.com
+NCC00981,Nha cung cap 00981,Nam Dinh,0945999523,ncc00981@example.com
+NCC00982,Nha cung cap 00982,Quang Ninh,0915069457,ncc00982@example.com
+NCC00983,Nha cung cap 00983,Nam Dinh,0923182429,ncc00983@example.com
+NCC00984,Nha cung cap 00984,Quang Ninh,0980934882,ncc00984@example.com
+NCC00985,Nha cung cap 00985,TPHCM,0994807751,ncc00985@example.com
+NCC00986,Nha cung cap 00986,Ha Noi,0930882319,ncc00986@example.com
+NCC00987,Nha cung cap 00987,Nam Dinh,0969561689,ncc00987@example.com
+NCC00988,Nha cung cap 00988,TPHCM,0982270448,ncc00988@example.com
+NCC00989,Nha cung cap 00989,Can Tho,0946421080,ncc00989@example.com
+NCC00990,Nha cung cap 00990,Da Nang,0946616415,ncc00990@example.com
+NCC00991,Nha cung cap 00991,Quang Ninh,0941585217,ncc00991@example.com
+NCC00992,Nha cung cap 00992,Can Tho,0987731147,ncc00992@example.com
+NCC00993,Nha cung cap 00993,Hue,0936768179,ncc00993@example.com
+NCC00994,Nha cung cap 00994,Da Nang,0946817935,ncc00994@example.com
+NCC00995,Nha cung cap 00995,TPHCM,0915297873,ncc00995@example.com
+NCC00996,Nha cung cap 00996,Hue,0977751061,ncc00996@example.com
+NCC00997,Nha cung cap 00997,Nam Dinh,0949716379,ncc00997@example.com
+NCC00998,Nha cung cap 00998,Nam Dinh,0994203470,ncc00998@example.com
+NCC00999,Nha cung cap 00999,Can Tho,0982706821,ncc00999@example.com
+NCC01000,Nha cung cap 01000,TPHCM,0990861360,ncc01000@example.com
+NCC01001,Nha cung cap 01001,Quang Ninh,0947309590,ncc01001@example.com
+NCC01002,Nha cung cap 01002,Can Tho,0980398814,ncc01002@example.com
+NCC01003,Nha cung cap 01003,Da Nang,0951435626,ncc01003@example.com
+NCC01004,Nha cung cap 01004,Quang Ninh,0972857211,ncc01004@example.com
+NCC01005,Nha cung cap 01005,Ha Noi,0968826366,ncc01005@example.com
+NCC01006,Nha cung cap 01006,Quang Ninh,0914241129,ncc01006@example.com
+NCC01007,Nha cung cap 01007,Da Nang,0927397485,ncc01007@example.com
+NCC01008,Nha cung cap 01008,Da Nang,0973604805,ncc01008@example.com
+NCC01009,Nha cung cap 01009,Ha Noi,0920136521,ncc01009@example.com
+NCC01010,Nha cung cap 01010,Can Tho,0942185674,ncc01010@example.com
+NCC01011,Nha cung cap 01011,Da Nang,0983117932,ncc01011@example.com
+NCC01012,Nha cung cap 01012,Quang Ninh,0975339679,ncc01012@example.com
+NCC01013,Nha cung cap 01013,Can Tho,0983396150,ncc01013@example.com
+NCC01014,Nha cung cap 01014,Hai Phong,0998291625,ncc01014@example.com
+NCC01015,Nha cung cap 01015,Ha Noi,0994614274,ncc01015@example.com
+NCC01016,Nha cung cap 01016,TPHCM,0963709411,ncc01016@example.com
+NCC01017,Nha cung cap 01017,TPHCM,0951360546,ncc01017@example.com
+NCC01018,Nha cung cap 01018,Hue,0964265043,ncc01018@example.com
+NCC01019,Nha cung cap 01019,Ha Noi,0933781711,ncc01019@example.com
+NCC01020,Nha cung cap 01020,Nam Dinh,0943081613,ncc01020@example.com
+NCC01021,Nha cung cap 01021,Da Nang,0936043267,ncc01021@example.com
+NCC01022,Nha cung cap 01022,Hue,0925812770,ncc01022@example.com
+NCC01023,Nha cung cap 01023,Hue,0962314633,ncc01023@example.com
+NCC01024,Nha cung cap 01024,Hai Phong,0985411349,ncc01024@example.com
+NCC01025,Nha cung cap 01025,Da Nang,0956737879,ncc01025@example.com
+NCC01026,Nha cung cap 01026,Ha Noi,0964843816,ncc01026@example.com
+NCC01027,Nha cung cap 01027,Hue,0932206655,ncc01027@example.com
+NCC01028,Nha cung cap 01028,Hue,0988175271,ncc01028@example.com
+NCC01029,Nha cung cap 01029,Da Nang,0982986599,ncc01029@example.com
+NCC01030,Nha cung cap 01030,Nam Dinh,0985771799,ncc01030@example.com
+NCC01031,Nha cung cap 01031,Da Nang,0945763734,ncc01031@example.com
+NCC01032,Nha cung cap 01032,Hai Phong,0930323719,ncc01032@example.com
+NCC01033,Nha cung cap 01033,Da Nang,0971267861,ncc01033@example.com
+NCC01034,Nha cung cap 01034,Can Tho,0964269462,ncc01034@example.com
+NCC01035,Nha cung cap 01035,TPHCM,0919878489,ncc01035@example.com
+NCC01036,Nha cung cap 01036,TPHCM,0933945392,ncc01036@example.com
+NCC01037,Nha cung cap 01037,Can Tho,0910266088,ncc01037@example.com
+NCC01038,Nha cung cap 01038,TPHCM,0978952281,ncc01038@example.com
+NCC01039,Nha cung cap 01039,Hai Phong,0955104599,ncc01039@example.com
+NCC01040,Nha cung cap 01040,Hue,0989305762,ncc01040@example.com
+NCC01041,Nha cung cap 01041,Hue,0973365714,ncc01041@example.com
+NCC01042,Nha cung cap 01042,Da Nang,0967925238,ncc01042@example.com
+NCC01043,Nha cung cap 01043,Hue,0946686657,ncc01043@example.com
+NCC01044,Nha cung cap 01044,Ha Noi,0955442948,ncc01044@example.com
+NCC01045,Nha cung cap 01045,Quang Ninh,0994426812,ncc01045@example.com
+NCC01046,Nha cung cap 01046,Ha Noi,0928510783,ncc01046@example.com
+NCC01047,Nha cung cap 01047,Hai Phong,0955580642,ncc01047@example.com
+NCC01048,Nha cung cap 01048,Hue,0969179079,ncc01048@example.com
+NCC01049,Nha cung cap 01049,Nam Dinh,0949710623,ncc01049@example.com
+NCC01050,Nha cung cap 01050,TPHCM,0967362478,ncc01050@example.com
+NCC01051,Nha cung cap 01051,Hai Phong,0961635892,ncc01051@example.com
+NCC01052,Nha cung cap 01052,Ha Noi,0950925122,ncc01052@example.com
+NCC01053,Nha cung cap 01053,Hai Phong,0941957981,ncc01053@example.com
+NCC01054,Nha cung cap 01054,Da Nang,0956986194,ncc01054@example.com
+NCC01055,Nha cung cap 01055,Hue,0954693942,ncc01055@example.com
+NCC01056,Nha cung cap 01056,Ha Noi,0923623343,ncc01056@example.com
+NCC01057,Nha cung cap 01057,TPHCM,0982793515,ncc01057@example.com
+NCC01058,Nha cung cap 01058,Hai Phong,0995891771,ncc01058@example.com
+NCC01059,Nha cung cap 01059,Quang Ninh,0951478043,ncc01059@example.com
+NCC01060,Nha cung cap 01060,Da Nang,0921560496,ncc01060@example.com
+NCC01061,Nha cung cap 01061,Ha Noi,0915640891,ncc01061@example.com
+NCC01062,Nha cung cap 01062,Ha Noi,0917218444,ncc01062@example.com
+NCC01063,Nha cung cap 01063,Nam Dinh,0923753872,ncc01063@example.com
+NCC01064,Nha cung cap 01064,Quang Ninh,0962195695,ncc01064@example.com
+NCC01065,Nha cung cap 01065,Quang Ninh,0986077555,ncc01065@example.com
+NCC01066,Nha cung cap 01066,Hue,0945990665,ncc01066@example.com
+NCC01067,Nha cung cap 01067,Can Tho,0914795681,ncc01067@example.com
+NCC01068,Nha cung cap 01068,Da Nang,0959907946,ncc01068@example.com
+NCC01069,Nha cung cap 01069,Hai Phong,0977257764,ncc01069@example.com
+NCC01070,Nha cung cap 01070,TPHCM,0936651718,ncc01070@example.com
+NCC01071,Nha cung cap 01071,Da Nang,0938184794,ncc01071@example.com
+NCC01072,Nha cung cap 01072,Nam Dinh,0924479893,ncc01072@example.com
+NCC01073,Nha cung cap 01073,TPHCM,0946633010,ncc01073@example.com
+NCC01074,Nha cung cap 01074,Hai Phong,0968363312,ncc01074@example.com
+NCC01075,Nha cung cap 01075,Can Tho,0979553859,ncc01075@example.com
+NCC01076,Nha cung cap 01076,Da Nang,0940850436,ncc01076@example.com
+NCC01077,Nha cung cap 01077,Can Tho,0999328576,ncc01077@example.com
+NCC01078,Nha cung cap 01078,Da Nang,0966974538,ncc01078@example.com
+NCC01079,Nha cung cap 01079,Hai Phong,0968956817,ncc01079@example.com
+NCC01080,Nha cung cap 01080,Quang Ninh,0936459854,ncc01080@example.com
+NCC01081,Nha cung cap 01081,Quang Ninh,0977433620,ncc01081@example.com
+NCC01082,Nha cung cap 01082,Hai Phong,0916628457,ncc01082@example.com
+NCC01083,Nha cung cap 01083,Da Nang,0986086030,ncc01083@example.com
+NCC01084,Nha cung cap 01084,Ha Noi,0924573640,ncc01084@example.com
+NCC01085,Nha cung cap 01085,Hue,0987712244,ncc01085@example.com
+NCC01086,Nha cung cap 01086,TPHCM,0984908485,ncc01086@example.com
+NCC01087,Nha cung cap 01087,Quang Ninh,0916066027,ncc01087@example.com
+NCC01088,Nha cung cap 01088,Quang Ninh,0962170520,ncc01088@example.com
+NCC01089,Nha cung cap 01089,Quang Ninh,0923582597,ncc01089@example.com
+NCC01090,Nha cung cap 01090,Da Nang,0966361261,ncc01090@example.com
+NCC01091,Nha cung cap 01091,Can Tho,0943991957,ncc01091@example.com
+NCC01092,Nha cung cap 01092,Hai Phong,0999904245,ncc01092@example.com
+NCC01093,Nha cung cap 01093,TPHCM,0992888549,ncc01093@example.com
+NCC01094,Nha cung cap 01094,Hai Phong,0928509590,ncc01094@example.com
+NCC01095,Nha cung cap 01095,Quang Ninh,0991780545,ncc01095@example.com
+NCC01096,Nha cung cap 01096,Ha Noi,0978639257,ncc01096@example.com
+NCC01097,Nha cung cap 01097,Hai Phong,0963792654,ncc01097@example.com
+NCC01098,Nha cung cap 01098,Can Tho,0983596775,ncc01098@example.com
+NCC01099,Nha cung cap 01099,Hai Phong,0928776289,ncc01099@example.com
+NCC01100,Nha cung cap 01100,Can Tho,0951355727,ncc01100@example.com
+NCC01101,Nha cung cap 01101,Da Nang,0990815881,ncc01101@example.com
+NCC01102,Nha cung cap 01102,Hue,0922089867,ncc01102@example.com
+NCC01103,Nha cung cap 01103,Hai Phong,0952271167,ncc01103@example.com
+NCC01104,Nha cung cap 01104,Can Tho,0944243882,ncc01104@example.com
+NCC01105,Nha cung cap 01105,TPHCM,0992676930,ncc01105@example.com
+NCC01106,Nha cung cap 01106,Can Tho,0945625359,ncc01106@example.com
+NCC01107,Nha cung cap 01107,Nam Dinh,0957015908,ncc01107@example.com
+NCC01108,Nha cung cap 01108,TPHCM,0952009841,ncc01108@example.com
+NCC01109,Nha cung cap 01109,Ha Noi,0965106031,ncc01109@example.com
+NCC01110,Nha cung cap 01110,Quang Ninh,0960325002,ncc01110@example.com
+NCC01111,Nha cung cap 01111,Hai Phong,0960936229,ncc01111@example.com
+NCC01112,Nha cung cap 01112,Hue,0924808792,ncc01112@example.com
+NCC01113,Nha cung cap 01113,Nam Dinh,0960220633,ncc01113@example.com
+NCC01114,Nha cung cap 01114,Quang Ninh,0912364732,ncc01114@example.com
+NCC01115,Nha cung cap 01115,Can Tho,0959791987,ncc01115@example.com
+NCC01116,Nha cung cap 01116,Hue,0943234386,ncc01116@example.com
+NCC01117,Nha cung cap 01117,Quang Ninh,0934999031,ncc01117@example.com
+NCC01118,Nha cung cap 01118,Hai Phong,0994911690,ncc01118@example.com
+NCC01119,Nha cung cap 01119,Can Tho,0999130408,ncc01119@example.com
+NCC01120,Nha cung cap 01120,TPHCM,0939772774,ncc01120@example.com
+NCC01121,Nha cung cap 01121,Can Tho,0963687069,ncc01121@example.com
+NCC01122,Nha cung cap 01122,Hai Phong,0918280794,ncc01122@example.com
+NCC01123,Nha cung cap 01123,Nam Dinh,0993467277,ncc01123@example.com
+NCC01124,Nha cung cap 01124,TPHCM,0921213811,ncc01124@example.com
+NCC01125,Nha cung cap 01125,Can Tho,0925320450,ncc01125@example.com
+NCC01126,Nha cung cap 01126,Hue,0947675173,ncc01126@example.com
+NCC01127,Nha cung cap 01127,Da Nang,0991609827,ncc01127@example.com
+NCC01128,Nha cung cap 01128,Hue,0924642022,ncc01128@example.com
+NCC01129,Nha cung cap 01129,Hue,0910803641,ncc01129@example.com
+NCC01130,Nha cung cap 01130,Hai Phong,0992943442,ncc01130@example.com
+NCC01131,Nha cung cap 01131,Can Tho,0978923057,ncc01131@example.com
+NCC01132,Nha cung cap 01132,Can Tho,0966034962,ncc01132@example.com
+NCC01133,Nha cung cap 01133,Hue,0931094606,ncc01133@example.com
+NCC01134,Nha cung cap 01134,Can Tho,0930124129,ncc01134@example.com
+NCC01135,Nha cung cap 01135,Hai Phong,0942920883,ncc01135@example.com
+NCC01136,Nha cung cap 01136,Can Tho,0960182376,ncc01136@example.com
+NCC01137,Nha cung cap 01137,TPHCM,0937132226,ncc01137@example.com
+NCC01138,Nha cung cap 01138,Nam Dinh,0935044423,ncc01138@example.com
+NCC01139,Nha cung cap 01139,Quang Ninh,0934372033,ncc01139@example.com
+NCC01140,Nha cung cap 01140,Da Nang,0992051851,ncc01140@example.com
+NCC01141,Nha cung cap 01141,TPHCM,0976700133,ncc01141@example.com
+NCC01142,Nha cung cap 01142,Ha Noi,0946493863,ncc01142@example.com
+NCC01143,Nha cung cap 01143,Da Nang,0918525770,ncc01143@example.com
+NCC01144,Nha cung cap 01144,TPHCM,0990730825,ncc01144@example.com
+NCC01145,Nha cung cap 01145,Hai Phong,0970487347,ncc01145@example.com
+NCC01146,Nha cung cap 01146,Da Nang,0935556564,ncc01146@example.com
+NCC01147,Nha cung cap 01147,Hai Phong,0988735399,ncc01147@example.com
+NCC01148,Nha cung cap 01148,TPHCM,0993667492,ncc01148@example.com
+NCC01149,Nha cung cap 01149,Can Tho,0958597786,ncc01149@example.com
+NCC01150,Nha cung cap 01150,Quang Ninh,0932815140,ncc01150@example.com
+NCC01151,Nha cung cap 01151,Nam Dinh,0932599631,ncc01151@example.com
+NCC01152,Nha cung cap 01152,Hai Phong,0944312495,ncc01152@example.com
+NCC01153,Nha cung cap 01153,Hai Phong,0942126466,ncc01153@example.com
+NCC01154,Nha cung cap 01154,TPHCM,0947158454,ncc01154@example.com
+NCC01155,Nha cung cap 01155,TPHCM,0974977551,ncc01155@example.com
+NCC01156,Nha cung cap 01156,Ha Noi,0991547680,ncc01156@example.com
+NCC01157,Nha cung cap 01157,Da Nang,0963620505,ncc01157@example.com
+NCC01158,Nha cung cap 01158,TPHCM,0993384965,ncc01158@example.com
+NCC01159,Nha cung cap 01159,Da Nang,0950105222,ncc01159@example.com
+NCC01160,Nha cung cap 01160,Hue,0934358275,ncc01160@example.com
+NCC01161,Nha cung cap 01161,Quang Ninh,0917061442,ncc01161@example.com
+NCC01162,Nha cung cap 01162,Hai Phong,0920358590,ncc01162@example.com
+NCC01163,Nha cung cap 01163,Can Tho,0936651722,ncc01163@example.com
+NCC01164,Nha cung cap 01164,Hai Phong,0915068437,ncc01164@example.com
+NCC01165,Nha cung cap 01165,Da Nang,0943240173,ncc01165@example.com
+NCC01166,Nha cung cap 01166,Ha Noi,0938438418,ncc01166@example.com
+NCC01167,Nha cung cap 01167,Ha Noi,0931397795,ncc01167@example.com
+NCC01168,Nha cung cap 01168,Nam Dinh,0935793972,ncc01168@example.com
+NCC01169,Nha cung cap 01169,Can Tho,0989469496,ncc01169@example.com
+NCC01170,Nha cung cap 01170,Nam Dinh,0999853977,ncc01170@example.com
+NCC01171,Nha cung cap 01171,Hai Phong,0946336103,ncc01171@example.com
+NCC01172,Nha cung cap 01172,Hue,0994292407,ncc01172@example.com
+NCC01173,Nha cung cap 01173,Hue,0969479151,ncc01173@example.com
+NCC01174,Nha cung cap 01174,Hue,0920390729,ncc01174@example.com
+NCC01175,Nha cung cap 01175,Nam Dinh,0979945780,ncc01175@example.com
+NCC01176,Nha cung cap 01176,Nam Dinh,0990964013,ncc01176@example.com
+NCC01177,Nha cung cap 01177,Hue,0916360675,ncc01177@example.com
+NCC01178,Nha cung cap 01178,Hai Phong,0963787499,ncc01178@example.com
+NCC01179,Nha cung cap 01179,Ha Noi,0998368009,ncc01179@example.com
+NCC01180,Nha cung cap 01180,Can Tho,0920856061,ncc01180@example.com
+NCC01181,Nha cung cap 01181,Can Tho,0948948934,ncc01181@example.com
+NCC01182,Nha cung cap 01182,Ha Noi,0921699679,ncc01182@example.com
+NCC01183,Nha cung cap 01183,Nam Dinh,0937942294,ncc01183@example.com
+NCC01184,Nha cung cap 01184,Da Nang,0997938000,ncc01184@example.com
+NCC01185,Nha cung cap 01185,Quang Ninh,0928821707,ncc01185@example.com
+NCC01186,Nha cung cap 01186,Hai Phong,0929497905,ncc01186@example.com
+NCC01187,Nha cung cap 01187,Ha Noi,0938192707,ncc01187@example.com
+NCC01188,Nha cung cap 01188,TPHCM,0952353740,ncc01188@example.com
+NCC01189,Nha cung cap 01189,Hue,0995849448,ncc01189@example.com
+NCC01190,Nha cung cap 01190,TPHCM,0916275218,ncc01190@example.com
+NCC01191,Nha cung cap 01191,Da Nang,0911627882,ncc01191@example.com
+NCC01192,Nha cung cap 01192,Hai Phong,0981042678,ncc01192@example.com
+NCC01193,Nha cung cap 01193,Hai Phong,0996564459,ncc01193@example.com
+NCC01194,Nha cung cap 01194,TPHCM,0961735157,ncc01194@example.com
+NCC01195,Nha cung cap 01195,Da Nang,0919569363,ncc01195@example.com
+NCC01196,Nha cung cap 01196,Ha Noi,0915014107,ncc01196@example.com
+NCC01197,Nha cung cap 01197,Nam Dinh,0987951022,ncc01197@example.com
+NCC01198,Nha cung cap 01198,Can Tho,0979721768,ncc01198@example.com
+NCC01199,Nha cung cap 01199,Ha Noi,0984817415,ncc01199@example.com
+NCC01200,Nha cung cap 01200,Nam Dinh,0910530695,ncc01200@example.com
+NCC01201,Nha cung cap 01201,Nam Dinh,0988732965,ncc01201@example.com
+NCC01202,Nha cung cap 01202,Da Nang,0927346570,ncc01202@example.com
+NCC01203,Nha cung cap 01203,TPHCM,0975602439,ncc01203@example.com
+NCC01204,Nha cung cap 01204,Quang Ninh,0982023437,ncc01204@example.com
+NCC01205,Nha cung cap 01205,Ha Noi,0916192989,ncc01205@example.com
+NCC01206,Nha cung cap 01206,Can Tho,0962697579,ncc01206@example.com
+NCC01207,Nha cung cap 01207,Da Nang,0912560771,ncc01207@example.com
+NCC01208,Nha cung cap 01208,TPHCM,0933864505,ncc01208@example.com
+NCC01209,Nha cung cap 01209,Quang Ninh,0989184849,ncc01209@example.com
+NCC01210,Nha cung cap 01210,Quang Ninh,0936181086,ncc01210@example.com
+NCC01211,Nha cung cap 01211,TPHCM,0958294936,ncc01211@example.com
+NCC01212,Nha cung cap 01212,Hai Phong,0912666371,ncc01212@example.com
+NCC01213,Nha cung cap 01213,Ha Noi,0964181501,ncc01213@example.com
+NCC01214,Nha cung cap 01214,Can Tho,0971342644,ncc01214@example.com
+NCC01215,Nha cung cap 01215,Hue,0957687909,ncc01215@example.com
+NCC01216,Nha cung cap 01216,Da Nang,0916421832,ncc01216@example.com
+NCC01217,Nha cung cap 01217,Nam Dinh,0974101951,ncc01217@example.com
+NCC01218,Nha cung cap 01218,Da Nang,0987480853,ncc01218@example.com
+NCC01219,Nha cung cap 01219,Nam Dinh,0926177938,ncc01219@example.com
+NCC01220,Nha cung cap 01220,Quang Ninh,0978382187,ncc01220@example.com
+NCC01221,Nha cung cap 01221,Quang Ninh,0933519972,ncc01221@example.com
+NCC01222,Nha cung cap 01222,Ha Noi,0974359558,ncc01222@example.com
+NCC01223,Nha cung cap 01223,Hue,0912116705,ncc01223@example.com
+NCC01224,Nha cung cap 01224,Quang Ninh,0949991763,ncc01224@example.com
+NCC01225,Nha cung cap 01225,Can Tho,0967993914,ncc01225@example.com
+NCC01226,Nha cung cap 01226,Quang Ninh,0964405656,ncc01226@example.com
+NCC01227,Nha cung cap 01227,Hai Phong,0950237403,ncc01227@example.com
+NCC01228,Nha cung cap 01228,Quang Ninh,0969973208,ncc01228@example.com
+NCC01229,Nha cung cap 01229,Can Tho,0910932104,ncc01229@example.com
+NCC01230,Nha cung cap 01230,Quang Ninh,0916619963,ncc01230@example.com
+NCC01231,Nha cung cap 01231,Ha Noi,0982080265,ncc01231@example.com
+NCC01232,Nha cung cap 01232,Quang Ninh,0930060330,ncc01232@example.com
+NCC01233,Nha cung cap 01233,TPHCM,0978230569,ncc01233@example.com
+NCC01234,Nha cung cap 01234,Ha Noi,0975847361,ncc01234@example.com
+NCC01235,Nha cung cap 01235,Can Tho,0968668269,ncc01235@example.com
+NCC01236,Nha cung cap 01236,Hai Phong,0971522479,ncc01236@example.com
+NCC01237,Nha cung cap 01237,Can Tho,0924130852,ncc01237@example.com
+NCC01238,Nha cung cap 01238,Can Tho,0987031940,ncc01238@example.com
+NCC01239,Nha cung cap 01239,Hai Phong,0990444244,ncc01239@example.com
+NCC01240,Nha cung cap 01240,Hue,0926801115,ncc01240@example.com
+NCC01241,Nha cung cap 01241,Hue,0970551324,ncc01241@example.com
+NCC01242,Nha cung cap 01242,Hai Phong,0954739596,ncc01242@example.com
+NCC01243,Nha cung cap 01243,Can Tho,0951344429,ncc01243@example.com
+NCC01244,Nha cung cap 01244,Ha Noi,0918287615,ncc01244@example.com
+NCC01245,Nha cung cap 01245,Da Nang,0990388057,ncc01245@example.com
+NCC01246,Nha cung cap 01246,Hai Phong,0959378529,ncc01246@example.com
+NCC01247,Nha cung cap 01247,Hue,0971235530,ncc01247@example.com
+NCC01248,Nha cung cap 01248,TPHCM,0979480303,ncc01248@example.com
+NCC01249,Nha cung cap 01249,Hue,0956417545,ncc01249@example.com
+NCC01250,Nha cung cap 01250,Hue,0919610185,ncc01250@example.com
+NCC01251,Nha cung cap 01251,Nam Dinh,0943465056,ncc01251@example.com
+NCC01252,Nha cung cap 01252,Nam Dinh,0998529709,ncc01252@example.com
+NCC01253,Nha cung cap 01253,Da Nang,0984557392,ncc01253@example.com
+NCC01254,Nha cung cap 01254,TPHCM,0929323832,ncc01254@example.com
+NCC01255,Nha cung cap 01255,Da Nang,0976656697,ncc01255@example.com
+NCC01256,Nha cung cap 01256,Nam Dinh,0927092845,ncc01256@example.com
+NCC01257,Nha cung cap 01257,Hai Phong,0995034369,ncc01257@example.com
+NCC01258,Nha cung cap 01258,Nam Dinh,0984794150,ncc01258@example.com
+NCC01259,Nha cung cap 01259,Nam Dinh,0962729614,ncc01259@example.com
+NCC01260,Nha cung cap 01260,Nam Dinh,0970425250,ncc01260@example.com
+NCC01261,Nha cung cap 01261,Quang Ninh,0994965923,ncc01261@example.com
+NCC01262,Nha cung cap 01262,Can Tho,0948808663,ncc01262@example.com
+NCC01263,Nha cung cap 01263,Quang Ninh,0954642630,ncc01263@example.com
+NCC01264,Nha cung cap 01264,Can Tho,0917793146,ncc01264@example.com
+NCC01265,Nha cung cap 01265,Nam Dinh,0917229206,ncc01265@example.com
+NCC01266,Nha cung cap 01266,Ha Noi,0982217166,ncc01266@example.com
+NCC01267,Nha cung cap 01267,Hai Phong,0937472885,ncc01267@example.com
+NCC01268,Nha cung cap 01268,TPHCM,0926239209,ncc01268@example.com
+NCC01269,Nha cung cap 01269,Nam Dinh,0967202063,ncc01269@example.com
+NCC01270,Nha cung cap 01270,Da Nang,0916086124,ncc01270@example.com
+NCC01271,Nha cung cap 01271,Ha Noi,0947727245,ncc01271@example.com
+NCC01272,Nha cung cap 01272,Nam Dinh,0927406794,ncc01272@example.com
+NCC01273,Nha cung cap 01273,Ha Noi,0935827779,ncc01273@example.com
+NCC01274,Nha cung cap 01274,Nam Dinh,0992806885,ncc01274@example.com
+NCC01275,Nha cung cap 01275,Can Tho,0985799793,ncc01275@example.com
+NCC01276,Nha cung cap 01276,TPHCM,0972628730,ncc01276@example.com
+NCC01277,Nha cung cap 01277,Quang Ninh,0987641212,ncc01277@example.com
+NCC01278,Nha cung cap 01278,Quang Ninh,0975587593,ncc01278@example.com
+NCC01279,Nha cung cap 01279,Hue,0963081274,ncc01279@example.com
+NCC01280,Nha cung cap 01280,Ha Noi,0918553134,ncc01280@example.com
+NCC01281,Nha cung cap 01281,Hue,0943042683,ncc01281@example.com
+NCC01282,Nha cung cap 01282,Hue,0923838511,ncc01282@example.com
+NCC01283,Nha cung cap 01283,TPHCM,0958155737,ncc01283@example.com
+NCC01284,Nha cung cap 01284,Hue,0950761073,ncc01284@example.com
+NCC01285,Nha cung cap 01285,Can Tho,0973040874,ncc01285@example.com
+NCC01286,Nha cung cap 01286,Quang Ninh,0985156911,ncc01286@example.com
+NCC01287,Nha cung cap 01287,Ha Noi,0972967540,ncc01287@example.com
+NCC01288,Nha cung cap 01288,Da Nang,0918350592,ncc01288@example.com
+NCC01289,Nha cung cap 01289,Quang Ninh,0947459495,ncc01289@example.com
+NCC01290,Nha cung cap 01290,Quang Ninh,0926442584,ncc01290@example.com
+NCC01291,Nha cung cap 01291,TPHCM,0995059292,ncc01291@example.com
+NCC01292,Nha cung cap 01292,Hai Phong,0996577702,ncc01292@example.com
+NCC01293,Nha cung cap 01293,Quang Ninh,0957506156,ncc01293@example.com
+NCC01294,Nha cung cap 01294,Hue,0941006731,ncc01294@example.com
+NCC01295,Nha cung cap 01295,Ha Noi,0976048713,ncc01295@example.com
+NCC01296,Nha cung cap 01296,Hue,0941870511,ncc01296@example.com
+NCC01297,Nha cung cap 01297,Hue,0930733080,ncc01297@example.com
+NCC01298,Nha cung cap 01298,Quang Ninh,0965182293,ncc01298@example.com
+NCC01299,Nha cung cap 01299,Ha Noi,0989641954,ncc01299@example.com
+NCC01300,Nha cung cap 01300,Nam Dinh,0996934921,ncc01300@example.com
+NCC01301,Nha cung cap 01301,TPHCM,0959488435,ncc01301@example.com
+NCC01302,Nha cung cap 01302,Ha Noi,0965923111,ncc01302@example.com
+NCC01303,Nha cung cap 01303,TPHCM,0924977162,ncc01303@example.com
+NCC01304,Nha cung cap 01304,TPHCM,0933875090,ncc01304@example.com
+NCC01305,Nha cung cap 01305,Da Nang,0920949308,ncc01305@example.com
+NCC01306,Nha cung cap 01306,TPHCM,0967251468,ncc01306@example.com
+NCC01307,Nha cung cap 01307,Can Tho,0951646838,ncc01307@example.com
+NCC01308,Nha cung cap 01308,Ha Noi,0991763001,ncc01308@example.com
+NCC01309,Nha cung cap 01309,Ha Noi,0946569556,ncc01309@example.com
+NCC01310,Nha cung cap 01310,TPHCM,0987129367,ncc01310@example.com
+NCC01311,Nha cung cap 01311,Da Nang,0951721681,ncc01311@example.com
+NCC01312,Nha cung cap 01312,Nam Dinh,0923417593,ncc01312@example.com
+NCC01313,Nha cung cap 01313,Hai Phong,0992205567,ncc01313@example.com
+NCC01314,Nha cung cap 01314,Da Nang,0949404095,ncc01314@example.com
+NCC01315,Nha cung cap 01315,Hue,0992570502,ncc01315@example.com
+NCC01316,Nha cung cap 01316,Da Nang,0936927003,ncc01316@example.com
+NCC01317,Nha cung cap 01317,Can Tho,0914885320,ncc01317@example.com
+NCC01318,Nha cung cap 01318,Da Nang,0980779738,ncc01318@example.com
+NCC01319,Nha cung cap 01319,Da Nang,0961054388,ncc01319@example.com
+NCC01320,Nha cung cap 01320,Can Tho,0974730876,ncc01320@example.com
+NCC01321,Nha cung cap 01321,Da Nang,0983531961,ncc01321@example.com
+NCC01322,Nha cung cap 01322,Hai Phong,0923980435,ncc01322@example.com
+NCC01323,Nha cung cap 01323,Quang Ninh,0981437977,ncc01323@example.com
+NCC01324,Nha cung cap 01324,Hai Phong,0970646683,ncc01324@example.com
+NCC01325,Nha cung cap 01325,Quang Ninh,0954256171,ncc01325@example.com
+NCC01326,Nha cung cap 01326,Nam Dinh,0936472533,ncc01326@example.com
+NCC01327,Nha cung cap 01327,Nam Dinh,0985129071,ncc01327@example.com
+NCC01328,Nha cung cap 01328,Hai Phong,0948574580,ncc01328@example.com
+NCC01329,Nha cung cap 01329,TPHCM,0931426093,ncc01329@example.com
+NCC01330,Nha cung cap 01330,Hue,0961079757,ncc01330@example.com
+NCC01331,Nha cung cap 01331,Hue,0971541433,ncc01331@example.com
+NCC01332,Nha cung cap 01332,Quang Ninh,0931524566,ncc01332@example.com
+NCC01333,Nha cung cap 01333,Can Tho,0956461769,ncc01333@example.com
+NCC01334,Nha cung cap 01334,Can Tho,0943966132,ncc01334@example.com
+NCC01335,Nha cung cap 01335,Quang Ninh,0954300120,ncc01335@example.com
+NCC01336,Nha cung cap 01336,Hue,0948340485,ncc01336@example.com
+NCC01337,Nha cung cap 01337,Nam Dinh,0975150170,ncc01337@example.com
+NCC01338,Nha cung cap 01338,Hue,0955141731,ncc01338@example.com
+NCC01339,Nha cung cap 01339,Ha Noi,0980758716,ncc01339@example.com
+NCC01340,Nha cung cap 01340,Quang Ninh,0931071651,ncc01340@example.com
+NCC01341,Nha cung cap 01341,Quang Ninh,0924044025,ncc01341@example.com
+NCC01342,Nha cung cap 01342,Can Tho,0915946958,ncc01342@example.com
+NCC01343,Nha cung cap 01343,Can Tho,0950876123,ncc01343@example.com
+NCC01344,Nha cung cap 01344,Hue,0910426621,ncc01344@example.com
+NCC01345,Nha cung cap 01345,Da Nang,0919241086,ncc01345@example.com
+NCC01346,Nha cung cap 01346,Hue,0944285114,ncc01346@example.com
+NCC01347,Nha cung cap 01347,Hue,0916142112,ncc01347@example.com
+NCC01348,Nha cung cap 01348,TPHCM,0915852034,ncc01348@example.com
+NCC01349,Nha cung cap 01349,Da Nang,0937894050,ncc01349@example.com
+NCC01350,Nha cung cap 01350,TPHCM,0923758757,ncc01350@example.com
+NCC01351,Nha cung cap 01351,Nam Dinh,0923536460,ncc01351@example.com
+NCC01352,Nha cung cap 01352,Ha Noi,0959666632,ncc01352@example.com
+NCC01353,Nha cung cap 01353,Hai Phong,0911629980,ncc01353@example.com
+NCC01354,Nha cung cap 01354,Quang Ninh,0993967062,ncc01354@example.com
+NCC01355,Nha cung cap 01355,Ha Noi,0937465365,ncc01355@example.com
+NCC01356,Nha cung cap 01356,TPHCM,0924716787,ncc01356@example.com
+NCC01357,Nha cung cap 01357,Hue,0973232986,ncc01357@example.com
+NCC01358,Nha cung cap 01358,Can Tho,0977582003,ncc01358@example.com
+NCC01359,Nha cung cap 01359,Da Nang,0981674120,ncc01359@example.com
+NCC01360,Nha cung cap 01360,Ha Noi,0926524289,ncc01360@example.com
+NCC01361,Nha cung cap 01361,Ha Noi,0953171075,ncc01361@example.com
+NCC01362,Nha cung cap 01362,Hue,0944245119,ncc01362@example.com
+NCC01363,Nha cung cap 01363,Can Tho,0996311001,ncc01363@example.com
+NCC01364,Nha cung cap 01364,Can Tho,0999051774,ncc01364@example.com
+NCC01365,Nha cung cap 01365,Nam Dinh,0922685009,ncc01365@example.com
+NCC01366,Nha cung cap 01366,Nam Dinh,0923007526,ncc01366@example.com
+NCC01367,Nha cung cap 01367,Can Tho,0969082948,ncc01367@example.com
+NCC01368,Nha cung cap 01368,Can Tho,0930369651,ncc01368@example.com
+NCC01369,Nha cung cap 01369,Quang Ninh,0958900549,ncc01369@example.com
+NCC01370,Nha cung cap 01370,Quang Ninh,0995124014,ncc01370@example.com
+NCC01371,Nha cung cap 01371,Ha Noi,0984505658,ncc01371@example.com
+NCC01372,Nha cung cap 01372,Ha Noi,0916602914,ncc01372@example.com
+NCC01373,Nha cung cap 01373,Hai Phong,0992541264,ncc01373@example.com
+NCC01374,Nha cung cap 01374,TPHCM,0996344973,ncc01374@example.com
+NCC01375,Nha cung cap 01375,Nam Dinh,0932317432,ncc01375@example.com
+NCC01376,Nha cung cap 01376,Hue,0965258209,ncc01376@example.com
+NCC01377,Nha cung cap 01377,Can Tho,0994525661,ncc01377@example.com
+NCC01378,Nha cung cap 01378,Hai Phong,0941381019,ncc01378@example.com
+NCC01379,Nha cung cap 01379,Quang Ninh,0990050573,ncc01379@example.com
+NCC01380,Nha cung cap 01380,Nam Dinh,0965027927,ncc01380@example.com
+NCC01381,Nha cung cap 01381,Ha Noi,0933813525,ncc01381@example.com
+NCC01382,Nha cung cap 01382,Hue,0950853084,ncc01382@example.com
+NCC01383,Nha cung cap 01383,Quang Ninh,0912234101,ncc01383@example.com
+NCC01384,Nha cung cap 01384,Can Tho,0922262087,ncc01384@example.com
+NCC01385,Nha cung cap 01385,Ha Noi,0998713390,ncc01385@example.com
+NCC01386,Nha cung cap 01386,Hai Phong,0934426602,ncc01386@example.com
+NCC01387,Nha cung cap 01387,Nam Dinh,0976371980,ncc01387@example.com
+NCC01388,Nha cung cap 01388,Nam Dinh,0994775862,ncc01388@example.com
+NCC01389,Nha cung cap 01389,Nam Dinh,0934494758,ncc01389@example.com
+NCC01390,Nha cung cap 01390,Quang Ninh,0940429228,ncc01390@example.com
+NCC01391,Nha cung cap 01391,Nam Dinh,0920768998,ncc01391@example.com
+NCC01392,Nha cung cap 01392,Quang Ninh,0926914169,ncc01392@example.com
+NCC01393,Nha cung cap 01393,Quang Ninh,0990945390,ncc01393@example.com
+NCC01394,Nha cung cap 01394,Nam Dinh,0934116733,ncc01394@example.com
+NCC01395,Nha cung cap 01395,Can Tho,0972668298,ncc01395@example.com
+NCC01396,Nha cung cap 01396,TPHCM,0994530624,ncc01396@example.com
+NCC01397,Nha cung cap 01397,Hue,0999133776,ncc01397@example.com
+NCC01398,Nha cung cap 01398,Hai Phong,0985389578,ncc01398@example.com
+NCC01399,Nha cung cap 01399,Can Tho,0911896710,ncc01399@example.com
+NCC01400,Nha cung cap 01400,Nam Dinh,0973063747,ncc01400@example.com
+NCC01401,Nha cung cap 01401,Da Nang,0965958568,ncc01401@example.com
+NCC01402,Nha cung cap 01402,Nam Dinh,0925214480,ncc01402@example.com
+NCC01403,Nha cung cap 01403,Hai Phong,0978571894,ncc01403@example.com
+NCC01404,Nha cung cap 01404,Can Tho,0961968301,ncc01404@example.com
+NCC01405,Nha cung cap 01405,Ha Noi,0959948716,ncc01405@example.com
+NCC01406,Nha cung cap 01406,Nam Dinh,0966863332,ncc01406@example.com
+NCC01407,Nha cung cap 01407,TPHCM,0952296740,ncc01407@example.com
+NCC01408,Nha cung cap 01408,Nam Dinh,0947459991,ncc01408@example.com
+NCC01409,Nha cung cap 01409,Ha Noi,0921347806,ncc01409@example.com
+NCC01410,Nha cung cap 01410,Quang Ninh,0932018355,ncc01410@example.com
+NCC01411,Nha cung cap 01411,Quang Ninh,0979836579,ncc01411@example.com
+NCC01412,Nha cung cap 01412,Quang Ninh,0958741596,ncc01412@example.com
+NCC01413,Nha cung cap 01413,Quang Ninh,0985717137,ncc01413@example.com
+NCC01414,Nha cung cap 01414,Hai Phong,0932730313,ncc01414@example.com
+NCC01415,Nha cung cap 01415,TPHCM,0986159753,ncc01415@example.com
+NCC01416,Nha cung cap 01416,Can Tho,0942825827,ncc01416@example.com
+NCC01417,Nha cung cap 01417,Ha Noi,0923139269,ncc01417@example.com
+NCC01418,Nha cung cap 01418,Nam Dinh,0930458734,ncc01418@example.com
+NCC01419,Nha cung cap 01419,Hai Phong,0946914095,ncc01419@example.com
+NCC01420,Nha cung cap 01420,Can Tho,0983590744,ncc01420@example.com
+NCC01421,Nha cung cap 01421,Quang Ninh,0968311504,ncc01421@example.com
+NCC01422,Nha cung cap 01422,Ha Noi,0981125310,ncc01422@example.com
+NCC01423,Nha cung cap 01423,TPHCM,0972865109,ncc01423@example.com
+NCC01424,Nha cung cap 01424,Ha Noi,0946062592,ncc01424@example.com
+NCC01425,Nha cung cap 01425,TPHCM,0914285236,ncc01425@example.com
+NCC01426,Nha cung cap 01426,Can Tho,0921159795,ncc01426@example.com
+NCC01427,Nha cung cap 01427,Hue,0924351908,ncc01427@example.com
+NCC01428,Nha cung cap 01428,Quang Ninh,0977750674,ncc01428@example.com
+NCC01429,Nha cung cap 01429,Ha Noi,0948658131,ncc01429@example.com
+NCC01430,Nha cung cap 01430,Quang Ninh,0934842591,ncc01430@example.com
+NCC01431,Nha cung cap 01431,Quang Ninh,0995112647,ncc01431@example.com
+NCC01432,Nha cung cap 01432,Hai Phong,0926438986,ncc01432@example.com
+NCC01433,Nha cung cap 01433,Ha Noi,0969423593,ncc01433@example.com
+NCC01434,Nha cung cap 01434,Quang Ninh,0968471135,ncc01434@example.com
+NCC01435,Nha cung cap 01435,TPHCM,0939162943,ncc01435@example.com
+NCC01436,Nha cung cap 01436,Ha Noi,0918506117,ncc01436@example.com
+NCC01437,Nha cung cap 01437,Quang Ninh,0921830253,ncc01437@example.com
+NCC01438,Nha cung cap 01438,Hai Phong,0990495184,ncc01438@example.com
+NCC01439,Nha cung cap 01439,Can Tho,0951262326,ncc01439@example.com
+NCC01440,Nha cung cap 01440,Quang Ninh,0925987666,ncc01440@example.com
+NCC01441,Nha cung cap 01441,Can Tho,0959766853,ncc01441@example.com
+NCC01442,Nha cung cap 01442,Quang Ninh,0921854241,ncc01442@example.com
+NCC01443,Nha cung cap 01443,Nam Dinh,0929905189,ncc01443@example.com
+NCC01444,Nha cung cap 01444,Da Nang,0923170640,ncc01444@example.com
+NCC01445,Nha cung cap 01445,Quang Ninh,0979969027,ncc01445@example.com
+NCC01446,Nha cung cap 01446,Hai Phong,0996874332,ncc01446@example.com
+NCC01447,Nha cung cap 01447,Ha Noi,0924418847,ncc01447@example.com
+NCC01448,Nha cung cap 01448,TPHCM,0998988289,ncc01448@example.com
+NCC01449,Nha cung cap 01449,Quang Ninh,0967870178,ncc01449@example.com
+NCC01450,Nha cung cap 01450,Can Tho,0972669532,ncc01450@example.com
+NCC01451,Nha cung cap 01451,Nam Dinh,0939666443,ncc01451@example.com
+NCC01452,Nha cung cap 01452,Quang Ninh,0911978608,ncc01452@example.com
+NCC01453,Nha cung cap 01453,Ha Noi,0920599740,ncc01453@example.com
+NCC01454,Nha cung cap 01454,Da Nang,0933030407,ncc01454@example.com
+NCC01455,Nha cung cap 01455,Da Nang,0980247277,ncc01455@example.com
+NCC01456,Nha cung cap 01456,Hai Phong,0931668899,ncc01456@example.com
+NCC01457,Nha cung cap 01457,Ha Noi,0998779463,ncc01457@example.com
+NCC01458,Nha cung cap 01458,TPHCM,0973192642,ncc01458@example.com
+NCC01459,Nha cung cap 01459,Hue,0971398973,ncc01459@example.com
+NCC01460,Nha cung cap 01460,Hai Phong,0960402969,ncc01460@example.com
+NCC01461,Nha cung cap 01461,Ha Noi,0938527162,ncc01461@example.com
+NCC01462,Nha cung cap 01462,Hai Phong,0995227849,ncc01462@example.com
+NCC01463,Nha cung cap 01463,Da Nang,0939699151,ncc01463@example.com
+NCC01464,Nha cung cap 01464,Quang Ninh,0941157283,ncc01464@example.com
+NCC01465,Nha cung cap 01465,Hai Phong,0938423669,ncc01465@example.com
+NCC01466,Nha cung cap 01466,Can Tho,0986129400,ncc01466@example.com
+NCC01467,Nha cung cap 01467,Can Tho,0993631040,ncc01467@example.com
+NCC01468,Nha cung cap 01468,Can Tho,0987888388,ncc01468@example.com
+NCC01469,Nha cung cap 01469,Hai Phong,0940784543,ncc01469@example.com
+NCC01470,Nha cung cap 01470,Da Nang,0946384711,ncc01470@example.com
+NCC01471,Nha cung cap 01471,TPHCM,0932298734,ncc01471@example.com
+NCC01472,Nha cung cap 01472,Nam Dinh,0920495279,ncc01472@example.com
+NCC01473,Nha cung cap 01473,Da Nang,0991613157,ncc01473@example.com
+NCC01474,Nha cung cap 01474,Hue,0983256873,ncc01474@example.com
+NCC01475,Nha cung cap 01475,Quang Ninh,0966958393,ncc01475@example.com
+NCC01476,Nha cung cap 01476,Hai Phong,0948508260,ncc01476@example.com
+NCC01477,Nha cung cap 01477,Ha Noi,0912920031,ncc01477@example.com
+NCC01478,Nha cung cap 01478,Quang Ninh,0971578413,ncc01478@example.com
+NCC01479,Nha cung cap 01479,Quang Ninh,0925267454,ncc01479@example.com
+NCC01480,Nha cung cap 01480,Hue,0977976546,ncc01480@example.com
+NCC01481,Nha cung cap 01481,TPHCM,0929419644,ncc01481@example.com
+NCC01482,Nha cung cap 01482,Can Tho,0936448215,ncc01482@example.com
+NCC01483,Nha cung cap 01483,Ha Noi,0982113091,ncc01483@example.com
+NCC01484,Nha cung cap 01484,Hue,0919436937,ncc01484@example.com
+NCC01485,Nha cung cap 01485,Can Tho,0996218775,ncc01485@example.com
+NCC01486,Nha cung cap 01486,Nam Dinh,0929035159,ncc01486@example.com
+NCC01487,Nha cung cap 01487,Nam Dinh,0964392026,ncc01487@example.com
+NCC01488,Nha cung cap 01488,TPHCM,0915624889,ncc01488@example.com
+NCC01489,Nha cung cap 01489,Da Nang,0991339303,ncc01489@example.com
+NCC01490,Nha cung cap 01490,Hue,0982423536,ncc01490@example.com
+NCC01491,Nha cung cap 01491,TPHCM,0976291168,ncc01491@example.com
+NCC01492,Nha cung cap 01492,Quang Ninh,0953638545,ncc01492@example.com
+NCC01493,Nha cung cap 01493,Can Tho,0970687639,ncc01493@example.com
+NCC01494,Nha cung cap 01494,Can Tho,0933165098,ncc01494@example.com
+NCC01495,Nha cung cap 01495,Quang Ninh,0927241424,ncc01495@example.com
+NCC01496,Nha cung cap 01496,Can Tho,0980136369,ncc01496@example.com
+NCC01497,Nha cung cap 01497,Ha Noi,0913944539,ncc01497@example.com
+NCC01498,Nha cung cap 01498,Hai Phong,0962844206,ncc01498@example.com
+NCC01499,Nha cung cap 01499,Nam Dinh,0986009296,ncc01499@example.com
+NCC01500,Nha cung cap 01500,Quang Ninh,0972175215,ncc01500@example.com

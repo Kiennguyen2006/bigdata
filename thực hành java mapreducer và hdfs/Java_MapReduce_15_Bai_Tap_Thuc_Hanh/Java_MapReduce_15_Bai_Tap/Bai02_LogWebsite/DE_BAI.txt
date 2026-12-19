@@ -1,0 +1,19 @@
+PHÂN TÍCH LOG WEBSITE
+=====================
+
+File dữ liệu: access_log.csv
+Số dòng dữ liệu xấp xỉ: 8000
+Schema: ThoiGian, MaPhien, MaNguoiDung, URL, PhuongThuc, HTTP, Bytes, ThietBi
+
+YÊU CẦU
+1. Đếm lượt truy cập theo URL.
+2. Đếm lỗi HTTP >= 400 theo ngày.
+3. Tính Bytes trung bình theo URL.
+4. Top 10 URL có nhiều lỗi nhất.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

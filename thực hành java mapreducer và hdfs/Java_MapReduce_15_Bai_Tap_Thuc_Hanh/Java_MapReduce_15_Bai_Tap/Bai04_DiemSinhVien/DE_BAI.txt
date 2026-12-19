@@ -1,0 +1,19 @@
+PHÂN TÍCH ĐIỂM SINH VIÊN
+========================
+
+File dữ liệu: diem.csv
+Số dòng dữ liệu xấp xỉ: 3500
+Schema: MaSV, Nganh, Khoa, MonHoc, DiemQT, DiemGK, DiemCK, LanThi, KetQua
+
+YÊU CẦU
+1. Điểm trung bình môn: QT 20%, GK 30%, CK 50%.
+2. Đếm Đạt/Không đạt theo môn.
+3. Tỷ lệ đạt theo ngành.
+4. Top 10 sinh viên có điểm trung bình cao nhất.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

@@ -1,0 +1,19 @@
+ĐÁNH GIÁ SẢN PHẨM
+=================
+
+File dữ liệu: danh_gia.csv
+Số dòng dữ liệu xấp xỉ: 5000
+Schema: MaDanhGia, MaSP, MaKH, SoSao, Ngay, ChuDe, SoTu, TrangThai
+
+YÊU CẦU
+1. Điểm trung bình theo sản phẩm, chỉ Hien.
+2. Đếm đánh giá theo chủ đề.
+3. Top 10 sản phẩm có nhiều đánh giá 1–2 sao.
+4. Top 10 điểm trung bình cao nhất, ít nhất 15 đánh giá.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

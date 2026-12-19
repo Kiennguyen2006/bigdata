@@ -1,0 +1,27 @@
+BAI 09 - QUAN LY PHIEN BAN VA DON DU LIEU
+Cau truc thu muc:
+ /Bai09_QuanLyDuLieu/
+   01_DuLieuMoi/
+   02_DuLieuCu/
+   03_DuLieuDangXuLy/
+   04_DuLieuThuNghiem/
+
+Du lieu CSV la giao dich gia lap. Cac cot:
+MaGiaoDich, NgayGiaoDich, MaKhachHang, MaSanPham,
+SoLuong, DonGia, ThanhTien, TrangThai.
+
+Thu muc 04 co 3 tep de kiem tra:
+- test_du_lieu_can_giu.csv: tep co the con gia tri.
+- test_ban_sao_cu.csv: ban cu/co the trung lap, can doi chieu.
+- test_du_lieu_loi.csv: co cac dong thieu thong tin.
+
+Hay xem ten tep, kich thuoc, noi dung va dong loi truoc khi quyet dinh.
+Khong xoa chi dua vao ten tep.
+Lenh goi y:
+hdfs dfs -ls -R /Bai09_QuanLyDuLieu
+hdfs dfs -du -h /Bai09_QuanLyDuLieu/04_DuLieuThuNghiem
+hdfs dfs -cat /Bai09_QuanLyDuLieu/04_DuLieuThuNghiem/test_du_lieu_loi.csv | head
+hdfs dfs -mv <tep_nguon> <thu_muc_dich>/
+hdfs dfs -rm <tep>
+hdfs dfs -rm -r <thu_muc>
+CAN THAN: -rm -r xoa ca thu muc va toan bo tep ben trong.

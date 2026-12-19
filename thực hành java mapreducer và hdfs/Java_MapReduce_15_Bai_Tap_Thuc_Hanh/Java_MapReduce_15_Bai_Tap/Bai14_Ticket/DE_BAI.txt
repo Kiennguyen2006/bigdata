@@ -1,0 +1,19 @@
+TICKET HỖ TRỢ KHÁCH HÀNG
+========================
+
+File dữ liệu: ticket.csv
+Số dòng dữ liệu xấp xỉ: 4000
+Schema: MaTicket, MaKH, LoaiVanDe, MucDo, MoLuc, DongLuc, SoLanPhanHoi, TrangThai, Kenh
+
+YÊU CẦU
+1. Đếm ticket theo vấn đề và mức độ.
+2. Thời gian xử lý trung bình theo kênh, chỉ DaDong.
+3. Tỷ lệ ticket đã đóng theo loại vấn đề.
+4. Loại vấn đề có thời gian xử lý trung bình cao nhất.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

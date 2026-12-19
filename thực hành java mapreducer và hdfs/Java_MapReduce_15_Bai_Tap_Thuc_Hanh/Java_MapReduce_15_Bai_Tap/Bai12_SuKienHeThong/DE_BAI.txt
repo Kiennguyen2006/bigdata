@@ -1,0 +1,19 @@
+PHÂN TÍCH SỰ KIỆN HỆ THỐNG
+==========================
+
+File dữ liệu: su_kien.csv
+Số dòng dữ liệu xấp xỉ: 7000
+Schema: MaSuKien, ThoiGian, IP_GiaLap, LoaiSuKien, MucDo, Bytes, DichVu
+
+YÊU CẦU
+1. Đếm sự kiện theo loại và mức độ.
+2. Đếm LOGIN_FAIL theo IP/ngày.
+3. Tìm IP có >=10 LOGIN_FAIL trong ngày.
+4. Tổng Bytes theo dịch vụ.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

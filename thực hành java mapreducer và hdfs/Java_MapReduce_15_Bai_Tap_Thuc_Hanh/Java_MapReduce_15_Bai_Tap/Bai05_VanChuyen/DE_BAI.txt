@@ -1,0 +1,19 @@
+PHÂN TÍCH VẬN CHUYỂN
+====================
+
+File dữ liệu: don_hang.csv
+Số dòng dữ liệu xấp xỉ: 4500
+Schema: MaDon, MaKH, NoiGui, NoiNhan, TaoLuc, GiaoLuc, PhiVanChuyen, GiaTriDon, TrangThai, DichVu
+
+YÊU CẦU
+1. Đếm đơn theo nơi nhận.
+2. Tổng phí vận chuyển theo nơi nhận.
+3. Thời gian giao trung bình theo dịch vụ, chỉ DaGiao.
+4. Top 10 tuyến có thời gian giao trung bình cao nhất.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

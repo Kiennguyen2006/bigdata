@@ -1,0 +1,19 @@
+PHÂN TÍCH TỒN KHO
+=================
+
+File dữ liệu: tonkho.csv
+Số dòng dữ liệu xấp xỉ: 4000
+Schema: Ngay, MaKho, MaSP, DanhMuc, TonDau, Nhap, Xuat, TonCuoi, GiaVon, NguongToiThieu
+
+YÊU CẦU
+1. Tìm bản ghi TonCuoi < NguongToiThieu.
+2. Đếm sản phẩm dưới ngưỡng theo kho.
+3. Tính giá trị tồn kho theo kho.
+4. Top 10 sản phẩm có nhiều ngày dưới ngưỡng.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

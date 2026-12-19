@@ -1,0 +1,15 @@
+BAI 06 - PHAN QUYEN THU MUC DU LIEU HDFS
+Du lieu gia lap phuc vu hoc tap, khong chua thong tin ca nhan that.
+
+Cau truc:
+- du_lieu_goc/giaodich_thang01.csv
+- du_lieu_goc/giaodich_thang02.csv
+- du_lieu_goc/giaodich_thang03.csv
+
+Muc dich: Thuc hanh phan quyen HDFS
+- Thu muc du_lieu_goc tren HDFS: quan tri vien duoc ghi/sua.
+- Nhom phan tich: duoc doc du lieu goc.
+- Thu muc ket_qua rieng: nhom phan tich duoc ghi ket qua.
+
+Phan quyen HDFS thuc hien bang hdfs dfs -chmod, -chown, -chgrp.
+Quyen Ubuntu tren tep local la lop quyen rieng, khong tu dong dong bo voi HDFS.

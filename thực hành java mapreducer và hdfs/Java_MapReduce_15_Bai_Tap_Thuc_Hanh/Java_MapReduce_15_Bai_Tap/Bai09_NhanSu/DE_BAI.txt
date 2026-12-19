@@ -1,0 +1,19 @@
+PHÂN TÍCH NHÂN SỰ
+=================
+
+File dữ liệu: nhan_vien.csv
+Số dòng dữ liệu xấp xỉ: 2500
+Schema: MaNV, PhongBan, ChiNhanh, CapBac, Luong, KinhNghiem, NgayVaoLam, DiemHieuSuat, TrangThai
+
+YÊU CẦU
+1. Lương trung bình theo phòng ban, chỉ DangLam.
+2. Đếm nhân viên theo cấp bậc và chi nhánh.
+3. Hiệu suất trung bình theo phòng ban.
+4. Top 5 lương cao nhất từng phòng ban.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

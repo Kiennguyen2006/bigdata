@@ -1,0 +1,15 @@
+01. Doanh thu bán hàng – giaodich.csv
+02. Phân tích log website – access_log.csv
+03. Phân tích tồn kho – tonkho.csv
+04. Phân tích điểm sinh viên – diem.csv
+05. Phân tích vận chuyển – don_hang.csv
+06. Phân tích giao dịch tài chính – giaodich_taichinh.csv
+07. Phân tích cảm biến IoT – cam_bien.csv
+08. Đánh giá sản phẩm – danh_gia.csv
+09. Phân tích nhân sự – nhan_vien.csv
+10. Phân tích viễn thông – su_dung.csv
+11. WordCount nâng cao – van_ban.txt
+12. Phân tích sự kiện hệ thống – su_kien.csv
+13. Đánh giá phim – danh_gia_phim.csv
+14. Ticket hỗ trợ khách hàng – ticket.csv
+15. MultipleInputs và Join – danh_muc_san_pham.csv + chi_tiet_ban_hang.csv

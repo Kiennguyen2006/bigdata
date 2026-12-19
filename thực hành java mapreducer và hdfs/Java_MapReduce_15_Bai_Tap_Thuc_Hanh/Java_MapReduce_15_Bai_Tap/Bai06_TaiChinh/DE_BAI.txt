@@ -1,0 +1,19 @@
+PHÂN TÍCH GIAO DỊCH TÀI CHÍNH
+=============================
+
+File dữ liệu: giaodich_taichinh.csv
+Số dòng dữ liệu xấp xỉ: 6000
+Schema: MaGD, ThoiGian, TaiKhoanGui, TaiKhoanNhan, SoTien, LoaiGD, TrangThai, Kenh, TinhThanh
+
+YÊU CẦU
+1. Tổng tiền giao dịch thành công theo loại.
+2. Đếm giao dịch thất bại theo ngày và kênh.
+3. Tổng tiền gửi/nhận theo tài khoản (phát hai cặp key-value mỗi giao dịch).
+4. Tài khoản có >=5 giao dịch/ngày và tổng tiền >10 triệu.
+
+YÊU CẦU KỸ THUẬT
+- Tự viết Mapper, Reducer và Driver.
+- Đọc dữ liệu trực tiếp từ HDFS bằng FileInputFormat.
+- Ghi kết quả lên HDFS bằng FileOutputFormat.
+- Xử lý header CSV (bài 15: mỗi file đều có header).
+- Kiểm tra kết quả bằng hdfs dfs -cat.

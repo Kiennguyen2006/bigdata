@@ -1,0 +1,27 @@
+BAI 07 - QUAN LY DU LIEU THEO NGAY VA THANG
+================================================
+
+1. Cau truc du lieu
+- du_lieu_goc/YYYY/MM/DD/giaodich_YYYYMMDD.csv
+- Du lieu chinh gom 15 ngay lien tiep: 01/10/2026 den 15/10/2026.
+- Moi tep CSV chua 10.000 giao dich.
+- Cac cot: ma_giao_dich, thoi_gian, ma_khach_hang, ma_san_pham,
+  so_luong, don_gia, phuong_thuc_thanh_toan, chi_nhanh, trang_thai, ma_doi_soat.
+
+2. Du lieu co tinh dat sai vi tri
+- Thu muc du_lieu_dat_sai_vi_tri/ chua 3 tep co ngay trong ten tep
+  khong khop voi ngay cua thu muc dang chua no.
+- Dung phan nay de thuc hanh yeu cau kiem tra va phat hien tep sai thu muc.
+- Doi chieu ngay trong ten tep voi YYYY/MM/DD cua duong dan.
+
+3. Goi y bai tap
+- Tao cay thu muc HDFS theo nam/thang/ngay.
+- Dua tung tep trong du_lieu_goc vao dung thu muc HDFS.
+- Liet ke du lieu tu 05/10/2026 den 10/10/2026.
+- Dua cac tep trong du_lieu_dat_sai_vi_tri len mot khu vuc kiem tra rieng,
+  phat hien va di chuyen chung ve dung thu muc.
+- Khong nap du lieu sai vi tri vao khu du lieu chinh ngay tu dau.
+
+4. Luu y
+- Day la du lieu gia lap, khong chua thong tin ca nhan that.
+- CSV dung UTF-8 with BOM de ho tro mo bang Excel.
